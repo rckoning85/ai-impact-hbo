@@ -2,14 +2,6 @@
   "toelichting": "Alle bronnen die de scan heeft bekeken maar (nog) niet heeft opgenomen. Opgenomen bronnen staan in sectoren.json.",
   "bronnen": [
     {
-      "titel": "AI in de praktijk: effecten op de productiviteit en kwaliteit van arbeid",
-      "organisatie": "TNO",
-      "url": "https://publications.tno.nl/publication/34646074/4dSIohQS/TNO-2026-16678.pdf",
-      "status": "te-beoordelen",
-      "reden": "Vooral presentatiedia's; inhoud nog niet te controleren.",
-      "bekeken": "2026-11-26"
-    },
-    {
       "titel": "AI Jobs Barometer 2026",
       "organisatie": "PwC",
       "url": "https://www.pwc.nl/nl/actueel-en-publicaties/themas/digitalisering/ai-jobs-barometer.html",
@@ -261,9 +253,9 @@
       "titel": "AI in Health Digital Brief 2026",
       "organisatie": "Europese Commissie (Digital Skills & Jobs Platform)",
       "url": "https://digital-skills-jobs.europa.eu/system/files/2026-08/AI_in_Health_Digital_Brief_2026.pdf",
-      "status": "te-beoordelen",
-      "reden": "Pdf is niet als tekst uit te lezen; inhoud en bereik nog te controleren.",
-      "bekeken": "2026-11-27"
+      "status": "afgewezen",
+      "reden": "Beschrijvend overzicht geschreven door de directeur van een AI-bedrijf, zonder eigen onderzoek.",
+      "bekeken": "2026-11-30"
     },
     {
       "titel": "Understanding the emerging use of AI in social work (Social Work England)",
@@ -293,9 +285,9 @@
       "titel": "Researcher of the Future: Confidence in Research 2025",
       "organisatie": "Elsevier",
       "url": "https://www.elsevier.com/insights/confidence-in-research/researcher-of-the-future",
-      "status": "te-beoordelen",
-      "reden": "Wereldwijde enquête (>3.000 onderzoekers) van een uitgever; geen Nederland- of West-Europa-uitsplitsing bevestigd en de pdf is niet zelf gelezen.",
-      "bekeken": "2026-11-27"
+      "status": "afgewezen",
+      "reden": "Wereldwijde enquête van een uitgever die zelf AI-producten verkoopt; geen Nederland-uitsplitsing en gaat over gebruik en vertrouwen, niet over taken.",
+      "bekeken": "2026-11-30"
     },
     {
       "titel": "ExplanAItions 2025",
@@ -317,9 +309,9 @@
       "titel": "Toekomstbestendige zorg met AI (signalement)",
       "organisatie": "ZonMw",
       "url": "https://www.zonmw.nl",
-      "status": "te-beoordelen",
-      "reden": "Signalement met literatuur en interviews; exacte pdf nog niet gevonden en niet gelezen.",
-      "bekeken": "2026-11-27"
+      "status": "afgewezen",
+      "reden": "Signalement en kennisagenda voor VWS (zoekt kennishiaten), geen onderzoek naar de impact van AI op werk of taken.",
+      "bekeken": "2026-11-30"
     },
     {
       "titel": "Regio in Beeld / WW en AI: persbericht UWV",
@@ -384,6 +376,134 @@
       "status": "te-beoordelen",
       "reden": "Brancheorganisatie (marketing); pdf onleesbaar, methode nog te controleren.",
       "bekeken": "2026-11-27"
+    },
+    {
+      "titel": "A rising tide: Revisiting the occupational impact of AI in the generative era (JRC Working Paper 2026/02)",
+      "organisatie": "Europese Commissie, JRC",
+      "url": "https://publications.jrc.ec.europa.eu/repository/handle/JRC147392",
+      "status": "te-beoordelen",
+      "reden": "Betrouwbare instelling en Europees bereik, maar alleen de samenvatting is gelezen; de pdf is niet bereikbaar en Nederland wordt niet apart genoemd.",
+      "bekeken": "2026-11-30"
+    },
+    {
+      "titel": "Digital education at school in Europe 2026 (Eurydice)",
+      "organisatie": "Europese Commissie",
+      "url": "https://op.europa.eu/en/publication-detail/-/publication/a2c87925-b3d1-11f1-81de-01aa75ed71a1/language-en",
+      "status": "te-beoordelen",
+      "reden": "Alleen de publicatiepagina gelezen; de pdf nog te vinden en te toetsen op werk en vaardigheden van docenten.",
+      "bekeken": "2026-11-30"
+    },
+    {
+      "titel": "Friend or foe? Evidence from the use of generative AI in learning and teaching",
+      "organisatie": "Europese Commissie, DG EAC",
+      "url": "https://op.europa.eu/en/publication-detail/-/publication/e1317635-b62b-11f1-81de-01aa75ed71a1/language-en",
+      "status": "te-beoordelen",
+      "reden": "Alleen de publicatiepagina gelezen; de pdf nog te vinden.",
+      "bekeken": "2026-11-30"
+    },
+    {
+      "titel": "Health at a Glance: Europe 2026 (hoofdstuk over AI)",
+      "organisatie": "OESO",
+      "url": "https://www.oecd.org/en/publications/",
+      "status": "te-beoordelen",
+      "reden": "Pagina niet bereikbaar (403); inhoud alleen via zoeksnippets, dus niets te verifiëren.",
+      "bekeken": "2026-11-30"
+    },
+    {
+      "titel": "Scaling Artificial Intelligence in Health",
+      "organisatie": "OESO",
+      "url": "https://www.oecd.org/en/publications/",
+      "status": "te-beoordelen",
+      "reden": "Pagina niet bereikbaar (403); nog te lezen.",
+      "bekeken": "2026-11-30"
+    },
+    {
+      "titel": "AI and Skills: What we know so far",
+      "organisatie": "OESO",
+      "url": "https://www.oecd.org/en/publications/ai-and-skills_f843b352-en/full-report.html",
+      "status": "te-beoordelen",
+      "reden": "Pagina niet bereikbaar (403); mogelijk relevant voor vaardigheden.",
+      "bekeken": "2026-11-30"
+    },
+    {
+      "titel": "GenAI in the research process: a survey of researchers' practices and perceptions",
+      "organisatie": "Andersen e.a., Technology in Society",
+      "url": "https://ideas.repec.org/a/eee/teinso/v81y2025ics0160791x2500003x.html",
+      "status": "te-beoordelen",
+      "reden": "Peer-reviewde enquête onder Deense onderzoekers (n=2.534) die goed past bij de sector Onderzoek; alleen de samenvatting gelezen, de tekst nog te vinden.",
+      "bekeken": "2026-11-30"
+    },
+    {
+      "titel": "Youth employment amidst cooling labour demand (box, ECB Economic Bulletin 5/2026)",
+      "organisatie": "Europese Centrale Bank",
+      "url": "https://www.ecb.europa.eu/press/economic-bulletin/focus/2026/html/ecb.ebbox202605_04~faa9ef5955.en.html",
+      "status": "te-beoordelen",
+      "reden": "Zegt zelf dat de daling van jeugdwerkgelegenheid in ict niet aan AI is toe te schrijven; zeer indirect over AI en werk.",
+      "bekeken": "2026-11-30"
+    },
+    {
+      "titel": "Zakelijke dienstverlening in de ban van AI en vergrijzing",
+      "organisatie": "ABN AMRO",
+      "url": "https://www.abnamro.nl/nl/zakelijk/insights/sectoren-en-trends/sectorprognoses/zakelijke-dienstverlening/zakelijke-dienstverlening-in-de-ban-van-ai-en-vergrijzing.html",
+      "status": "te-beoordelen",
+      "reden": "Pagina niet bereikbaar; inhoud alleen via een samenvatting van derden.",
+      "bekeken": "2026-11-30"
+    },
+    {
+      "titel": "Eurofound-analyse over generatieve AI en jeugdwerkgelegenheid in de EU27",
+      "organisatie": "Eurofound",
+      "url": "https://www.eurofound.europa.eu",
+      "status": "te-beoordelen",
+      "reden": "Primaire pagina niet bereikbaar (429); alleen een samenvatting van derden gezien.",
+      "bekeken": "2026-11-30"
+    },
+    {
+      "titel": "Skills empower workers in the AI revolution (Cedefop AI skills survey, policy brief)",
+      "organisatie": "Cedefop",
+      "url": "https://digital-skills-jobs.europa.eu/en/inspiration/research/skills-empower-workers-ai-revolution-first-findings-cedefops-ai-skills-survey",
+      "status": "te-beoordelen",
+      "reden": "Pagina niet bereikbaar (403); pdf op cedefop.europa.eu nog zoeken.",
+      "bekeken": "2026-11-30"
+    },
+    {
+      "titel": "Behoeften burgers omtrent AI in de zorg",
+      "organisatie": "Nivel",
+      "url": "https://www.nivel.nl/sites/default/files/bestanden/13394.pdf",
+      "status": "afgewezen",
+      "reden": "Gaat over wensen van burgers, niet over werk of taken van zorgprofessionals.",
+      "bekeken": "2026-11-30"
+    },
+    {
+      "titel": "AI in de zorg: hoe kijken burgers en professionals ernaar? (infographic)",
+      "organisatie": "Nivel",
+      "url": "https://www.nivel.nl/sites/default/files/bestanden/13420.pdf",
+      "status": "afgewezen",
+      "reden": "Infographic bij hetzelfde panel als het al opgenomen Nivel-rapport; vooral een burgervergelijking.",
+      "bekeken": "2026-11-30"
+    },
+    {
+      "titel": "AI in Accountancy: Strategische voorsprong voor een digitale toekomst",
+      "organisatie": "ING",
+      "url": "https://assets.ing.com/m/610fef3011777047/original/AI-in-Accountancy-Strategische-voorsprong-voor-een-digitale-toekomst.pdf",
+      "status": "afgewezen",
+      "reden": "Implementatiehandleiding voor accountantskantoren; geen onderzoek naar de impact op werk en het enige cijfer komt van een softwareleverancier.",
+      "bekeken": "2026-11-30"
+    },
+    {
+      "titel": "European AI Barometer 2025",
+      "organisatie": "EY",
+      "url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/es-es/insights/ai/documents/ey-european-ai-barometer-2025.pdf",
+      "status": "afgewezen",
+      "reden": "Meningsonderzoek over zorgen en training, ouder dan de scanperiode; zegt weinig over taken of vaardigheden per sector.",
+      "bekeken": "2026-11-30"
+    },
+    {
+      "titel": "Bridging Skill Gaps for the Future (SDN/2026/001)",
+      "organisatie": "IMF",
+      "url": "https://www.imf.org/-/media/files/publications/sdn/2026/english/sdnea2026001.pdf",
+      "status": "afgewezen",
+      "reden": "Vooral Amerikaanse vacaturedata; relevantie voor Nederland of West-Europa niet te bevestigen en pdf niet bereikbaar.",
+      "bekeken": "2026-11-30"
     }
   ]
 }

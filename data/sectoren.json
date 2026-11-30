@@ -1,5 +1,5 @@
 {
-  "bijgewerkt": "2026-11-27",
+  "bijgewerkt": "2026-11-30",
   "methode": {
     "halfwaardetijd_maanden": 18,
     "drempel": 0.05,
@@ -137,6 +137,10 @@
             "pagina": 1,
             "geverifieerd": true
           }
+        },
+        {
+          "id": "ilo-ai-nursing-de-2026",
+          "specificiteit": "sector"
         }
       ]
     },
@@ -291,6 +295,14 @@
             "pagina": 6,
             "geverifieerd": true
           }
+        },
+        {
+          "id": "onderwijs-staat-2026",
+          "specificiteit": "sector"
+        },
+        {
+          "id": "etf-skills-ai-2026",
+          "specificiteit": "generiek"
         }
       ]
     },
@@ -375,6 +387,10 @@
         },
         {
           "id": "uwv-regio-in-beeld-2026",
+          "specificiteit": "generiek"
+        },
+        {
+          "id": "ifo-econpol61-2026",
           "specificiteit": "generiek"
         }
       ]
@@ -472,6 +488,18 @@
             "pagina": 17,
             "geverifieerd": true
           }
+        },
+        {
+          "id": "tno-ai-praktijk-2026",
+          "specificiteit": "generiek"
+        },
+        {
+          "id": "etf-skills-ai-2026",
+          "specificiteit": "generiek"
+        },
+        {
+          "id": "ifo-econpol61-2026",
+          "specificiteit": "generiek"
         }
       ]
     },
@@ -574,6 +602,23 @@
           "citaat": {
             "tekst": "AI kan code genereren, waardoor eenvoudige programmeertaken minder vaak door mensen hoeven te worden uitgevoerd.",
             "pagina": 18,
+            "geverifieerd": true
+          }
+        },
+        {
+          "id": "tno-ai-praktijk-2026",
+          "specificiteit": "generiek"
+        },
+        {
+          "id": "etf-skills-ai-2026",
+          "specificiteit": "generiek"
+        },
+        {
+          "id": "ifo-econpol61-2026",
+          "specificiteit": "sector",
+          "citaat": {
+            "tekst": "AI tends to augment professional work, while it automates tasks in clerical support and IT occupations.",
+            "pagina": 4,
             "geverifieerd": true
           }
         }
@@ -1112,6 +1157,83 @@
         "geverifieerd": true
       },
       "omslag": "omslagen/uwv-regio-in-beeld-2026.jpg"
+    },
+    "onderwijs-staat-2026": {
+      "titel": "De Staat van het Onderwijs 2026",
+      "organisatie": "Inspectie van het Onderwijs",
+      "datum": "2026-04-15",
+      "datum_benaderd": true,
+      "url": "https://www.lowan.nl/wp-content/uploads/Staat-van-het-onderwijs-2026.pdf",
+      "bereik": "nl",
+      "brontype": "overheid",
+      "kern": "Ongeveer een kwart van de po-leraren en een derde van de vo-docenten gebruikt AI, vooral voor lesplannen, terwijl de meesten zeggen de kennis en vaardigheden te missen om AI effectief in te zetten.",
+      "citaat": {
+        "tekst": "Wel vindt een groot deel van de leraren (po: 88%; vo: 80%) dat zij nog niet over de benodigde kennis en vaardigheden beschikken om AI effectief in te zetten",
+        "pagina": 130,
+        "geverifieerd": true
+      },
+      "omslag": "omslagen/onderwijs-staat-2026.jpg"
+    },
+    "ilo-ai-nursing-de-2026": {
+      "titel": "Artificial Intelligence (AI) in the Nursing Profession in Germany (ILO Working Paper 161)",
+      "organisatie": "Internationale Arbeidsorganisatie (ILO)",
+      "datum": "2026-02-23",
+      "url": "https://www.ilo.org/sites/default/files/2026-02/wp161_web.pdf",
+      "bereik": "eu",
+      "brontype": "internationaal",
+      "kern": "Verpleegkundigen in Duitsland gebruiken veel minder AI dan andere beroepen, vooral voor tekstverwerking en diagnostiek; een verband met werkintensiteit is niet gevonden, bij een kleine steekproef van verpleegkundigen.",
+      "citaat": {
+        "tekst": "AI adoption among nurses is substantially lower than in other professions, with roughly half of nurses reporting AI use compared to nearly three-quarters of other employees.",
+        "pagina": 33,
+        "geverifieerd": true
+      },
+      "omslag": "omslagen/ilo-ai-nursing-de-2026.jpg"
+    },
+    "tno-ai-praktijk-2026": {
+      "titel": "AI in de praktijk: effecten op de productiviteit en kwaliteit van arbeid",
+      "organisatie": "TNO",
+      "datum": "2026-05-27",
+      "url": "https://publications.tno.nl/publication/34646074/4dSIohQS/TNO-2026-16678.pdf",
+      "bereik": "nl",
+      "brontype": "wetenschap",
+      "kern": "Casestudies bij vier Nederlandse organisaties laten soms zeer grote productiviteitswinst zien; de gevolgen voor de kwaliteit van het werk hangen af van organisatorische keuzes, niet van de technologie zelf.",
+      "citaat": {
+        "tekst": "De resultaten onderstrepen daarmee dat de impact van AI op de kwaliteit van de arbeid geen vast gegeven is, maar het resultaat van organisatorische keuzes.",
+        "pagina": 4,
+        "geverifieerd": true
+      },
+      "omslag": "omslagen/tno-ai-praktijk-2026.jpg"
+    },
+    "etf-skills-ai-2026": {
+      "titel": "Changing landscape of skills in the age of AI",
+      "organisatie": "European Training Foundation, met Cedefop, Eurofound, Europese Commissie, ILO en UNESCO",
+      "datum": "2026-08-13",
+      "url": "https://www.etf.europa.eu/sites/default/files/2026-09/Changing%20landscape%20of%20skills%20in%20the%20age%20of%20AI_ETF2026.pdf",
+      "bereik": "eu",
+      "brontype": "internationaal",
+      "kern": "Door AI groeit de vraag naar analytisch denken, toezicht op AI-uitkomsten en digitale en sociaal-emotionele vaardigheden, terwijl routinematige taken minder worden; AI-geletterdheid wordt een basisvaardigheid.",
+      "citaat": {
+        "tekst": "The depth of cognitive abilities expected from workers is increasing and becoming more diverse, often leading to a shift in the occupational structure towards roles that require advanced skills.",
+        "pagina": 5,
+        "geverifieerd": true
+      },
+      "omslag": "omslagen/etf-skills-ai-2026.jpg"
+    },
+    "ifo-econpol61-2026": {
+      "titel": "AI and the Labor Market: Productivity Driver or Job Killer? (EconPol Policy Report 61)",
+      "organisatie": "ifo Institut / CESifo",
+      "datum": "2026-11-08",
+      "datum_benaderd": true,
+      "url": "https://ifo.de/DocDL/EconPol_PolicyReport_61_AI_and_Labor_Market.pdf",
+      "bereik": "eu",
+      "brontype": "wetenschap",
+      "kern": "Duitse en Europese data tonen geen breed banenverlies in AI-blootgestelde beroepen, wel minder instroom van starters; AI vult professioneel werk aan en automatiseert taken in administratief en ict-werk.",
+      "citaat": {
+        "tekst": "Across the EU-27, we find first indications of fewer early-career hires in occupations where AI can automate tasks.",
+        "pagina": 3,
+        "geverifieerd": true
+      },
+      "omslag": "omslagen/ifo-econpol61-2026.jpg"
     }
   }
 }

@@ -50,11 +50,21 @@
       "rapporten": [
         {
           "id": "vws-ai-zorg-2025",
-          "specificiteit": "sector"
+          "specificiteit": "sector",
+          "citaat": {
+            "tekst": "We starten, conform de afspraken in het AZWA, in eerste instantie met een focus op het verlichten van de administratieve lasten in de zorg met AI.",
+            "pagina": 1,
+            "geverifieerd": true
+          }
         },
         {
           "id": "mi-ai-monitor-ggz-2026",
-          "specificiteit": "sector"
+          "specificiteit": "sector",
+          "citaat": {
+            "tekst": "De meeste AI-toepassingen richten zich op administratieve ondersteuning, verslaglegging, kennisontsluiting en voorbereiding van gesprekken.",
+            "pagina": 6,
+            "geverifieerd": true
+          }
         },
         {
           "id": "dnb-ai-nl-2026",
@@ -78,7 +88,12 @@
         },
         {
           "id": "uwv-ai-gebruik-2026",
-          "specificiteit": "sector"
+          "specificiteit": "sector",
+          "citaat": {
+            "tekst": "Deze voorbereiding van werknemers om met AI te werken gebeurt ten opzichte van het gemiddelde al een stuk vaker in de sectoren onderwijs, overheid en zorg.",
+            "pagina": 7,
+            "geverifieerd": true
+          }
         },
         {
           "id": "tno-genai-werk-2025",
@@ -90,7 +105,12 @@
         },
         {
           "id": "nivel-ai-zorg-2026",
-          "specificiteit": "sector"
+          "specificiteit": "sector",
+          "citaat": {
+            "tekst": "Ruim twee derde van de zorgprofessionals voelt zich onvoldoende voorbereid op de inzet van AI",
+            "pagina": 4,
+            "geverifieerd": true
+          }
         },
         {
           "id": "esb-levels-schokker-2026",
@@ -98,7 +118,12 @@
         },
         {
           "id": "who-europe-ai-health-2026",
-          "specificiteit": "sector"
+          "specificiteit": "sector",
+          "citaat": {
+            "tekst": "These figures highlight a general need to scale up training opportunities to equip the health workforce with the necessary AI skills.",
+            "pagina": 13,
+            "geverifieerd": true
+          }
         },
         {
           "id": "uva-innovatiemonitor-zorg-2026",
@@ -106,7 +131,12 @@
         },
         {
           "id": "nivel-ai-huisartsen-2026",
-          "specificiteit": "sector"
+          "specificiteit": "sector",
+          "citaat": {
+            "tekst": "biedt kansen om de werkdruk te verlichten, vooral rond triage, administratie en consultvoorbereiding",
+            "pagina": 1,
+            "geverifieerd": true
+          }
         }
       ]
     },
@@ -144,7 +174,12 @@
         },
         {
           "id": "mi-ai-monitor-ggz-2026",
-          "specificiteit": "sector"
+          "specificiteit": "sector",
+          "citaat": {
+            "tekst": "De belangrijkste drijfveer is het verminderen van werkdruk voor medewerkers.",
+            "pagina": 6,
+            "geverifieerd": true
+          }
         },
         {
           "id": "roa-hbo-ai-2026",
@@ -160,7 +195,12 @@
         },
         {
           "id": "uwv-ai-gebruik-2026",
-          "specificiteit": "sector"
+          "specificiteit": "sector",
+          "citaat": {
+            "tekst": "vallen de sectoren horeca, detailhandel, bouw en SJK (sociaal werk, jeugdzorg en kinderopvang) op",
+            "pagina": 4,
+            "geverifieerd": true
+          }
         },
         {
           "id": "tno-toekomst-werk-2026",
@@ -172,7 +212,12 @@
         },
         {
           "id": "research-in-practice-swe-ai-2026",
-          "specificiteit": "sector"
+          "specificiteit": "sector",
+          "citaat": {
+            "tekst": "The use of AI by social workers has the potential to provide efficiency gains, including improving the quality of case recording and making better use of case record data.",
+            "pagina": 3,
+            "geverifieerd": true
+          }
         }
       ]
     },
@@ -223,7 +268,12 @@
         },
         {
           "id": "uwv-ai-gebruik-2026",
-          "specificiteit": "sector"
+          "specificiteit": "sector",
+          "citaat": {
+            "tekst": "stijgt het aandeel werkgevers dat aangeeft in hoge of zeer hoge mate gebruik te (gaan) maken van AI het sterkst bij het openbaar bestuur, de financiële instellingen en het onderwijs",
+            "pagina": 4,
+            "geverifieerd": true
+          }
         },
         {
           "id": "tno-toekomst-werk-2026",
@@ -235,7 +285,12 @@
         },
         {
           "id": "voion-ai-vo-2025",
-          "specificiteit": "sector"
+          "specificiteit": "sector",
+          "citaat": {
+            "tekst": "Docenten blijven de regie houden over het grootste deel van de werkzaamheden.",
+            "pagina": 6,
+            "geverifieerd": true
+          }
         }
       ]
     },
@@ -262,7 +317,12 @@
       "rapporten": [
         {
           "id": "uwv-ai-voor-iedereen",
-          "specificiteit": "sector"
+          "specificiteit": "sector",
+          "citaat": {
+            "tekst": "Kennisintensieve sectoren, zoals de zakelijke dienstverlening, juridische en financiële sector en ICT, zullen vooral gevolgen merken.",
+            "pagina": 3,
+            "geverifieerd": true
+          }
         },
         {
           "id": "legal-benchmarks-2026",
@@ -286,7 +346,12 @@
         },
         {
           "id": "uwv-ai-gebruik-2026",
-          "specificiteit": "generiek"
+          "specificiteit": "generiek",
+          "citaat": {
+            "tekst": "Denk bijvoorbeeld aan mensen met adminstratief werk, klantcontactmedewerkers maar ook aan ICT'ers, juridische functies of financiële beroepen.",
+            "pagina": 5,
+            "geverifieerd": true
+          }
         },
         {
           "id": "tno-genai-werk-2025",
@@ -338,7 +403,12 @@
       "rapporten": [
         {
           "id": "dnb-ai-nl-2026",
-          "specificiteit": "sector"
+          "specificiteit": "sector",
+          "citaat": {
+            "tekst": "Vooral beroepen waarin informatie wordt verwerkt, geanalyseerd of geproduceerd scoren hoog, zoals softwareontwikkelaars, accountants en beleidsadviseurs.",
+            "pagina": 15,
+            "geverifieerd": true
+          }
         },
         {
           "id": "roa-hbo-ai-2026",
@@ -346,7 +416,12 @@
         },
         {
           "id": "uwv-ai-voor-iedereen",
-          "specificiteit": "sector"
+          "specificiteit": "sector",
+          "citaat": {
+            "tekst": "Met name beroepen waarin taal, data en routine centraal staan zijn kwetsbaar, zoals bijvoorbeeld bedrijfskundige en administratieve beroepen.",
+            "pagina": 9,
+            "geverifieerd": true
+          }
         },
         {
           "id": "esb-jongeren-genai-2026",
@@ -362,7 +437,12 @@
         },
         {
           "id": "uwv-ai-gebruik-2026",
-          "specificiteit": "sector"
+          "specificiteit": "sector",
+          "citaat": {
+            "tekst": "Tot slot is bij de financiële dienstverlening het aandeel werkgevers dat AI in hoge of zeer hoge mate gebruikt nu ook drie keer zo groot: nu 13%, toen 4%.",
+            "pagina": 4,
+            "geverifieerd": true
+          }
         },
         {
           "id": "tno-genai-werk-2025",
@@ -386,7 +466,12 @@
         },
         {
           "id": "uwv-regio-in-beeld-2026",
-          "specificiteit": "sector"
+          "specificiteit": "sector",
+          "citaat": {
+            "tekst": "AI kan financiële data analyseren en rapportages opstellen, waardoor de vraag naar deze functies kan dalen.",
+            "pagina": 17,
+            "geverifieerd": true
+          }
         }
       ]
     },
@@ -417,11 +502,21 @@
         },
         {
           "id": "dnb-ai-nl-2026",
-          "specificiteit": "sector"
+          "specificiteit": "sector",
+          "citaat": {
+            "tekst": "AI wordt vooral ingezet voor informatieverwerking, tekstproductie, samenvattingen, programmeren en andere cognitieve taken.",
+            "pagina": 10,
+            "geverifieerd": true
+          }
         },
         {
           "id": "uwv-ai-voor-iedereen",
-          "specificiteit": "sector"
+          "specificiteit": "sector",
+          "citaat": {
+            "tekst": "Dit geldt met name voor administratieve beroepen, financiële beroepen, juridische beroepen, klantenservicemedewerkers, consultants, ICT-beroepen en creatieve beroepen.",
+            "pagina": 3,
+            "geverifieerd": true
+          }
         },
         {
           "id": "roa-hbo-ai-2026",
@@ -437,7 +532,12 @@
         },
         {
           "id": "uwv-ai-gebruik-2026",
-          "specificiteit": "sector"
+          "specificiteit": "sector",
+          "citaat": {
+            "tekst": "Werkgevers uit de sectoren informatie en communicatie, specialistische zakelijke dienstverlening en de financiële dienstverlening maken op dit moment al het vaakst gebruik van AI.",
+            "pagina": 1,
+            "geverifieerd": true
+          }
         },
         {
           "id": "tno-genai-werk-2025",
@@ -449,7 +549,12 @@
         },
         {
           "id": "lf-tech-talent-europe-2026",
-          "specificiteit": "sector"
+          "specificiteit": "sector",
+          "citaat": {
+            "tekst": "Europe shows a contraction in entry-level technical roles (−3%), in contrast to a positive net effect of +14% in the rest of the world.",
+            "pagina": 5,
+            "geverifieerd": true
+          }
         },
         {
           "id": "esb-cnossen-starters-2026",
@@ -465,7 +570,12 @@
         },
         {
           "id": "uwv-regio-in-beeld-2026",
-          "specificiteit": "generiek"
+          "specificiteit": "generiek",
+          "citaat": {
+            "tekst": "AI kan code genereren, waardoor eenvoudige programmeertaken minder vaak door mensen hoeven te worden uitgevoerd.",
+            "pagina": 18,
+            "geverifieerd": true
+          }
         }
       ]
     },

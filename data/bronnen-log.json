@@ -504,6 +504,62 @@
       "status": "afgewezen",
       "reden": "Vooral Amerikaanse vacaturedata; relevantie voor Nederland of West-Europa niet te bevestigen en pdf niet bereikbaar.",
       "bekeken": "2026-11-30"
+    },
+    {
+      "titel": "Leidt AI tot minder banen? Bedrijven verwachten vaker het tegenovergestelde",
+      "organisatie": "RaboResearch",
+      "url": "https://www.rabobank.nl/kennis/d011559269-leidt-ai-tot-minder-banen-bedrijven-verwachten-vaker-het-tegenovergestelde",
+      "status": "te-beoordelen",
+      "reden": "Enquête onder ruim 1.300 bedrijven (nov. 2026); relevant, maar pagina was niet bereikbaar (403), dus nog niet gelezen.",
+      "bekeken": "2026-12-07"
+    },
+    {
+      "titel": "Living and working with AI (OpenUp Report 2026)",
+      "organisatie": "OpenUp",
+      "url": "https://openup.com/wp-content/uploads/2026/06/Living-and-working-with-AI_OpenUp-Report-2026.pdf",
+      "status": "afgewezen",
+      "reden": "Uitgave van een commerciële aanbieder van online hulpverlening; geen onafhankelijk onderzoek.",
+      "bekeken": "2026-12-07"
+    },
+    {
+      "titel": "Moritz Center AI Software Survey Report (sociaal werk, VS)",
+      "organisatie": "Moritz Center, UT Austin",
+      "url": "https://moritzcenter.utexas.edu/wp-content/uploads/2026/06/Moritz-Center-AI-SW-Survey-Report.pdf",
+      "status": "afgewezen",
+      "reden": "Amerikaanse enquête; zegt niets over Nederland of vergelijkbare West-Europese arbeidsmarkten.",
+      "bekeken": "2026-12-07"
+    },
+    {
+      "titel": "Houthoff AI Monitor (december 2025)",
+      "organisatie": "Houthoff",
+      "url": "https://www.dutchitchannel.nl/news/720720/rapport-houthoff-ai-dwingt-jurist-in-de-rol-van-strategisch-regisseur",
+      "status": "afgewezen",
+      "reden": "Onderzoek van een advocatenkantoor onder eigen relaties; alleen secundaire berichtgeving gelezen.",
+      "bekeken": "2026-12-07"
+    },
+    {
+      "titel": "Generative biology is here. Is the workforce ready?",
+      "organisatie": "World Economic Forum",
+      "url": "https://www.weforum.org/stories/2026/06/generative-biology-is-here-is-the-workforce-ready/",
+      "status": "afgewezen",
+      "reden": "Opiniërend artikel (stories), geen onderzoeksrapport.",
+      "bekeken": "2026-12-07"
+    },
+    {
+      "titel": "Life sciences AI momentum requires a workforce redesign (snap chart)",
+      "organisatie": "Bain & Company",
+      "url": "https://www.bain.com/insights/life-sciences-ai-momentum-requires-a-workforce-redesign-snap-chart/",
+      "status": "te-beoordelen",
+      "reden": "Consultancy-enquête onder 133 leidinggevenden, mondiaal; nog niet gelezen.",
+      "bekeken": "2026-12-07"
+    },
+    {
+      "titel": "AI-geletterdheidsraamwerk voor het onderwijs",
+      "organisatie": "Kennisnet / Universiteit Twente",
+      "url": "https://www.kennisnet.nl/app/uploads/Achtergrond-en-totstandkoming-raamwerk-AI-geletterdheid.pdf",
+      "status": "afgewezen",
+      "reden": "Raamwerk en handreiking, geen onderzoek naar de impact van AI op werk of vaardigheden.",
+      "bekeken": "2026-12-07"
     }
   ]
 }

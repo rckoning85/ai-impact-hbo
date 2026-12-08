@@ -15,23 +15,22 @@ Wijzig alleen bestanden in `data/` en `omslagen/`. Wijzig nooit HTML, CSS, JavaS
 
 ## Vaste weektaak
 
-Deze scan draait op een beperkt abonnement. Doe daarom elke week een vaste hoeveelheid werk, helemaal, in plaats
-van alles half. De achterstand krimpt zo elke week en wordt vanzelf ingehaald.
+Doe elke week een grondige scan. De tabel geeft het minimum per run; meer mag altijd. Een onderdeel half doen en
+dat pas achteraf melden is niet de bedoeling.
 
 | Onderdeel | Per run |
 |---|---|
 | Voorstellen (stap 1) | alle |
 | Zoekopdrachten per sector (stap 2) | minstens 2 (NL en EN), dunne sectoren 4 extra |
-| Sectorspecifieke organisaties (stap 2) | de 15 die het langst niet zijn doorzocht |
+| Sectorspecifieke organisaties (stap 2) | alle |
 | Kandidaten beoordelen (stap 3) | alle die je vindt |
-| Algemene citaten en voorpagina's van oudere rapporten (stap 4 en 5) | 5 rapporten |
-| Sectorcitaten (stap 4b) | 15 koppelingen |
-| Datums (stap 6) | 3 rapporten |
+| Algemene citaten en voorpagina's van oudere rapporten (stap 4 en 5) | alle die nog ontbreken |
+| Sectorcitaten (stap 4b) | minstens 40 koppelingen |
+| Datums (stap 6) | alle met `datum_benaderd` |
 
-Werk in deze volgorde: stap 1, 2, 3, dan citaten en voorpagina's van **nieuwe** rapporten (altijd, buiten het
-budget), dan de achterstand (stap 4, 4b, 5, 6), dan stap 7 en 8. Lukt een onderdeel niet (pagina geblokkeerd,
-geen pdf), tel het dan wel mee en ga door met het volgende; meld het in de samenvatting. Is het budget op en heb je
-nog ruimte, ga dan gerust door. Stop nooit vóór stap 8: een kleinere scan die gepusht is, is beter dan een grote
+Werk in deze volgorde: stap 1, 2, 3, dan citaten en voorpagina's van **nieuwe** rapporten (altijd, los van de
+tabel), dan de achterstand (stap 4, 4b, 5, 6), dan stap 7 en 8. Lukt een onderdeel niet (pagina geblokkeerd,
+geen pdf), tel het dan wel mee en ga door met het volgende; meld het in de samenvatting. Stop nooit vóór stap 8: een kleinere scan die gepusht is, is beter dan een grote
 die niet af is.
 
 ## Stappen
@@ -50,12 +49,11 @@ die niet af is.
    **Minimale grondigheid:** doe voor **elke** sector minstens twee eigen zoekopdrachten (Nederlands en Engels),
    dus niet alleen algemene.
    **Sectorspecifieke organisaties, op volgorde.** Organisaties met een veld `sectoren` zijn sectorspecifiek
-   (kennisinstituten, beroeps- en brancheorganisaties). Kies de 15 zonder veld `doorzocht`, of met de oudste
-   `doorzocht`-datum. Doe voor elk minstens één eigen zoekopdracht, bijvoorbeeld
+   (kennisinstituten, beroeps- en brancheorganisaties). Doe voor elk minstens één eigen zoekopdracht, bijvoorbeeld
    `<naam> kunstmatige intelligentie onderzoek` of `site:<domein van website> AI` (Engels voor buitenlandse
-   organisaties), in groepjes tegelijk. Zet daarna bij elk van die 15 `"doorzocht": "<datum van vandaag>"`,
+   organisaties), in groepjes tegelijk. Zet daarna bij elk `"doorzocht": "<datum van vandaag>"`,
    ook als de zoekopdracht niets opleverde of de site blokkeerde. Kijk bij deze organisaties terug tot 2023.
-   Noem in je eindsamenvatting welke 15 je hebt doorzocht en welke iets opleverden.
+   Noem in je eindsamenvatting hoeveel organisaties je hebt doorzocht en welke iets opleverden.
    Een standpunt, richtlijn of handreiking is geen onderzoek: neem alleen publicaties op die iets zeggen over
    de impact van AI op werk, taken of vaardigheden (bijvoorbeeld een enquête, monitor of verkenning).
    Voeg je zelf een organisatie toe aan `data/organisaties.json`, geef dan ook `sectoren` mee als die
@@ -81,8 +79,8 @@ die niet af is.
    - **Elke** kandidaat die je hebt bekeken komt dus óf in `rapporten`, óf in `bronnen-log`. Niets valt weg:
      de bronnenpagina laat bezoekers zien wat er is bekeken.
 
-Stap 4, 4b, 5 en 6 gelden voor nieuwe rapporten (altijd) en voor de achterstand bij oudere rapporten (tot het
-budget in de tabel bovenaan). Werk de achterstand af in volgorde van hoogste gewicht.
+Stap 4, 4b, 5 en 6 gelden voor nieuwe rapporten (altijd) en voor de achterstand bij oudere rapporten (volgens de
+tabel bovenaan). Werk de achterstand af in volgorde van hoogste gewicht.
 Is een rapport een webpagina zonder pdf, zoek dan de pdf van het onderliggende rapport op dezelfde site; is die
 er niet, sla citaat en voorpagina voor dat rapport over.
 
@@ -113,7 +111,7 @@ er niet, sla citaat en voorpagina voor dat rapport over.
    - Zegt het rapport niets specifieks over de sector (vaak bij `specificiteit` `generiek`), schrijf dan bij de koppeling
      `"citaat": { "geen": true }` zodat je hem een volgende keer overslaat; de site toont dan het algemene citaat.
    - Gebruik nooit hetzelfde citaat bij twee sectoren, behalve als het algemene citaat al sectorspecifiek is.
-   - Doe er per run 15 (zie de tabel bovenaan): eerst koppelingen met `specificiteit` `sector`, dan `generiek`.
+   - Doe er per run minstens 40 (zie de tabel bovenaan): eerst koppelingen met `specificiteit` `sector`, dan `generiek`.
      Een koppeling die je op `"geen": true` zet, telt mee.
 
 5. **Voorpagina's.** Voor elk rapport met een pdf en zonder `omslag`: maak van pagina 1 een jpg van 400 pixels
@@ -145,5 +143,5 @@ er niet, sla citaat en voorpagina voor dat rapport over.
      `Achterstand: X rapporten zonder citaat, Y zonder voorpagina, Z koppelingen zonder sectorcitaat, W organisaties nog nooit doorzocht.`
 
 Is er na het zoeken volgens stap 2 (inclusief de minimale grondigheid) echt niets nieuws, dan zet je alleen
-`bijgewerkt` en eventuele `bekeken`- en `doorzocht`-datums bij, werk je de achterstand af volgens het budget, en
+`bijgewerkt` en eventuele `bekeken`- en `doorzocht`-datums bij, werk je de achterstand af volgens de tabel, en
 push je dat.

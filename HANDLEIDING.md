@@ -21,8 +21,8 @@ Elke maandag om 07:00 (in de zomer 08:00) start de scan in de cloud, op je Claud
 3. een controle op GitHub (zonder AI) kijkt of alleen data en voorpagina's zijn gewijzigd en of alles klopt;
 4. zo ja, dan staat de nieuwe versie binnen een paar minuten online.
 
-De scan doet elke week een vaste hoeveelheid werk (15 organisaties, 15 sectorcitaten, 5 oudere rapporten),
-zodat hij binnen je Pro-limiet blijft en niets halverwege laat liggen. Aan het eind van zijn samenvatting staat
+De scan draait op Claude Opus en doet elke week een grondige ronde: alle organisaties, alle ontbrekende citaten
+en voorpagina's, en minstens 40 sectorcitaten. Aan het eind van zijn samenvatting staat
 de resterende achterstand; die hoort elke week kleiner te worden.
 
 Je hoeft niets te doen. Wil je zien wat er veranderde: open de scan via de link hierboven en kies de laatste run,

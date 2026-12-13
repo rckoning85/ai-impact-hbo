@@ -87,6 +87,11 @@ input[type=range]{width:150px;accent-color:var(--gold);height:32px}
 .big.next{background:var(--gold);color:#3b2a00;box-shadow:0 4px 0 #a07a14;padding:0 40px}
 .big.sm{background:var(--pan2);box-shadow:0 4px 0 #0a2b20;padding:0 18px}
 [hidden]{display:none!important}
+.fold{transition:max-height .3s ease,opacity .2s,padding .3s}
+header.fold,.bar.fold,.parts.fold{max-height:240px}
+body.focus header.fold,body.focus .bar.fold,body.focus .parts.fold{max-height:0;opacity:0;padding-top:0;padding-bottom:0;overflow:hidden}
+body.focus .ctrl .fold{display:none}
+body.focus .ctrl{padding-top:max(10px,env(safe-area-inset-top))}
 
 /* keyboard */
 .kb{flex:none;height:clamp(140px,30vh,250px);position:relative;display:flex;padding:0 6px 6px;gap:3px;border-top:4px solid var(--gold)}
@@ -124,7 +129,7 @@ input[type=range]{width:150px;accent-color:var(--gold);height:32px}
 </style>
 </head>
 <body>
-<header class="pad">
+<header class="pad fold">
   <h1><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2 6 15h5L4 24h10v6h4v-6h10l-7-9h5z" fill="#3fae6a"/><circle cx="16" cy="3" r="2.5" fill="#f6c445"/><circle cx="11" cy="20" r="1.8" fill="#e5383b"/><circle cx="21" cy="17" r="1.8" fill="#f6c445"/><circle cx="18" cy="22" r="1.8" fill="#e5383b"/></svg>Kerstpiano</h1>
   <div class="profs" id="profs"></div>
 </header>
@@ -149,7 +154,7 @@ input[type=range]{width:150px;accent-color:var(--gold);height:32px}
 </main>
 
 <main id="play" hidden>
-  <div class="bar pad">
+  <div class="bar pad fold">
     <button class="back" id="back" aria-label="Terug naar liedjes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg>Liedjes</button>
     <h2 id="title"></h2>
     <div class="seg" id="hands" role="group" aria-label="Handen">
@@ -157,20 +162,20 @@ input[type=range]{width:150px;accent-color:var(--gold);height:32px}
       <button data-l="2" aria-pressed="false">Beide handen</button>
     </div>
   </div>
-  <nav class="parts pad" id="parts" aria-label="Stukjes"></nav>
+  <nav class="parts pad fold" id="parts" aria-label="Stukjes"></nav>
   <div class="ctrl pad">
-    <div class="seg" id="modes" role="group" aria-label="Manier van oefenen">
+    <div class="seg fold" id="modes" role="group" aria-label="Manier van oefenen">
       <button data-m="listen" aria-pressed="false">Luisteren</button>
       <button data-m="step" aria-pressed="true">Stap voor stap</button>
       <button data-m="play" aria-pressed="false">Meespelen</button>
     </div>
-    <div class="tempo" id="tempoBox">
+    <div class="tempo fold" id="tempoBox">
       <label for="tempo">Snelheid</label>
       <input type="range" id="tempo" min="30" max="100" step="5" value="50">
       <output id="tempoOut" for="tempo"></output>
     </div>
-    <button class="tg" id="sound" aria-pressed="true">Geluid iPad</button>
-    <button class="tg" id="loop" aria-pressed="false">Herhalen</button>
+    <button class="tg fold" id="sound" aria-pressed="true">Geluid iPad</button>
+    <button class="tg fold" id="loop" aria-pressed="false">Herhalen</button>
     <div class="go">
       <button class="big sm" id="prev" hidden aria-label="Vorige noot">Terug</button>
       <button class="big next" id="next" hidden>Volgende</button>
@@ -461,6 +466,7 @@ $('loop').addEventListener('click',()=>{loop=!loop;$('loop').setAttribute('aria-
 function setGo(){
   const on=!!run;
   $('go').textContent=on?'Stop':'Start';
+  document.body.classList.toggle('focus',on);
   $('next').hidden=!(on&&run.mode==='step');$('prev').hidden=!(on&&run.mode==='step');
 }
 $('go').addEventListener('click',()=>{if(run)stop();else start()});

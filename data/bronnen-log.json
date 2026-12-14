@@ -712,6 +712,94 @@
       "status": "te-beoordelen",
       "reden": "Geen publicatiedatum of pdf gevonden; weinig over impact per functie.",
       "bekeken": "2026-12-14"
+    },
+    {
+      "titel": "EY 2026 Work Reimagined Survey",
+      "organisatie": "EY",
+      "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+      "status": "te-beoordelen",
+      "reden": "Mondiale werknemersenquête (21.500 werknemers, 70+ landen); alleen het persbericht gelezen, nog geen Nederlandse of Europese uitsplitsing gevonden.",
+      "bekeken": "2026-12-14"
+    },
+    {
+      "titel": "AI at Work 2026",
+      "organisatie": "Boston Consulting Group",
+      "url": "https://www.bcg.com/publications/2026/ai-at-work-why-strategy-matters-more-than-tools",
+      "status": "te-beoordelen",
+      "reden": "Mondiale enquête in 14 markten met een Benelux-uitsplitsing; de slides gaven een blokkade en zijn nog niet gelezen.",
+      "bekeken": "2026-12-14"
+    },
+    {
+      "titel": "Future of Work Trends 2026",
+      "organisatie": "Accenture",
+      "url": "https://www.accenture.com/content/dam/accenture/final/accenture-com/document-fy27/q1/Accenture-Future-of-Work-Report.pdf",
+      "status": "afgewezen",
+      "reden": "Mondiale werknemersenquête zonder uitsplitsing naar Nederland of Europa.",
+      "bekeken": "2026-12-14"
+    },
+    {
+      "titel": "De huidige stand van AI bij middelgrote bedrijven",
+      "organisatie": "KPMG",
+      "url": "https://assets.kpmg.com/content/dam/kpmgsites/nl/pdf/2026/de-huidige-stand-van-ai-bij-middelgrote-bedrijven.pdf.coredownload.inline.pdf",
+      "status": "afgewezen",
+      "reden": "Gaat over AI-adoptie bij een kleine groep middelgrote bedrijven, niet over de impact op werk of vaardigheden.",
+      "bekeken": "2026-12-14"
+    },
+    {
+      "titel": "Steeds meer Nederlandse organisaties verzilveren de waarde van AI (Global AI Pulse)",
+      "organisatie": "KPMG",
+      "url": "https://kpmg.com/nl/nl/over-ons/pers-en-media/persberichten/2026/07/steeds-meer-nederlandse-organisaties-verzilveren-de-waarde-van-a.html",
+      "status": "te-beoordelen",
+      "reden": "Alleen het persbericht gezien; bevat Nederlandse cijfers over veranderende functies en AI-vaardigheden, onderliggend rapport nog niet gelezen.",
+      "bekeken": "2026-12-14"
+    },
+    {
+      "titel": "AI-gebruik bedrijven ruim verdubbeld, sterkste toename in mkb",
+      "organisatie": "CBS",
+      "url": "https://www.cbs.nl/nl-nl/nieuws/2026/48/ai-gebruik-bedrijven-ruim-verdubbeld-sterkste-toename-in-mkb",
+      "status": "afgewezen",
+      "reden": "Gaat over AI-adoptie door bedrijven, niet over de impact op werk, taken of vaardigheden.",
+      "bekeken": "2026-12-14"
+    },
+    {
+      "titel": "Labor market implications of artificial intelligence: Sweden (Selected Issues Paper)",
+      "organisatie": "IMF",
+      "url": "https://www.imf.org/en/publications/selected-issues-papers/issues/2026/08/04/labor-market-implications-of-artificial-intelligence-sweden-578506",
+      "status": "te-beoordelen",
+      "reden": "IMF-site gaf een blokkade; relevant voor een vergelijkbare West-Europese arbeidsmarkt, nog niet gelezen.",
+      "bekeken": "2026-12-14"
+    },
+    {
+      "titel": "The impact of artificial intelligence on Finland's labor market (Selected Issues Paper)",
+      "organisatie": "IMF",
+      "url": "https://www.imf.org/-/media/files/publications/selected-issues-papers/2026/english/sipea2026003.pdf",
+      "status": "te-beoordelen",
+      "reden": "IMF-site gaf een blokkade; relevant voor een vergelijkbare West-Europese arbeidsmarkt, nog niet gelezen.",
+      "bekeken": "2026-12-14"
+    },
+    {
+      "titel": "Gebrek aan invloed op AI baart werknemers meer zorgen dan baanverlies",
+      "organisatie": "Randstad",
+      "url": "https://www.randstad.nl/over-randstad/pers/persberichten/2026/05/gebrek-aan-invloed-op-ai-baart-werknemers-meer-zorgen-dan-baanverlies",
+      "status": "afgewezen",
+      "reden": "Persbericht van een uitzendbureau over een eigen enquête; geen onderliggend rapport met methode gevonden.",
+      "bekeken": "2026-12-14"
+    },
+    {
+      "titel": "Gen Z and Millennial Survey 2026 (Nederland)",
+      "organisatie": "Deloitte",
+      "url": "https://www.deloitte.com/nl/nl/about/press-room/deloitte-gen-z-and-millennial-survey-2026.html",
+      "status": "te-beoordelen",
+      "reden": "Alleen het persbericht gezien (501 Nederlandse respondenten, AI-gebruik op het werk); onderliggend rapport nog niet gelezen.",
+      "bekeken": "2026-12-14"
+    },
+    {
+      "titel": "The State of AI in the Enterprise 2026",
+      "organisatie": "Deloitte",
+      "url": "https://www.deloitte.com/nl/en/about/press-room/the-state-of-ai-in-the-enterprise-2026.html",
+      "status": "afgewezen",
+      "reden": "Gaat over rendement van AI voor bedrijven, niet over werk of vaardigheden.",
+      "bekeken": "2026-12-14"
     }
   ]
 }

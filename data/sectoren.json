@@ -823,6 +823,22 @@
         {
           "id": "abnamro-loonkosten-ai-2026",
           "specificiteit": "generiek"
+        },
+        {
+          "id": "wef-fojr-2027",
+          "specificiteit": "generiek",
+          "citaat": {
+            "tekst": "Turning to expected job losses, these are concentrated in customer-facing and clerical work.",
+            "pagina": 25,
+            "geverifieerd": true
+          }
+        },
+        {
+          "id": "dn-ai-arbejdsmarked-2026",
+          "specificiteit": "generiek",
+          "citaat": {
+            "geen": true
+          }
         }
       ]
     },
@@ -1047,6 +1063,22 @@
         {
           "id": "pwc-ai-jobs-barometer-2026",
           "specificiteit": "generiek"
+        },
+        {
+          "id": "wef-fojr-2027",
+          "specificiteit": "generiek",
+          "citaat": {
+            "tekst": "Two software roles, web developers (-22%) and software testers (-16%), also appear among the fastest-declining job roles, suggesting that employers also anticipate disruption within technology occupations themselves.",
+            "pagina": 22,
+            "geverifieerd": true
+          }
+        },
+        {
+          "id": "dn-ai-arbejdsmarked-2026",
+          "specificiteit": "generiek",
+          "citaat": {
+            "geen": true
+          }
         }
       ]
     },
@@ -2163,6 +2195,36 @@
         "geverifieerd": true
       },
       "omslag": "omslagen/wodc-staat-notariaat-2026.jpg"
+    },
+    "wef-fojr-2027": {
+      "titel": "Future of Jobs Report 2027",
+      "organisatie": "World Economic Forum",
+      "datum": "2026-12-03",
+      "url": "https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2027.pdf",
+      "bereik": "mondiaal",
+      "brontype": "internationaal",
+      "kern": "Werkgevers verwachten tot 2032 per saldo banengroei, vooral in digitale en zorgberoepen, en krimp in administratief en klantgericht werk en zelfs in enkele softwareberoepen; ongeveer een op de zeven werkenden krijgt de nodige scholing niet.",
+      "citaat": {
+        "tekst": "This means that globally roughly one in seven workers is not expected to receive the training that they need (Figure 3.15).",
+        "pagina": 58,
+        "geverifieerd": true
+      },
+      "omslag": "omslagen/wef-fojr-2027.jpg"
+    },
+    "dn-ai-arbejdsmarked-2026": {
+      "titel": "Kunstig intelligens og arbejdsmarkedet: omstillingen er begyndt",
+      "organisatie": "Danmarks Nationalbank",
+      "datum": "2026-09-16",
+      "url": "https://www.nationalbanken.dk/en/news-and-knowledge/publications-and-speeches/analysis/2026/artificial-intelligence-and-the-labour-market-the-transition-has-begun",
+      "bereik": "eu",
+      "brontype": "overheid",
+      "kern": "Deense bedrijven die AI gaan gebruiken groeien daarna minder in personeel dan vergelijkbare bedrijven, maar de totale werkgelegenheid lijkt nog niet geraakt doordat werknemers elders aan de slag gaan.",
+      "citaat": {
+        "tekst": "På trods af udviklingen på virksomhedsniveau er der endnu ikke klare tegn på, at AI har påvirket den samlede beskæftigelse.",
+        "pagina": 1,
+        "geverifieerd": true
+      },
+      "omslag": "omslagen/dn-ai-arbejdsmarked-2026.jpg"
     }
   }
 }

@@ -1,5 +1,5 @@
 {
-  "bijgewerkt": "2026-12-07",
+  "bijgewerkt": "2026-12-14",
   "methode": {
     "halfwaardetijd_maanden": 18,
     "drempel": 0.05,
@@ -68,7 +68,12 @@
         },
         {
           "id": "dnb-ai-nl-2026",
-          "specificiteit": "generiek"
+          "specificiteit": "generiek",
+          "citaat": {
+            "tekst": "Sommige bedrijfstakken met veel werknemers, zoals handel en gezondheidszorg, maken relatief weinig gebruik van AI.",
+            "pagina": 10,
+            "geverifieerd": true
+          }
         },
         {
           "id": "roa-hbo-ai-2026",
@@ -76,15 +81,28 @@
         },
         {
           "id": "uwv-ai-voor-iedereen",
-          "specificiteit": "generiek"
+          "specificiteit": "generiek",
+          "citaat": {
+            "tekst": "Ook sectoren zoals gezondheidszorg, onderwijs en logistiek zullen impact ondervinden, hoewel hier met name ook nieuwe kansen kunnen ontstaan door efficiëntiewinst en verbeterde dienstverlening.",
+            "pagina": 3,
+            "geverifieerd": true
+          }
         },
         {
           "id": "ser-ai-werk-2025",
-          "specificiteit": "generiek"
+          "specificiteit": "generiek",
+          "citaat": {
+            "tekst": "Denk aan AI die een deel van de administratieve taken van een verpleegkundige in een ziekenhuis overneemt, waardoor die meer tijd overhoudt voor daadwerkelijke zorgverlening.",
+            "pagina": 133,
+            "geverifieerd": true
+          }
         },
         {
           "id": "ilo-genai-2025",
-          "specificiteit": "generiek"
+          "specificiteit": "generiek",
+          "citaat": {
+            "geen": true
+          }
         },
         {
           "id": "uwv-ai-gebruik-2026",
@@ -97,7 +115,10 @@
         },
         {
           "id": "tno-genai-werk-2025",
-          "specificiteit": "generiek"
+          "specificiteit": "generiek",
+          "citaat": {
+            "geen": true
+          }
         },
         {
           "id": "tno-toekomst-werk-2026",
@@ -114,7 +135,12 @@
         },
         {
           "id": "esb-levels-schokker-2026",
-          "specificiteit": "generiek"
+          "specificiteit": "generiek",
+          "citaat": {
+            "tekst": "Voor werkenden die te maken krijgen met substitutie is gerichte omscholing noodzakelijk richting kraptesectoren die minder AI-gevoelig zijn (zorg, techniek, onderwijs).",
+            "pagina": 328,
+            "geverifieerd": true
+          }
         },
         {
           "id": "who-europe-ai-health-2026",
@@ -140,7 +166,61 @@
         },
         {
           "id": "ilo-ai-nursing-de-2026",
-          "specificiteit": "sector"
+          "specificiteit": "sector",
+          "citaat": {
+            "tekst": "When nurses did use AI, applications focused primarily on text processing and diagnostic functions, though usage intensity remained notably lower across all categories.",
+            "pagina": 1,
+            "geverifieerd": true
+          }
+        },
+        {
+          "id": "oecd-ec-hag-europe-2026",
+          "specificiteit": "sector",
+          "citaat": {
+            "tekst": "Across the four dimensions, EU legal frameworks are further advanced than the national appraisal, evaluation and workforce capacity they presuppose.",
+            "pagina": 40,
+            "geverifieerd": true
+          }
+        },
+        {
+          "id": "mi-ai-monitor-ziekenhuizen-2026",
+          "specificiteit": "sector",
+          "citaat": {
+            "tekst": "AI wordt het meest toegepast binnen zorgadministratie en facturatie (80%).",
+            "pagina": 6,
+            "geverifieerd": true
+          }
+        },
+        {
+          "id": "nictiz-ai-registratielast-2025",
+          "specificiteit": "sector",
+          "citaat": {
+            "tekst": "Daarnaast is niet altijd duidelijk waarvoor de gewonnen tijd gebruikt moet worden.",
+            "pagina": 4,
+            "geverifieerd": true
+          }
+        },
+        {
+          "id": "nivel-regeldruk-ai-2025",
+          "specificiteit": "sector",
+          "citaat": {
+            "tekst": "Een aanzienlijk deel (41%) denkt dat AI in redelijke mate tot volledig een verschil kan maken.",
+            "pagina": 9,
+            "geverifieerd": true
+          }
+        },
+        {
+          "id": "nivel-beslisondersteuning-ouderenzorg-2026",
+          "specificiteit": "sector",
+          "citaat": {
+            "tekst": "Tegelijkertijd wordt breed benadrukt dat beslisondersteuning met AI het menselijke aspect van het vak niet kan vervangen.",
+            "pagina": 13,
+            "geverifieerd": true
+          }
+        },
+        {
+          "id": "jmir-genai-psychotherapie-2026",
+          "specificiteit": "generiek"
         }
       ]
     },
@@ -160,7 +240,8 @@
         "meer": [
           "digitale vaardigheden, ook om cliënten te helpen",
           "ethisch afwegen en privacybewustzijn",
-          "netwerk- en datavaardigheid"
+          "netwerk- en datavaardigheid",
+          "AI-verslagen controleren op fouten en vooringenomenheid"
         ],
         "minder": [
           "handmatige verslaglegging",
@@ -191,11 +272,17 @@
         },
         {
           "id": "ser-ai-werk-2025",
-          "specificiteit": "generiek"
+          "specificiteit": "generiek",
+          "citaat": {
+            "geen": true
+          }
         },
         {
           "id": "dnb-ai-nl-2026",
-          "specificiteit": "generiek"
+          "specificiteit": "generiek",
+          "citaat": {
+            "geen": true
+          }
         },
         {
           "id": "uwv-ai-gebruik-2026",
@@ -212,7 +299,10 @@
         },
         {
           "id": "nivel-ai-zorg-2026",
-          "specificiteit": "generiek"
+          "specificiteit": "generiek",
+          "citaat": {
+            "geen": true
+          }
         },
         {
           "id": "research-in-practice-swe-ai-2026",
@@ -222,6 +312,19 @@
             "pagina": 3,
             "geverifieerd": true
           }
+        },
+        {
+          "id": "ada-scribe-prejudice-2026",
+          "specificiteit": "sector",
+          "citaat": {
+            "tekst": "Social workers are currently responsible for the additional work of ensuring the accuracy and quality of outputs.",
+            "pagina": 7,
+            "geverifieerd": true
+          }
+        },
+        {
+          "id": "jmir-genai-psychotherapie-2026",
+          "specificiteit": "sector"
         }
       ]
     },
@@ -264,11 +367,17 @@
         },
         {
           "id": "ser-ai-werk-2025",
-          "specificiteit": "generiek"
+          "specificiteit": "generiek",
+          "citaat": {
+            "geen": true
+          }
         },
         {
           "id": "dnb-ai-nl-2026",
-          "specificiteit": "generiek"
+          "specificiteit": "generiek",
+          "citaat": {
+            "geen": true
+          }
         },
         {
           "id": "uwv-ai-gebruik-2026",
@@ -285,7 +394,12 @@
         },
         {
           "id": "esb-levels-schokker-2026",
-          "specificiteit": "generiek"
+          "specificiteit": "generiek",
+          "citaat": {
+            "tekst": "En hoe kunnen docenten, bijvoorbeeld door middel van procesgerichte assessments, onderscheid maken tussen oppervlakkig leren en diep begrip?",
+            "pagina": 329,
+            "geverifieerd": true
+          }
         },
         {
           "id": "voion-ai-vo-2025",
@@ -298,11 +412,38 @@
         },
         {
           "id": "onderwijs-staat-2026",
-          "specificiteit": "sector"
+          "specificiteit": "sector",
+          "citaat": {
+            "tekst": "Het gebruik van generatieve AI door leraren in het funderend onderwijs is nog beperkt.",
+            "pagina": 130,
+            "geverifieerd": true
+          }
         },
         {
           "id": "etf-skills-ai-2026",
-          "specificiteit": "generiek"
+          "specificiteit": "generiek",
+          "citaat": {
+            "tekst": "For example, teachers can use AI tools to shorten the time spent on drafting lesson plans and devote more time to one-on-one mentoring of students.",
+            "pagina": 23,
+            "geverifieerd": true
+          }
+        },
+        {
+          "id": "ec-friend-or-foe-2026",
+          "specificiteit": "sector",
+          "citaat": {
+            "tekst": "Only 29.7% of teachers in the EU engaged in continuous professional development activities on the use of AI for teaching and learning according to TALIS 2024.",
+            "pagina": 5,
+            "geverifieerd": true
+          }
+        },
+        {
+          "id": "cito-nakijken-ai-2026",
+          "specificiteit": "sector"
+        },
+        {
+          "id": "vlaanderen-maivo-2026",
+          "specificiteit": "sector"
         }
       ]
     },
@@ -342,7 +483,10 @@
         },
         {
           "id": "dnb-ai-nl-2026",
-          "specificiteit": "generiek"
+          "specificiteit": "generiek",
+          "citaat": {
+            "geen": true
+          }
         },
         {
           "id": "esb-jongeren-genai-2026",
@@ -354,7 +498,10 @@
         },
         {
           "id": "ser-ai-werk-2025",
-          "specificiteit": "generiek"
+          "specificiteit": "generiek",
+          "citaat": {
+            "geen": true
+          }
         },
         {
           "id": "uwv-ai-gebruik-2026",
@@ -367,7 +514,12 @@
         },
         {
           "id": "tno-genai-werk-2025",
-          "specificiteit": "sector"
+          "specificiteit": "sector",
+          "citaat": {
+            "tekst": "Bij Deloitte Legal verschuift het werk van junioren van uitzoekwerk naar controle.",
+            "pagina": 4,
+            "geverifieerd": true
+          }
         },
         {
           "id": "tno-toekomst-werk-2026",
@@ -375,23 +527,76 @@
         },
         {
           "id": "esb-cnossen-starters-2026",
-          "specificiteit": "generiek"
+          "specificiteit": "generiek",
+          "citaat": {
+            "tekst": "Ten tweede zijn de wel aanwezige significante veranderingen in de baankans vrijwel uitsluitend negatief, met uitzondering van hbo recht en mbo finance.",
+            "pagina": 315,
+            "geverifieerd": true
+          }
         },
         {
           "id": "esb-levels-schokker-2026",
-          "specificiteit": "generiek"
+          "specificiteit": "generiek",
+          "citaat": {
+            "tekst": "Een senior advocaat gebruikt AI wellicht voor jurisprudentieonderzoek maar weegt de relevantie op basis van zaakkennis en zijn professionele ervaring.",
+            "pagina": 328,
+            "geverifieerd": true
+          }
         },
         {
           "id": "etf-ai-labour-markets-2026",
-          "specificiteit": "generiek"
+          "specificiteit": "generiek",
+          "citaat": {
+            "tekst": "Thus, AI can take over the initial stages of research and medical, legal and financial analysis, but their finalisation would still require specialist 'elite experts'.",
+            "pagina": 7,
+            "geverifieerd": true
+          }
         },
         {
           "id": "uwv-regio-in-beeld-2026",
-          "specificiteit": "generiek"
+          "specificiteit": "generiek",
+          "citaat": {
+            "tekst": "Vooral administratieve, financiële, juridische, ICT-, marketing- en creatieve beroepen krijgen te maken met veranderingen in werkzaamheden.",
+            "pagina": 4,
+            "geverifieerd": true
+          }
         },
         {
           "id": "ifo-econpol61-2026",
+          "specificiteit": "generiek",
+          "citaat": {
+            "geen": true
+          }
+        },
+        {
+          "id": "uwv-ai-beroepen-2026",
+          "specificiteit": "sector",
+          "citaat": {
+            "tekst": "Wat blijkt: onder advocaten jonger dan 35 jaar neemt de WW niet sterker toe dan onder advocaten ouder dan 35 jaar.",
+            "pagina": 8,
+            "geverifieerd": true
+          }
+        },
+        {
+          "id": "rabo-ai-it-zakelijke-dienstverlening-2026",
+          "specificiteit": "sector"
+        },
+        {
+          "id": "rabo-werkenden-genai-2026",
           "specificiteit": "generiek"
+        },
+        {
+          "id": "abnamro-loonkosten-ai-2026",
+          "specificiteit": "generiek"
+        },
+        {
+          "id": "wodc-staat-notariaat-2026",
+          "specificiteit": "sector",
+          "citaat": {
+            "tekst": "Tot slot worden bedrijfseconomische factoren genoemd, zoals de krapte op de arbeidsmarkt en marktontwikkelingen zoals AI, die als grote ondernemersrisico's gezien worden.",
+            "pagina": 9,
+            "geverifieerd": true
+          }
         }
       ]
     },
@@ -445,11 +650,21 @@
         },
         {
           "id": "wef-fojr-2025",
-          "specificiteit": "generiek"
+          "specificiteit": "generiek",
+          "citaat": {
+            "tekst": "By contrast, respondents expect the fastest-declining roles to include various clerical roles, such as Cashiers and Ticket Clerks, alongside Administrative Assistants and Executive Secretaries, Printing Workers, and Accountants and Auditors.",
+            "pagina": 20,
+            "geverifieerd": true
+          }
         },
         {
           "id": "ser-ai-werk-2025",
-          "specificiteit": "generiek"
+          "specificiteit": "generiek",
+          "citaat": {
+            "tekst": "Een van de toepassingen is automatic call logging (ACL) in de klantenservice, waarbij met behulp van ChatGPT binnen enkele seconden na een telefoongesprek automatisch een gespreksnotitie wordt gegenereerd.",
+            "pagina": 49,
+            "geverifieerd": true
+          }
         },
         {
           "id": "uwv-ai-gebruik-2026",
@@ -462,7 +677,12 @@
         },
         {
           "id": "tno-genai-werk-2025",
-          "specificiteit": "generiek"
+          "specificiteit": "generiek",
+          "citaat": {
+            "tekst": "Bij het zorgonderdeel van a.s.r. kan het klantcontact naar eigen inschatting met 20% minder personeel verzorgd worden, terwijl de klantwaardering omhoog is gegaan.",
+            "pagina": 4,
+            "geverifieerd": true
+          }
         },
         {
           "id": "tno-toekomst-werk-2026",
@@ -470,15 +690,30 @@
         },
         {
           "id": "esb-cnossen-starters-2026",
-          "specificiteit": "sector"
+          "specificiteit": "sector",
+          "citaat": {
+            "tekst": "De enige wo-richtingen met een significante daling zijn te vinden in de bedrijfskundige hoek: management en administratie, marketing en verkoop, en finance en accounting.",
+            "pagina": 316,
+            "geverifieerd": true
+          }
         },
         {
           "id": "esb-levels-schokker-2026",
-          "specificiteit": "generiek"
+          "specificiteit": "generiek",
+          "citaat": {
+            "tekst": "In het hbo en wo betreft dit instapfuncties bij accountantskantoren, advocatenkantoren (legal research assistants, paralegals), mediabedrijven (copywriters, content producers), en financiële instellingen (junior analisten).",
+            "pagina": 327,
+            "geverifieerd": true
+          }
         },
         {
           "id": "etf-ai-labour-markets-2026",
-          "specificiteit": "generiek"
+          "specificiteit": "generiek",
+          "citaat": {
+            "tekst": "Moreover, women are overrepresented in clerical and admin roles that have a higher risk of automation.",
+            "pagina": 9,
+            "geverifieerd": true
+          }
         },
         {
           "id": "uwv-regio-in-beeld-2026",
@@ -491,14 +726,102 @@
         },
         {
           "id": "tno-ai-praktijk-2026",
-          "specificiteit": "generiek"
+          "specificiteit": "generiek",
+          "citaat": {
+            "tekst": "HelloPrint zet een AI-toepassing in voor het automatisch beantwoorden van klantvragen via chat en email en LINKIT gebruikt AI-toepassingen voor het automatisch genereren van aanbiedingsbrieven en projectomschrijvingen.",
+            "pagina": 4,
+            "geverifieerd": true
+          }
         },
         {
           "id": "etf-skills-ai-2026",
-          "specificiteit": "generiek"
+          "specificiteit": "generiek",
+          "citaat": {
+            "tekst": "In retail, marketing and advertising, AI enables personalised content creation, dynamic pricing, optimised advert targeting and provides 24/7 virtual assistance.",
+            "pagina": 11,
+            "geverifieerd": true
+          }
         },
         {
           "id": "ifo-econpol61-2026",
+          "specificiteit": "generiek",
+          "citaat": {
+            "tekst": "Nevertheless, clerical and IT support jobs have in the past offered young workers relatively well-paid entry points into the labor market.",
+            "pagina": 13,
+            "geverifieerd": true
+          }
+        },
+        {
+          "id": "uwv-ai-beroepen-2026",
+          "specificiteit": "sector",
+          "citaat": {
+            "tekst": "En in financiële beroepen verschuift het werk richting advies en interpretatie, terwijl routinematig analyse- en controlewerk deels wordt geautomatiseerd.",
+            "pagina": 2,
+            "geverifieerd": true
+          }
+        },
+        {
+          "id": "seo-innovatiemonitor-2026",
+          "specificiteit": "generiek",
+          "citaat": {
+            "tekst": "De AI-volwassenheid verschilt tussen sectoren, waarbij informatie & communicatie en zakelijke & financiële dienstverlening vooroplopen en industrie, agro & energie achterblijft.",
+            "pagina": 5,
+            "geverifieerd": true
+          }
+        },
+        {
+          "id": "jrc-rising-tide-2026",
+          "specificiteit": "generiek"
+        },
+        {
+          "id": "ec-esde-2026",
+          "specificiteit": "generiek",
+          "citaat": {
+            "geen": true
+          }
+        },
+        {
+          "id": "cedefop-ai-skills-survey-2025",
+          "specificiteit": "generiek",
+          "citaat": {
+            "geen": true
+          }
+        },
+        {
+          "id": "rabo-ai-banen-bedrijven-2026",
+          "specificiteit": "generiek"
+        },
+        {
+          "id": "rabo-ai-it-zakelijke-dienstverlening-2026",
+          "specificiteit": "sector"
+        },
+        {
+          "id": "rabo-werkenden-genai-2026",
+          "specificiteit": "generiek"
+        },
+        {
+          "id": "pwc-ai-jobs-barometer-2026",
+          "specificiteit": "generiek"
+        },
+        {
+          "id": "pwc-hopes-fears-2026",
+          "specificiteit": "generiek"
+        },
+        {
+          "id": "ddma-ddmo-2026",
+          "specificiteit": "sector",
+          "citaat": {
+            "tekst": "Toch blijven communicatie, samenwerking, creativiteit en strategisch denken de vaardigheden waarmee professionals hun toegevoegde waarde creëren, en daarmee menselijk van aard.",
+            "pagina": 5,
+            "geverifieerd": true
+          }
+        },
+        {
+          "id": "deloitte-cfo-survey-2026",
+          "specificiteit": "sector"
+        },
+        {
+          "id": "abnamro-loonkosten-ai-2026",
           "specificiteit": "generiek"
         }
       ]
@@ -526,7 +849,12 @@
       "rapporten": [
         {
           "id": "stanford-canaries-2026",
-          "specificiteit": "sector"
+          "specificiteit": "sector",
+          "citaat": {
+            "tekst": "However, employment has declined substantially for early-career workers in the occupations most exposed to AI, including but not limited to software development and customer support.",
+            "pagina": 31,
+            "geverifieerd": true
+          }
         },
         {
           "id": "dnb-ai-nl-2026",
@@ -556,7 +884,12 @@
         },
         {
           "id": "wef-fojr-2025",
-          "specificiteit": "generiek"
+          "specificiteit": "generiek",
+          "citaat": {
+            "tekst": "Technology-related roles are the fastest-growing jobs in percentage terms, including Big Data Specialists, Fintech Engineers, AI and Machine Learning Specialists and Software and Application Developers.",
+            "pagina": 6,
+            "geverifieerd": true
+          }
         },
         {
           "id": "uwv-ai-gebruik-2026",
@@ -569,7 +902,12 @@
         },
         {
           "id": "tno-genai-werk-2025",
-          "specificiteit": "generiek"
+          "specificiteit": "generiek",
+          "citaat": {
+            "tekst": "De nieuwste GenAI-systemen kunnen echter ook worden gebruikt voor creatieve en meer technische taken, zoals het ontwikkelen en debuggen van software en het schrijven van muziek of poëzie (OESO, 2023).",
+            "pagina": 13,
+            "geverifieerd": true
+          }
         },
         {
           "id": "tno-toekomst-werk-2026",
@@ -586,15 +924,30 @@
         },
         {
           "id": "esb-cnossen-starters-2026",
-          "specificiteit": "generiek"
+          "specificiteit": "generiek",
+          "citaat": {
+            "tekst": "Er is nauwelijks een negatieve verandering in de werkgelegenheid van journalisten, hbo- en wo-ICT-afgestudeerden of afgestudeerden in kunst en vormgeving.",
+            "pagina": 316,
+            "geverifieerd": true
+          }
         },
         {
           "id": "esb-levels-schokker-2026",
-          "specificiteit": "generiek"
+          "specificiteit": "generiek",
+          "citaat": {
+            "tekst": "Zo verdwijnen er door AI waarschijnlijk banen gericht op data-invoer en administratieve verwerking, standaardvertalingen, template-rapportages, basisprogrammeerwerk, code-generatie en klantenservicemedewerkers voor gestructureerde vragen.",
+            "pagina": 327,
+            "geverifieerd": true
+          }
         },
         {
           "id": "etf-ai-labour-markets-2026",
-          "specificiteit": "generiek"
+          "specificiteit": "generiek",
+          "citaat": {
+            "tekst": "It would temper the monopoly that doctors hold over medical care, lawyers over document production, software engineers over computer code, and professors over education.",
+            "pagina": 7,
+            "geverifieerd": true
+          }
         },
         {
           "id": "uwv-regio-in-beeld-2026",
@@ -607,11 +960,19 @@
         },
         {
           "id": "tno-ai-praktijk-2026",
-          "specificiteit": "generiek"
+          "specificiteit": "generiek",
+          "citaat": {
+            "geen": true
+          }
         },
         {
           "id": "etf-skills-ai-2026",
-          "specificiteit": "generiek"
+          "specificiteit": "generiek",
+          "citaat": {
+            "tekst": "The 'AI developer' profile is the most clearly defined, focusing on designing and building AI systems.",
+            "pagina": 6,
+            "geverifieerd": true
+          }
         },
         {
           "id": "ifo-econpol61-2026",
@@ -621,6 +982,71 @@
             "pagina": 4,
             "geverifieerd": true
           }
+        },
+        {
+          "id": "uwv-ai-beroepen-2026",
+          "specificiteit": "sector",
+          "citaat": {
+            "tekst": "In ICT-beroepen neemt het belang van zelf programmeren af ten gunste van het controleren, aanpassen en integreren van AI-gegenereerde code.",
+            "pagina": 2,
+            "geverifieerd": true
+          }
+        },
+        {
+          "id": "eurofound-it-sector-2026",
+          "specificiteit": "sector"
+        },
+        {
+          "id": "ec-digital-forensics-gap-2026",
+          "specificiteit": "sector",
+          "citaat": {
+            "tekst": "For example, a 99 % accurate AI response is still not usable if the reasoning and steps behind it cannot be demonstrated.",
+            "pagina": 20,
+            "geverifieerd": true
+          }
+        },
+        {
+          "id": "seo-innovatiemonitor-2026",
+          "specificiteit": "generiek",
+          "citaat": {
+            "tekst": "Wanneer we kijken naar hoeveel iedere sector bijdraagt aan het gemiddelde AI-gebruik, zien we dat informatie & communicatie en zakelijke & financiële dienstverlening bovengemiddeld scoren.",
+            "pagina": 31,
+            "geverifieerd": true
+          }
+        },
+        {
+          "id": "jrc-rising-tide-2026",
+          "specificiteit": "generiek"
+        },
+        {
+          "id": "ec-esde-2026",
+          "specificiteit": "generiek",
+          "citaat": {
+            "geen": true
+          }
+        },
+        {
+          "id": "cedefop-ai-skills-survey-2025",
+          "specificiteit": "generiek",
+          "citaat": {
+            "geen": true
+          }
+        },
+        {
+          "id": "ecb-youth-employment-2026",
+          "specificiteit": "generiek"
+        },
+        {
+          "id": "rabo-ai-banen-bedrijven-2026",
+          "specificiteit": "generiek"
+        },
+        {
+          "id": "rabo-ai-it-zakelijke-dienstverlening-2026",
+          "specificiteit": "sector"
+        },
+        {
+          "id": "pwc-ai-jobs-barometer-2026",
+          "specificiteit": "generiek"
         }
       ]
     },
@@ -651,11 +1077,17 @@
         },
         {
           "id": "dnb-ai-nl-2026",
-          "specificiteit": "generiek"
+          "specificiteit": "generiek",
+          "citaat": {
+            "geen": true
+          }
         },
         {
           "id": "wef-fojr-2025",
-          "specificiteit": "generiek"
+          "specificiteit": "generiek",
+          "citaat": {
+            "geen": true
+          }
         },
         {
           "id": "oecd-eo-2026",
@@ -663,15 +1095,24 @@
         },
         {
           "id": "ilo-genai-2025",
-          "specificiteit": "generiek"
+          "specificiteit": "generiek",
+          "citaat": {
+            "geen": true
+          }
         },
         {
           "id": "uwv-ai-gebruik-2026",
-          "specificiteit": "generiek"
+          "specificiteit": "generiek",
+          "citaat": {
+            "geen": true
+          }
         },
         {
           "id": "tno-genai-werk-2025",
-          "specificiteit": "generiek"
+          "specificiteit": "generiek",
+          "citaat": {
+            "geen": true
+          }
         },
         {
           "id": "tno-toekomst-werk-2026",
@@ -683,7 +1124,23 @@
         },
         {
           "id": "skills-england-life-sciences-2026",
-          "specificiteit": "sector"
+          "specificiteit": "sector",
+          "citaat": {
+            "tekst": "This is leading to growing demand for hybrid \"science and data/AI\" roles, alongside skills in governance, regulatory compliance, and the responsible use of AI in highly regulated environments.",
+            "pagina": 3,
+            "geverifieerd": true
+          }
+        },
+        {
+          "id": "jrc-ai-scientific-research-2025",
+          "specificiteit": "generiek"
+        },
+        {
+          "id": "erc-ai-in-science-2023",
+          "specificiteit": "generiek",
+          "citaat": {
+            "geen": true
+          }
         }
       ]
     },
@@ -696,7 +1153,7 @@
         "Lectoraten en kenniscentra (praktijkgericht onderzoek)"
       ],
       "omvat": "Deze sector omvat het praktijkgericht onderzoek van de lectoraten en kenniscentra van Hogeschool Leiden.",
-      "zin": "vooral het kennisintensieve werk te versnellen, zoals zoeken, analyseren en schrijven, al is er nog weinig onderzoek dat specifiek over het onderzoeksvak zelf gaat.",
+      "zin": "vooral het zoek-, analyse-, programmeer- en schrijfwerk van onderzoekers te versnellen, terwijl scholing, afspraken en controle op de betrouwbaarheid van AI nog achterblijven.",
       "vaardigheden": {
         "meer": [
           "AI-uitkomsten kritisch controleren",
@@ -714,11 +1171,17 @@
         },
         {
           "id": "tno-genai-werk-2025",
-          "specificiteit": "generiek"
+          "specificiteit": "generiek",
+          "citaat": {
+            "geen": true
+          }
         },
         {
           "id": "dnb-ai-nl-2026",
-          "specificiteit": "generiek"
+          "specificiteit": "generiek",
+          "citaat": {
+            "geen": true
+          }
         },
         {
           "id": "tno-toekomst-werk-2026",
@@ -726,11 +1189,17 @@
         },
         {
           "id": "uwv-ai-gebruik-2026",
-          "specificiteit": "generiek"
+          "specificiteit": "generiek",
+          "citaat": {
+            "geen": true
+          }
         },
         {
           "id": "ilo-genai-2025",
-          "specificiteit": "generiek"
+          "specificiteit": "generiek",
+          "citaat": {
+            "geen": true
+          }
         },
         {
           "id": "mpg-ai-research-2026",
@@ -738,7 +1207,35 @@
         },
         {
           "id": "uwv-regio-in-beeld-2026",
-          "specificiteit": "generiek"
+          "specificiteit": "generiek",
+          "citaat": {
+            "geen": true
+          }
+        },
+        {
+          "id": "rathenau-regie-ai-wetenschap-2026",
+          "specificiteit": "sector",
+          "citaat": {
+            "tekst": "In de huidige situatie worden wetenschappers (halfslachtig) aangemoedigd om GenAI te gebruiken, zonder dat de randvoorwaarden aanwezig zijn om hier op een verantwoorde wijze effectief de vruchten van te plukken.",
+            "pagina": 7,
+            "geverifieerd": true
+          }
+        },
+        {
+          "id": "andersen-genai-onderzoeksproces-2025",
+          "specificiteit": "sector"
+        },
+        {
+          "id": "esb-economen-ai-2025",
+          "specificiteit": "sector"
+        },
+        {
+          "id": "jrc-ai-scientific-research-2025",
+          "specificiteit": "sector"
+        },
+        {
+          "id": "erc-ai-in-science-2023",
+          "specificiteit": "sector"
         }
       ]
     }
@@ -1166,7 +1663,6 @@
       "titel": "De Staat van het Onderwijs 2026",
       "organisatie": "Inspectie van het Onderwijs",
       "datum": "2026-04-15",
-      "datum_benaderd": true,
       "url": "https://www.lowan.nl/wp-content/uploads/Staat-van-het-onderwijs-2026.pdf",
       "bereik": "nl",
       "brontype": "overheid",
@@ -1253,6 +1749,420 @@
         "geverifieerd": true
       },
       "omslag": "omslagen/skills-england-life-sciences-2026.jpg"
+    },
+    "uwv-ai-beroepen-2026": {
+      "titel": "De impact van AI op beroepen: wat we nu weten",
+      "organisatie": "UWV",
+      "datum": "2026-12-09",
+      "url": "https://www.uwv.nl/assets-kai/files/0d270a28-fb80-4a4d-8b2a-a34c47e49c8b/impact-van-ai-op-beroepen-wat-we-nu-weten.pdf",
+      "bereik": "nl",
+      "brontype": "overheid",
+      "kern": "UWV ziet AI nu al terug in WW- en vacaturecijfers van onder meer klantcontact, controllers, financieel analisten en marketing; bij ICT'ers en juristen spelen ook andere oorzaken mee en verschuift vooral het werk.",
+      "citaat": {
+        "tekst": "De belangrijkste impact van AI lijkt niet het verdwijnen van complete beroepen, maar het verschuiven van werkzaamheden binnen beroepen.",
+        "pagina": 2,
+        "geverifieerd": true
+      },
+      "omslag": "omslagen/uwv-ai-beroepen-2026.jpg"
+    },
+    "eurofound-it-sector-2026": {
+      "titel": "IT sector in focus: Evolution of the EU's digital workforce",
+      "organisatie": "Eurofound",
+      "datum": "2026-07-16",
+      "datum_benaderd": true,
+      "url": "https://eurofound.link/ef26006",
+      "bereik": "eu",
+      "brontype": "internationaal",
+      "kern": "ICT-specialisten in de EU gebruiken generatieve AI veel vaker dan andere werkenden; AI raakt vooral routinematig instapwerk, terwijl tekorten aan senioren en specialisten in cybersecurity, AI en cloud blijven."
+    },
+    "ec-digital-forensics-gap-2026": {
+      "titel": "Digital Forensics: Gap analysis",
+      "organisatie": "Europese Commissie (DG HOME) en Europol",
+      "datum": "2026-10-16",
+      "url": "https://www.europol.europa.eu/cms/sites/default/files/documents/Digital-forensics-gap-analysis.pdf",
+      "bereik": "eu",
+      "brontype": "internationaal",
+      "kern": "Digitaal forensisch onderzoekers in de EU houden de technologie moeilijk bij; AI levert nuttige aanwijzingen op, maar vraagt om logging, reproduceerbaarheid en menselijke verificatie, en om meer opleiding.",
+      "citaat": {
+        "tekst": "AI must be used transparently, with full traceability, documentation, and manual verification where necessary, to maintain trust in investigative outcomes and compliance with legal frameworks.",
+        "pagina": 19,
+        "geverifieerd": true
+      },
+      "omslag": "omslagen/ec-digital-forensics-gap-2026.jpg"
+    },
+    "oecd-ec-hag-europe-2026": {
+      "titel": "Health at a Glance: Europe 2026",
+      "organisatie": "OESO en Europese Commissie",
+      "datum": "2026-11-25",
+      "url": "https://health.ec.europa.eu/state-health-eu/health-glance-europe/health-glance-europe-2026_en",
+      "bereik": "eu",
+      "brontype": "internationaal",
+      "kern": "In de meeste EU-landen worden zorgmedewerkers nog nauwelijks op AI voorbereid; verpleegkundigen voelen zich minder vertrouwd met AI dan artsen en de benodigde kennis verschilt per rol.",
+      "citaat": {
+        "tekst": "The evidence therefore cautions against treating the health workforce as a single group with uniform training needs.",
+        "pagina": 43,
+        "geverifieerd": true
+      },
+      "omslag": "omslagen/oecd-ec-hag-europe-2026.jpg"
+    },
+    "mi-ai-monitor-ziekenhuizen-2026": {
+      "titel": "AI Monitor Ziekenhuizen 2026",
+      "organisatie": "M&I/Partners",
+      "datum": "2026-03-13",
+      "datum_benaderd": true,
+      "url": "https://mxi.nl/uploads/files/publication/ai-monitor-ziekenhuizen-2026.pdf",
+      "bereik": "nl",
+      "brontype": "consultancy",
+      "kern": "Ziekenhuizen zetten AI vooral in voor administratie om de werkdruk te verlagen; ze verwachten veel voor medewerkers, maar spraakgestuurd rapporteren wordt nog door weinig zorgverleners echt gebruikt.",
+      "citaat": {
+        "tekst": "Het daadwerkelijke gebruik is vooralsnog beperkt: gemiddeld gebruikt 21% van de beoogde zorgverleners de technologie actief.",
+        "pagina": 7,
+        "geverifieerd": true
+      },
+      "omslag": "omslagen/mi-ai-monitor-ziekenhuizen-2026.jpg"
+    },
+    "nictiz-ai-registratielast-2025": {
+      "titel": "AI-systemen tegen registratielast: verkenning gebaseerd op de Nictiz uitvraag 2024",
+      "organisatie": "Nictiz",
+      "datum": "2025-05-22",
+      "url": "https://www.nictiz.nl/document/ai-systemen-tegen-registratielast-verkenningpdf",
+      "bereik": "nl",
+      "brontype": "onderzoeksbureau",
+      "kern": "Zorgprofessionals verwachten dat AI, vooral spraakgestuurd rapporteren, registratietijd en saai werk vermindert; opschaling blijft achter door gebrek aan acceptatie, kennis en vaardigheden.",
+      "citaat": {
+        "tekst": "Ze verwachten tijd te besparen, saai werk te vermijden en meer grip op werk te hebben.",
+        "pagina": 4,
+        "geverifieerd": true
+      },
+      "omslag": "omslagen/nictiz-ai-registratielast-2025.jpg"
+    },
+    "nivel-regeldruk-ai-2025": {
+      "titel": "Zorgprofessionals willen meer acties tegen regeldruk en zijn verdeeld over inzet van AI",
+      "organisatie": "Nivel",
+      "datum": "2025-04-08",
+      "datum_benaderd": true,
+      "url": "https://www.nivel.nl/nl/publicatie/zorgprofessionals-willen-meer-acties-tegen-regeldruk-en-zijn-verdeeld-over-inzet-van-ai",
+      "bereik": "nl",
+      "brontype": "wetenschap",
+      "kern": "Eind 2024 werkte maar 9% van de verpleegkundigen, verzorgenden en praktijkondersteuners met AI; ze zijn verdeeld over hoeveel AI de registratielast kan verminderen.",
+      "citaat": {
+        "tekst": "Slechts 9% geeft aan momenteel met kunstmatige intelligentie (AI) te werken (figuur 2).",
+        "pagina": 8,
+        "geverifieerd": true
+      },
+      "omslag": "omslagen/nivel-regeldruk-ai-2025.jpg"
+    },
+    "nivel-beslisondersteuning-ouderenzorg-2026": {
+      "titel": "Digitale beslisondersteuning voor specialisten ouderengeneeskunde: ervaringen, wensen en behoeften",
+      "organisatie": "Nivel",
+      "datum": "2026-06-02",
+      "datum_benaderd": true,
+      "url": "https://www.nivel.nl/sites/default/files/bestanden/13361_0.pdf",
+      "bereik": "nl",
+      "brontype": "wetenschap",
+      "kern": "Specialisten ouderengeneeskunde zien AI vooral als hulp bij administratie en tijdsbesparing; het gebruik is nog minimaal en het menselijke aspect van het vak blijft volgens hen onvervangbaar.",
+      "citaat": {
+        "tekst": "Met name administratieve taken, communicatie en het verzamelen en ordenen van informatie worden genoemd als gebieden waar AI kan ontlasten.",
+        "pagina": 18,
+        "geverifieerd": true
+      },
+      "omslag": "omslagen/nivel-beslisondersteuning-ouderenzorg-2026.jpg"
+    },
+    "ec-friend-or-foe-2026": {
+      "titel": "Friend or foe? Evidence from the use of generative artificial intelligence in learning and teaching",
+      "organisatie": "Europese Commissie (DG EAC)",
+      "datum": "2026-09-22",
+      "url": "https://op.europa.eu/en/publication-detail/-/publication/e1317635-b62b-11f1-81de-01aa75ed71a1/language-en",
+      "bereik": "eu",
+      "brontype": "internationaal",
+      "kern": "Generatieve AI kan leraren ontlasten bij lesvoorbereiding en administratie, maar het controleren van AI-output kost ook tijd; leraren blijven onmisbaar en hun scholing in AI schiet tekort.",
+      "citaat": {
+        "tekst": "Teachers need substantial initial and continuous professional development to make full use of the benefits offered by genAI.",
+        "pagina": 5,
+        "geverifieerd": true
+      },
+      "omslag": "omslagen/ec-friend-or-foe-2026.jpg"
+    },
+    "cito-nakijken-ai-2026": {
+      "titel": "Nakijken met AI: een verkenning van scenario's voor de centrale eindexamens vo",
+      "organisatie": "Stichting Cito (CitoLab)",
+      "datum": "2026-02-01",
+      "datum_benaderd": true,
+      "url": "https://cito.nl/media/h5ejnh2z/publiek-boo-nakijken-met-ai.pdf",
+      "bereik": "nl",
+      "brontype": "onderzoeksbureau",
+      "kern": "Docenten en andere betrokkenen zien kansen voor AI om het tijdrovende nakijken van eindexamens efficiënter en consistenter te maken, mits eerst laag-risicotoepassingen en met behoud van de autonomie van de beoordelaar.",
+      "citaat": {
+        "tekst": "Stakeholders zien mogelijkheden voor AI om de consistentie en efficiëntie in het nakijkproces te verbeteren.",
+        "pagina": 3,
+        "geverifieerd": true
+      },
+      "omslag": "omslagen/cito-nakijken-ai-2026.jpg"
+    },
+    "vlaanderen-maivo-2026": {
+      "titel": "AI in het Vlaamse onderwijs: MAIVO-onderzoek 2025",
+      "organisatie": "Vlaamse overheid, Departement Onderwijs en Vorming",
+      "datum": "2026-11-17",
+      "datum_benaderd": true,
+      "url": "https://www.vlaanderen.be/Publication/30839",
+      "bereik": "eu",
+      "brontype": "overheid",
+      "kern": "Vlaamse leraren gebruiken AI vooral voor voorbereidend werk, zoals lesmateriaal maken en lessen voorbereiden; een minderheid voelt zich bekwaam en de meesten willen professionalisering rond AI.",
+      "citaat": {
+        "tekst": "Leraren gebruiken AI in functie van voorbereidende taken.",
+        "pagina": 1,
+        "geverifieerd": true
+      },
+      "omslag": "omslagen/vlaanderen-maivo-2026.jpg"
+    },
+    "ada-scribe-prejudice-2026": {
+      "titel": "Scribe and prejudice? Exploring the use of AI transcription tools in social care",
+      "organisatie": "Ada Lovelace Institute",
+      "datum": "2026-02-11",
+      "url": "https://www.adalovelaceinstitute.org/report/scribe-and-prejudice/",
+      "bereik": "eu",
+      "brontype": "onderzoeksbureau",
+      "kern": "In Britse gemeenten besparen sociaal werkers met AI-transcriptie tijd op verslaglegging, maar zij blijven volledig verantwoordelijk voor fouten en vooringenomenheid in dossiers en het controleren kost soms weer tijd.",
+      "citaat": {
+        "tekst": "Most of the social workers were enthusiastic about efficiency gains from the reduction in time spent on administrative tasks by using the tools.",
+        "pagina": 40,
+        "geverifieerd": true
+      },
+      "omslag": "omslagen/ada-scribe-prejudice-2026.jpg"
+    },
+    "jmir-genai-psychotherapie-2026": {
+      "titel": "Generative AI adoption in psychotherapy practice among mental health professionals: multicountry cross-sectional survey",
+      "organisatie": "Blease e.a. (Uppsala University, Universität Basel e.a.), JMIR Mental Health",
+      "datum": "2026-09-30",
+      "url": "https://doi.org/10.2196/105052",
+      "bereik": "mondiaal",
+      "brontype": "wetenschap",
+      "kern": "Ruim de helft van 766 psychotherapeuten, vooral uit Duitsland, gebruikt generatieve AI, vooral voor behandelplanning en administratie; de meeste gebruikers ervaren minder werkdruk, maar bijna niemand kreeg scholing."
+    },
+    "rathenau-regie-ai-wetenschap-2026": {
+      "titel": "Regie over AI in de wetenschap: drie toekomstbeelden om nu keuzes te maken",
+      "organisatie": "Rathenau Instituut",
+      "datum": "2026-10-29",
+      "url": "https://www.rathenau.nl/nl/werking-van-het-wetenschapssysteem/wetenschap-van-de-toekomst/regie-over-ai-de-wetenschap",
+      "bereik": "nl",
+      "brontype": "wetenschap",
+      "kern": "Rathenau schetst drie toekomstbeelden voor generatieve AI in de Nederlandse wetenschap en concludeert dat onderzoekers worden aangemoedigd AI te gebruiken zonder goede randvoorwaarden zoals scholing en een gedragscode.",
+      "citaat": {
+        "tekst": "Bestuurders en beleidsmakers besteden volop aandacht aan de impact van GenAI op de wetenschap, maar hun inspanningen zijn voornamelijk reactief en gericht op de korte termijn.",
+        "pagina": 4,
+        "geverifieerd": true
+      },
+      "omslag": "omslagen/rathenau-regie-ai-wetenschap-2026.jpg"
+    },
+    "andersen-genai-onderzoeksproces-2025": {
+      "titel": "Generative Artificial Intelligence (GenAI) in the research process: a survey of researchers' practices and perceptions",
+      "organisatie": "Andersen e.a. (Aarhus University e.a.), Technology in Society",
+      "datum": "2025-01-08",
+      "url": "https://doi.org/10.1016/j.techsoc.2025.102813",
+      "bereik": "eu",
+      "brontype": "wetenschap",
+      "kern": "Een enquête onder ruim 2.500 Deense onderzoekers laat zien dat GenAI vooral wordt geaccepteerd voor taalredactie en data-analyse, minder voor onderzoeksontwerp en peerreview; jonge onderzoekers gebruiken het meer."
+    },
+    "esb-economen-ai-2025": {
+      "titel": "Economen gebruiken AI vooral om te schrijven en te programmeren",
+      "organisatie": "ESB",
+      "datum": "2025-10-24",
+      "url": "https://esb.nu/economen-gebruiken-ai-vooral-om-te-schrijven-en-en-te-programmeren/",
+      "bereik": "nl",
+      "brontype": "wetenschap",
+      "kern": "Een niet-representatieve ESB-enquête onder 174 Nederlandse economische onderzoekers toont dat 82 procent generatieve AI gebruikt, vooral voor programmeren, herschrijven en samenvatten, met tijdwinst als belangrijkste reden."
+    },
+    "jrc-ai-scientific-research-2025": {
+      "titel": "The role of artificial intelligence in scientific research",
+      "organisatie": "Europese Commissie, Joint Research Centre",
+      "datum": "2025-10-08",
+      "url": "https://publications.jrc.ec.europa.eu/repository/handle/JRC143482",
+      "bereik": "eu",
+      "brontype": "internationaal",
+      "kern": "AI verandert elke fase van wetenschappelijk onderzoek en versnelt het werk, maar brengt risico's als hallucinaties en minder kritisch denken; onderzoeksteams hebben hybride vaardigheden nodig: AI én domeinkennis."
+    },
+    "erc-ai-in-science-2023": {
+      "titel": "Foresight: use and impact of artificial intelligence in the scientific process",
+      "organisatie": "European Research Council",
+      "datum": "2023-12-01",
+      "datum_benaderd": true,
+      "url": "https://erc.europa.eu/sites/default/files/2023-12/AI_in_science.pdf",
+      "bereik": "eu",
+      "brontype": "internationaal",
+      "kern": "De meeste door de ERC gefinancierde onderzoekers die AI gebruiken verwachten dat AI het wetenschappelijk proces versnelt, onder meer bij programmeren en schrijven; slechts de helft krijgt daarbij steun van de eigen instelling.",
+      "citaat": {
+        "tekst": "Many respondents noted that AI as coding or programming aid, spurred by developments in natural language processing, will be (and already is) an essential support to accelerate research.",
+        "pagina": 6,
+        "geverifieerd": true
+      },
+      "omslag": "omslagen/erc-ai-in-science-2023.jpg"
+    },
+    "seo-innovatiemonitor-2026": {
+      "titel": "Nederlandse Innovatie Monitor 2026: vaardiger met AI en weerbaarder, maar weinig vernieuwend",
+      "organisatie": "SEO Economisch Onderzoek en UvA (ACBI)",
+      "datum": "2026-11-19",
+      "url": "https://www.uva.nl/asset/nederlandse-innovatie-monitor-2026",
+      "bereik": "nl",
+      "brontype": "wetenschap",
+      "kern": "In bijna negen op de tien Nederlandse organisaties gebruiken werknemers AI, gemiddeld bijna drie uur per week; leidinggevenden verwachten productiviteitswinst, maar ook banenverlies, vooral in juniorfuncties.",
+      "citaat": {
+        "tekst": "Bedrijven verwachten de grootste productiviteitswinst bij junior medewerkers, maar voorzien juist voor deze groep ook het grootste verlies aan banen.",
+        "pagina": 25,
+        "geverifieerd": true
+      },
+      "omslag": "omslagen/seo-innovatiemonitor-2026.jpg"
+    },
+    "jrc-rising-tide-2026": {
+      "titel": "A rising tide: revisiting the occupational impact of AI in the generative era",
+      "organisatie": "Europese Commissie, Joint Research Centre",
+      "datum": "2026-07-31",
+      "url": "https://doi.org/10.1016/j.strueco.2026.07.016",
+      "bereik": "eu",
+      "brontype": "internationaal",
+      "kern": "De blootstelling van Europese beroepen aan AI stijgt sinds 2015 en versneld sinds generatieve AI; hoogopgeleide beroepen zijn het meest blootgesteld, maar ook administratieve en dienstverlenende functies."
+    },
+    "ec-esde-2026": {
+      "titel": "Employment and social developments in Europe: annual review 2026",
+      "organisatie": "Europese Commissie (DG EMPL)",
+      "datum": "2026-10-12",
+      "url": "https://op.europa.eu/en/publication-detail/-/publication/a14a470f-c6ac-11f1-bfcb-01aa75ed71a1/language-en",
+      "bereik": "eu",
+      "brontype": "internationaal",
+      "kern": "Ongeveer drie op de tien EU-werkenden gebruiken AI, in Nederland meer; waar AI werk aanvult kan het banen beter maken, maar instapbanen in AI-gevoelige sectoren staan onder druk.",
+      "citaat": {
+        "tekst": "In the EU, record rates of AI use for work are close to 36% in Sweden and the Netherlands.",
+        "pagina": 80,
+        "geverifieerd": true
+      },
+      "omslag": "omslagen/ec-esde-2026.jpg"
+    },
+    "cedefop-ai-skills-survey-2025": {
+      "titel": "Skills empower workers in the AI revolution: first findings from Cedefop's AI skills survey",
+      "organisatie": "Cedefop",
+      "datum": "2025-03-06",
+      "datum_benaderd": true,
+      "url": "https://www.cedefop.europa.eu/files/9201_en.pdf",
+      "bereik": "eu",
+      "brontype": "internationaal",
+      "kern": "Een enquête onder werknemers in elf EU-landen laat zien dat AI vooral taken en vaardigheden verandert; veel werknemers merken taakverandering door AI, maar hebben beperkte kennis van AI.",
+      "citaat": {
+        "tekst": "While there will be some employment destruction, for most jobs in European labour markets AI means the transformation of tasks and skills (Pouliakas, 2018).",
+        "pagina": 4,
+        "geverifieerd": true
+      },
+      "omslag": "omslagen/cedefop-ai-skills-survey-2025.jpg"
+    },
+    "ecb-youth-employment-2026": {
+      "titel": "Youth employment amidst cooling labour demand (ECB Economic Bulletin 5/2026)",
+      "organisatie": "Europese Centrale Bank",
+      "datum": "2026-08-06",
+      "datum_benaderd": true,
+      "url": "https://www.ecb.europa.eu/press/economic-bulletin/focus/2026/html/ecb.ebbox202605_04~faa9ef5955.en.html",
+      "bereik": "eu",
+      "brontype": "overheid",
+      "kern": "De zwakkere werkgelegenheid onder jongeren in de eurozone is vooral conjunctureel; het bewijs is nog te beperkt om die aan generatieve AI toe te schrijven, al daalde jongerenwerk in ICT duidelijk."
+    },
+    "rabo-ai-banen-bedrijven-2026": {
+      "titel": "Leidt AI tot minder banen? Bedrijven verwachten vaker het tegenovergestelde",
+      "organisatie": "RaboResearch",
+      "datum": "2026-11-23",
+      "url": "https://www.rabobank.nl/kennis/d011559269-leidt-ai-tot-minder-banen-bedrijven-verwachten-vaker-het-tegenovergestelde",
+      "bereik": "nl",
+      "brontype": "onderzoeksbureau",
+      "kern": "Uit een enquête onder ruim 1.300 Nederlandse bedrijven blijkt dat AI-gebruikers vaker groei dan krimp van hun personeel verwachten; krimp wordt vooral verwacht in administratie, gegevensverwerking en juniorfuncties."
+    },
+    "rabo-ai-it-zakelijke-dienstverlening-2026": {
+      "titel": "Hoe AI de sectoren IT en zakelijke dienstverlening verandert",
+      "organisatie": "RaboResearch",
+      "datum": "2026-06-25",
+      "datum_benaderd": true,
+      "url": "https://www.rabobank.nl/kennis/d011532294-hoe-ai-de-sectoren-it-en-zakelijke-dienstverlening-verandert",
+      "bereik": "nl",
+      "brontype": "onderzoeksbureau",
+      "kern": "Een groot deel van de taken in de zakelijke dienstverlening heeft hoog AI-potentieel; in accountancy, advocatuur en advies verschuift het werk van uitvoeren naar adviseren en daalt de vraag naar junior- en ondersteunende functies."
+    },
+    "rabo-werkenden-genai-2026": {
+      "titel": "Een kwart van de werkenden gebruikt vaak nieuwe technologie zoals GenAI",
+      "organisatie": "RaboResearch",
+      "datum": "2026-02-19",
+      "datum_benaderd": true,
+      "url": "https://www.rabobank.nl/kennis/d011514607-een-kwart-van-de-werkenden-gebruikt-vaak-nieuwe-technologie-zoals-genai",
+      "bereik": "nl",
+      "brontype": "onderzoeksbureau",
+      "kern": "Het aandeel Nederlandse werkenden dat vaak technologie zoals generatieve AI gebruikt, steeg van 9 naar 24 procent; ruim een op de tien verwacht dat het eigen beroep overbodig wordt."
+    },
+    "pwc-ai-jobs-barometer-2026": {
+      "titel": "AI Jobs Barometer 2026 (Nederland)",
+      "organisatie": "PwC",
+      "datum": "2026-07-30",
+      "url": "https://www.pwc.nl/nl/actueel-en-publicaties/themas/digitalisering/ai-jobs-barometer.html",
+      "bereik": "nl",
+      "brontype": "consultancy",
+      "kern": "Het aandeel Nederlandse vacatures dat AI-vaardigheden vraagt stijgt beperkt, maar in sterk aan AI blootgestelde beroepen veranderen de gevraagde vaardigheden veel sneller dan elders."
+    },
+    "pwc-hopes-fears-2026": {
+      "titel": "Hopes & Fears 2026 (Nederland)",
+      "organisatie": "PwC",
+      "datum": "2026-09-29",
+      "url": "https://www.pwc.nl/nl/actueel-en-publicaties/themas/de-toekomst-van-werk/hopes-and-fears-2026.html",
+      "bereik": "nl",
+      "brontype": "consultancy",
+      "kern": "Ruim de helft van de Nederlandse werkenden gebruikte AI op het werk, maar weinigen doen dat intensief; ongeveer een derde ziet AI als risico voor de eigen baan."
+    },
+    "ddma-ddmo-2026": {
+      "titel": "Data-Driven Marketing Onderzoek (DDMO) 2026",
+      "organisatie": "DDMA",
+      "datum": "2026-07-10",
+      "url": "https://ddma.nl/kennisbank/onderzoeken/ddmo-2026/",
+      "bereik": "nl",
+      "brontype": "onderzoeksbureau",
+      "kern": "De meeste Nederlandse marketingprofessionals gebruiken AI en verwachten dat het hun werk binnen drie jaar fundamenteel verandert; communicatie, samenwerking, creativiteit en strategisch denken blijven de belangrijkste vaardigheden.",
+      "citaat": {
+        "tekst": "De meerderheid van de sector verwacht dat AI de eigen werkzaamheden de komende jaren fundamenteel zal veranderen.",
+        "pagina": 5,
+        "geverifieerd": true
+      },
+      "omslag": "omslagen/ddma-ddmo-2026.jpg"
+    },
+    "deloitte-cfo-survey-2026": {
+      "titel": "CFO Survey najaar 2026: Dutch Perspective",
+      "organisatie": "Deloitte",
+      "datum": "2026-12-07",
+      "datum_benaderd": true,
+      "url": "https://www.deloitte.com/content/dam/assets-zone2/nl/en/docs/services/boardroom-programs/deloitte-nl-cfo-survey-autumn-2026-nl.pdf",
+      "bereik": "nl",
+      "brontype": "consultancy",
+      "kern": "Nederlandse CFO's zetten AI vooral in voor transactieverwerking en standaardrapportages; groei gaat minder vaak samen met extra personeel, en talent met AI-kennis wordt doorslaggevend.",
+      "citaat": {
+        "tekst": "AI zelf zal overigens niet de kloof tussen bedrijven vergroten, maar talent met de juiste AI-kennis kan dat wel.",
+        "pagina": 2,
+        "geverifieerd": true
+      },
+      "omslag": "omslagen/deloitte-cfo-survey-2026.jpg"
+    },
+    "abnamro-loonkosten-ai-2026": {
+      "titel": "Hoge loonkosten dwingen ondernemers tot AI-gebruik",
+      "organisatie": "ABN AMRO",
+      "datum": "2026-11-19",
+      "url": "https://www.abnamro.nl/nl/zakelijk/insights/sectoren-en-trends/sectorprognoses/alle-sectoren/hoge-loonkosten-dwingen-ondernemers-tot-ai-gebruik.html",
+      "bereik": "nl",
+      "brontype": "onderzoeksbureau",
+      "kern": "Slechts een klein deel van de Nederlandse bedrijven gebruikt AI structureel; bij adviseurs, accountants en advocaten zet AI de tarieven onder druk en nemen adviesbureaus minder starters aan."
+    },
+    "wodc-staat-notariaat-2026": {
+      "titel": "Staat van het notariaat deel II: toegang tot en kwaliteit van het beroep van de notaris",
+      "organisatie": "WODC (uitgevoerd door Pro Facto en Universiteit Utrecht)",
+      "datum": "2026-03-24",
+      "url": "https://repository.wodc.nl/server/api/core/bitstreams/bff49170-1e7b-4d1d-a4ad-f46f795597bd/content",
+      "bereik": "nl",
+      "brontype": "overheid",
+      "kern": "Notarissen zien dat automatisering en AI routinewerk overnemen en tijd vrijmaken voor inhoudelijk werk, maar AI is voor hen vooral een hulpmiddel en ook een ondernemersrisico.",
+      "citaat": {
+        "tekst": "Meerdere notarissen geven in gesprekken aan AI te gebruiken in hun dagelijkse werkzaamheden.",
+        "pagina": 70,
+        "geverifieerd": true
+      },
+      "omslag": "omslagen/wodc-staat-notariaat-2026.jpg"
     }
   }
 }

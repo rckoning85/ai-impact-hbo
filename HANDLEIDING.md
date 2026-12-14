@@ -9,6 +9,7 @@ Korte uitleg over hoe de site werkt en wat je kunt doen als er iets misgaat. Pro
 | De website | https://rckoning85.github.io/ai-impact-hbo/ |
 | Het project (alle bestanden) | https://github.com/rckoning85/ai-impact-hbo |
 | De wekelijkse scan | https://claude.ai/code/routines/trig_01N4VgYjbRfnGAp24meXyH68 |
+| De tweede ronde van de scan | https://claude.ai/code/routines/trig_01LW2B9NWSGds9EoKHyTb59s |
 | Hoe bronnen worden gewogen | [METHODE.md](METHODE.md) |
 | Wat de scan precies doet | [SCAN.md](SCAN.md) |
 

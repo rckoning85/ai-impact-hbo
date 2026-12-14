@@ -25,6 +25,10 @@ De scan draait op Claude Opus en doet elke week een grondige ronde: alle organis
 en voorpagina's, en minstens 40 sectorcitaten. Aan het eind van zijn samenvatting staat
 de resterende achterstand; die hoort elke week kleiner te worden.
 
+Omdat een run maximaal 200 keer kan zoeken, volgt om 08:00 (in de zomer 09:00) een **tweede ronde** die afmaakt
+wat de eerste niet afkreeg, te beginnen met de algemene bronnen. Wat elke ronde af heeft, staat in
+`data/scan-voortgang.json`.
+
 Je hoeft niets te doen. Wil je zien wat er veranderde: open de scan via de link hierboven en kies de laatste run,
 of kijk op GitHub bij **Commits**.
 

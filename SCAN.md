@@ -33,6 +33,59 @@ tabel), dan de achterstand (stap 4, 4b, 5, 6), dan stap 7 en 8. Lukt een onderde
 geen pdf), tel het dan wel mee en ga door met het volgende; meld het in de samenvatting. Stop nooit vóór stap 8: een kleinere scan die gepusht is, is beter dan een grote
 die niet af is.
 
+## Zoekbudget en twee rondes
+
+Een run kan maximaal **200 zoekopdrachten** (WebSearch) doen. Daarom draait de scan elke maandag in twee rondes:
+
+- **Ronde 1** (07:00) volgt de volgorde hierboven.
+- **Ronde 2** (08:00) maakt af wat ronde 1 niet afkreeg; zie *Ronde 2* hieronder.
+
+Houd in beide rondes bij hoeveel zoekopdrachten je hebt gedaan. Bij **180** zoek je niet verder: noteer wat nog
+open staat in `data/scan-voortgang.json` en ga met wat je hebt door naar de achterstand (die vraagt vooral
+WebFetch, geen zoekopdrachten) en daarna naar stap 7 en 8.
+
+**Voortgang vastleggen.** Schrijf in stap 8 (in elke ronde) `data/scan-voortgang.json`:
+
+```json
+{
+  "datum": "JJJJ-MM-DD",
+  "ronde": 1,
+  "zoekopdrachten": 0,
+  "klaar": {
+    "voorstellen": true,
+    "algemene_zoekopdrachten": true,
+    "sectoren": ["gezondheidszorg", "recht"],
+    "dunne_sectoren": true,
+    "te_beoordelen_opnieuw_bekeken": true,
+    "achterstand": false
+  },
+  "open": ["korte zin per onderdeel dat nog niet af is"]
+}
+```
+
+- `algemene_zoekopdrachten`: de algemene zoekopdrachten (niet per sector) en alle algemene organisaties
+  (zonder `sectoren`) zijn gedaan.
+- `sectoren`: de ids van de sectoren waarvoor de twee eigen zoekopdrachten (NL en EN) zijn gedaan.
+- Welke organisaties zijn doorzocht staat al in hun veld `doorzocht`. Zet dat veld ook bij **algemene**
+  organisaties (zonder `sectoren`) als je bij ze hebt gezocht.
+
+## Ronde 2
+
+Ronde 2 begint met `data/scan-voortgang.json` van main (ronde 1 is dan al gepubliceerd).
+
+- Staat daar niet de datum van vandaag, dan is ronde 1 mislukt of niet gedraaid: doe dan een gewone, volledige
+  scan volgens dit hele document, en zet in de voortgang `"ronde": 2`.
+- Staat er wel de datum van vandaag, sla dan alles over wat al klaar is en werk de rest af in **deze volgorde**:
+  1. **Algemene bronnen eerst**: de algemene organisaties (zonder `sectoren`) waarvan `doorzocht` niet de datum
+     van vandaag is, en de algemene zoekopdrachten als `algemene_zoekopdrachten` nog niet klaar is;
+  2. de sectoren die nog niet in `klaar.sectoren` staan, en de extra zoekopdrachten voor dunne sectoren;
+  3. de sectorspecifieke organisaties waarvan `doorzocht` niet de datum van vandaag is;
+  4. opnieuw bekijken van `te-beoordelen`-items, als dat nog niet klaar is;
+  5. de achterstand (stap 4, 4b, 5, 6) volgens de tabel, voor zover ronde 1 die niet haalde;
+  6. stap 7 en 8.
+- Is alles al klaar, werk dan alleen de achterstand verder af (stap 4, 4b, 5, 6) en rond af met stap 8.
+- Push naar de tak `claude/scan-<JJJJ-MM-DD>-ronde2`.
+
 ## Stappen
 
 1. **Voorstellen.** Verwerk elk item in `data/voorstellen.json` met `"verwerkt": false`:
@@ -132,10 +185,12 @@ er niet, sla citaat en voorpagina voor dat rapport over.
 
 8. **Afronden.**
    - Zet `bijgewerkt` in `data/sectoren.json` op de datum van vandaag.
+   - Schrijf `data/scan-voortgang.json` (zie *Zoekbudget en twee rondes*), ook als alles af is.
    - Controleer dat elk JSON-bestand geldig is (bijvoorbeeld `python3 -m json.tool bestand > /dev/null`) en dat
      elke `id` in de sectoren bestaat in `rapporten`.
    - Commit met een Nederlandse boodschap die kort samenvat wat er veranderde, en push naar de tak
-     `claude/scan-<JJJJ-MM-DD>` (bijvoorbeeld `git push origin HEAD:claude/scan-2026-11-30`).
+     `claude/scan-<JJJJ-MM-DD>` (bijvoorbeeld `git push origin HEAD:claude/scan-2026-11-30`; in ronde 2
+     `claude/scan-<JJJJ-MM-DD>-ronde2`).
      Een GitHub-controle publiceert de wijzigingen daarna automatisch.
    - Sluit af met een korte samenvatting: nieuwe bronnen, afgewezen bronnen, gewijzigde zinnen (oud en nieuw),
      toegevoegde citaten (algemeen en per sector) en voorpagina's, en wat niet lukte.

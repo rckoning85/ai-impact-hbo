@@ -33,6 +33,30 @@ tabel), dan de achterstand (stap 4, 4b, 5, 6), dan stap 7 en 8. Lukt een onderde
 geen pdf), tel het dan wel mee en ga door met het volgende; meld het in de samenvatting. Stop nooit vóór stap 8: een kleinere scan die gepusht is, is beter dan een grote
 die niet af is.
 
+## Zoekbudget en vervolgbeurten
+
+Het aantal webzoekopdrachten per beurt is begrensd (ongeveer 200), en subagents die in dezelfde beurt draaien
+delen dat budget. Een volledige scan past daar niet altijd in. Werk daarom zo:
+
+- **Begin met openstaand werk.** Lees aan het begin `data/scan-voortgang.json` (als het bestaat). Staan daar open
+  onderdelen van een eerdere beurt, doe die dan eerst, vóór je nieuwe zoekopdrachten start.
+- **Verdeel het budget.** Start niet meer dan drie zoekagents tegelijk, en geef elk een duidelijk afgebakende lijst
+  (sectoren of organisaties). Laat de algemene organisaties (de organisaties zonder `sectoren`) nooit als laatste
+  over: zet ze in een eigen agent of doe ze zelf, zodat ze niet wegvallen als het budget opraakt.
+- **Raakt het budget op** (een zoekopdracht of agent meldt dat de limiet bereikt is), stop dan met zoeken en
+  schrijf in `data/scan-voortgang.json` precies wat nog open staat, bijvoorbeeld:
+  ```json
+  { "scan": "2026-12-14", "open": [
+      { "onderdeel": "stap 2 algemeen", "items": ["WRR", "CBS", "DNB"] },
+      { "onderdeel": "stap 3 kandidaat", "items": ["https://…"] } ] }
+  ```
+  Werk daarna de rest af die geen zoekopdrachten vraagt (citaten, voorpagina's, datums, stap 7 en 8) en push.
+- **Volgende beurt.** Een nieuwe beurt (een vervolgbericht, een tweede geplande run of de scan van volgende week)
+  begint met de open items uit `data/scan-voortgang.json`, verwerkt ze volgens stap 2 en 3, pusht naar dezelfde tak
+  `claude/scan-<datum uit "scan">` en haalt de afgeronde items uit het bestand. Is alles af, zet dan `"open": []`.
+- **Meld het.** Noem in de samenvatting en de notificatie welke onderdelen naar een volgende beurt zijn
+  doorgeschoven.
+
 ## Stappen
 
 1. **Voorstellen.** Verwerk elk item in `data/voorstellen.json` met `"verwerkt": false`:

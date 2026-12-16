@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Kerstpiano</title>
-<meta name="claude:search" content="Een oefenapp om bekende kerstliedjes op piano of keyboard te leren spelen, gemaakt voor de iPad. Je kiest een liedje, oefent het in korte stukjes en ziet gekleurde noten van boven naar beneden op de toetsen van een groot klavier vallen, waarbij de lengte van een balk de duur van de noot toont. Er zijn drie standen (luisteren, stap voor stap en meespelen in een instelbaar tempo), een linkerhand voor gevorderden en sterren per speler. Je kunt ook kiezen voor een notenbalk met vioolsleutel en bassleutel om noten te leren lezen. Het ontwerp is een kerstnacht met twinkelende sterren en besneeuwde dennen. Lijkt op een rhythm game of een piano-tutor met vallende noten.">
+<meta name="claude:search" content="Een oefenapp om bekende kerstliedjes op piano of keyboard te leren spelen, gemaakt voor de iPad. Je kiest een liedje, oefent het in korte stukjes en ziet gekleurde noten van boven naar beneden op de toetsen van een groot klavier vallen, waarbij de lengte van een balk de duur van de noot toont. Er zijn drie standen (luisteren, stap voor stap en meespelen in een instelbaar tempo), een linkerhand voor gevorderden en sterren per speler. Op een website met microfoon luistert de app mee welke toetsen je aanslaat. Je kunt ook kiezen voor een notenbalk met vioolsleutel en bassleutel om noten te leren lezen. Het ontwerp is een kerstnacht met twinkelende sterren en besneeuwde dennen. Lijkt op een rhythm game of een piano-tutor met vallende noten.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@500;700;800&family=Noto+Music&display=swap" rel="stylesheet">
@@ -87,6 +87,14 @@ input[type=range]{width:150px;accent-color:var(--gold);height:32px}
 .big.next{background:var(--gold);color:#3b2a00;box-shadow:0 4px 0 #a07a14;padding:0 40px}
 .big.sm{background:var(--pan2);box-shadow:0 4px 0 #0a2b20;padding:0 18px}
 [hidden]{display:none!important}
+.mic{position:relative;overflow:hidden;min-height:56px;align-self:center}
+.mic[aria-pressed=true]{color:#062b1c;background:#7ee2a8;box-shadow:none}
+.mic i{position:absolute;left:0;bottom:0;height:5px;width:0;background:#0b6b3f;transition:width .08s}
+.heard{position:absolute;top:10px;right:12px;max-width:60%;font:600 18px Fredoka,sans-serif;background:rgba(8,36,25,.85);color:#fff;border-radius:12px;padding:4px 12px;display:flex;gap:8px;align-items:center;pointer-events:none}
+.heard b{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-size:15px}
+.kw.heard::after,.kb2.heard::after{content:"";position:absolute;left:18%;right:18%;bottom:56px;height:10px;border-radius:5px;background:#f6c445;box-shadow:0 0 12px #f6c445}
+.kb2.heard::after{bottom:10px}
+.kw.good{background:#7ee2a8!important}
 #sky{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
 .card{box-shadow:inset 0 3px 0 rgba(255,255,255,.08),0 8px 24px rgba(0,0,0,.25)}
 .card h3::before{content:"";display:inline-block;width:12px;height:12px;border-radius:50%;background:var(--red);box-shadow:inset -3px -3px 0 rgba(0,0,0,.2),0 0 10px rgba(229,56,59,.7);margin-right:10px;vertical-align:4px}
@@ -188,13 +196,14 @@ body.focus .ctrl{padding-top:max(10px,env(safe-area-inset-top))}
     </div>
     <button class="tg fold" id="help" aria-pressed="true">Kleur en letters</button>
     <div class="go">
+      <button class="tg mic" id="mic" aria-pressed="false"><i id="lvl"></i><span id="micT">Microfoon</span></button>
       <button class="big sm" id="prev" hidden aria-label="Vorige noot">Terug</button>
       <button class="big next" id="next" hidden>Volgende</button>
       <button class="big" id="go">Start</button>
     </div>
   </div>
   <div class="stage">
-    <div class="fallw"><canvas id="fall"></canvas><div class="hint" id="hint"></div><div class="count" id="count"></div></div>
+    <div class="fallw"><canvas id="fall"></canvas><div class="hint" id="hint"></div><div class="heard" id="heard" hidden></div><div class="count" id="count"></div></div>
     <div class="kb" id="kb"></div>
   </div>
 </main>
@@ -284,7 +293,7 @@ const starRow=n=>'<span class="st">'+[0,1,2].map(i=>STAR.replace('<svg','<svg cl
 const $=id=>document.getElementById(id);
 
 /* ---------- audio ---------- */
-let ac=null,master=null,nodes=[];
+let ac=null,master=null,nodes=[],appUntil=0;
 function audio(){
   if(!ac){
     const AC=window.AudioContext||window.webkitAudioContext;
@@ -305,14 +314,14 @@ function tone(midi,when,dur,vol){
   g.gain.exponentialRampToValueAtTime(vol*.4,when+.26);
   g.gain.setTargetAtTime(.0001,rel,.1);
   o1.start(when);o2.start(when);o1.stop(end);o2.stop(end);
-  nodes.push(o1,o2);
+  nodes.push(o1,o2);appUntil=Math.max(appUntil,end);
 }
 function click(when,acc){
   const o=ac.createOscillator(),g=ac.createGain();
   o.frequency.value=acc?1600:1100;g.gain.setValueAtTime(.35,when);g.gain.exponentialRampToValueAtTime(.001,when+.05);
   o.connect(g);g.connect(master);o.start(when);o.stop(when+.06);nodes.push(o);
 }
-function hush(){nodes.forEach(n=>{try{n.stop()}catch(e){}});nodes=[]}
+function hush(){nodes.forEach(n=>{try{n.stop()}catch(e){}});nodes=[];if(ac)appUntil=Math.min(appUntil,ac.currentTime+.15)}
 
 /* ---------- toestand ---------- */
 let song=null,sel=0,seq=null,run=null,cur=-1;
@@ -322,7 +331,7 @@ function build(){
   const mel=[],bas=[];let t=0;
   list.forEach((pi,li)=>{
     const p=song.parts[pi];let o=t;
-    parse(p.m).forEach(x=>{mel.push({n:x.n,midi:midiOf(x.n),step:stepOf(x.n),d:x.d,t:o,pi,first:o===t&&li>0});o+=x.d});
+    parse(p.m).forEach(x=>{mel.push({n:x.n,midi:midiOf(x.n),step:stepOf(x.n),d:x.d,t:o,pi,first:o===t&&li>0,i:mel.length});o+=x.d});
     let b=t;parse(p.l).forEach(x=>{if(x.n!=='R')bas.push({n:x.n,midi:midiOf(x.n),d:x.d,t:b});b+=x.d});
     t+=sum(parse(p.m));
   });
@@ -453,11 +462,15 @@ function frame(ts){
     if(bass){cx.setLineDash([6,4]);cx.lineWidth=2;cx.strokeStyle='#fff';rr(X+1,y1-Ht+1,Wd-2,Ht-2,8);cx.stroke();cx.setLineDash([])}
     else{cx.fillStyle='rgba(255,255,255,.35)';rr(X+4,y1-Ht+3,Wd-8,Math.min(5,Ht-6),3);cx.fill()}
     if(act&&!bass){cx.lineWidth=3;cx.strokeStyle='#fff';rr(X-1,y1-Ht-1,Wd+2,Ht+2,10);cx.stroke()}
+    if(!bass&&hits.has(x.i)){cx.lineWidth=4;cx.strokeStyle='#7ee2a8';rr(X-2,y1-Ht-2,Wd+4,Ht+4,11);cx.stroke()}
     if(Ht>=26&&Wd>=20){cx.fillStyle=!bass&&DK[l]?'#3a2c00':'#fff';cx.font='600 '+Math.min(20,Wd*.5)+'px Fredoka,sans-serif';cx.textAlign='center';cx.textBaseline='bottom';cx.fillText(bass?'L':l,X+Wd/2,y1-5)}
   };
   if(prof().lvl===2)seq.bas.forEach(x=>note(x,true));
   seq.mel.forEach(x=>note(x,false));
+  const hd=heardMark();
+  if(hd){const g=geo.k[hd.midi];if(g){cx.globalAlpha=hd.a;cx.fillStyle='#f6c445';cx.beginPath();cx.ellipse(g.x+g.w/2,H-6,g.w*.55,10,0,0,7);cx.fill();cx.globalAlpha=1}}
 }
+function heardMark(){if(!mic.last)return null;const a=1-(performance.now()-mic.last.at)/450;return a>0?{midi:mic.last.midi,a}:null}
 /* ---------- notenbalk ---------- */
 function drawStaff(now,W,H){
   const two=prof().lvl===2,need=two?16:10,sp=Math.max(10,Math.min(24,H/need)),hs=sp/2;
@@ -490,6 +503,7 @@ function drawStaff(now,W,H){
     for(let k=hi+2;k<=st;k+=2)cx.fillRect(xc-rx*1.6,Math.round(yOf(k,bass)),rx*3.2,1.5);
     const col=S.help?COL[l]:'#fff',hollow=d>=2;
     if(act){cx.fillStyle='rgba(246,196,69,.45)';cx.beginPath();cx.arc(xc,y,rx*1.9,0,7);cx.fill()}
+    if(!bass&&hits.has(x.i)){cx.strokeStyle='#7ee2a8';cx.lineWidth=3;cx.beginPath();cx.arc(xc,y,rx*1.7,0,7);cx.stroke()}
     /* stok en vlaggen */
     if(d<4){
       const up=st<(bass?22:34),sx0=up?xc+rx*.9:xc-rx*.9,sy1=up?y-sp*3.4:y+sp*3.4;
@@ -510,6 +524,9 @@ function drawStaff(now,W,H){
   };
   if(two)seq.bas.forEach(x=>head(x,true));
   seq.mel.forEach(x=>head(x,false));
+  const hd=heardMark();
+  if(hd&&hd.midi>=55){const y=yOf(stepOf(NAMES[hd.midi%12]+(Math.floor(hd.midi/12)-1)),false);cx.globalAlpha=hd.a;cx.strokeStyle='#f6c445';cx.lineWidth=3;
+    cx.save();cx.translate(nowX,y);cx.rotate(-.33);cx.beginPath();cx.ellipse(0,0,hs*1.5,hs*1.1,0,0,7);cx.stroke();cx.restore();cx.globalAlpha=1}
   /* sleutels op een eigen strook */
   const g=cx.createLinearGradient(0,0,sp*5,0);g.addColorStop(0,'rgba(6,16,44,.92)');g.addColorStop(.7,'rgba(6,16,44,.8)');g.addColorStop(1,'rgba(6,16,44,0)');
   cx.fillStyle=g;cx.fillRect(0,0,sp*5,H);
@@ -598,11 +615,12 @@ $('go').addEventListener('click',()=>{if(run)stop();else start()});
 
 function start(){
   stop(true);audio();
-  if(S.mode==='step'){run={mode:'step',i:0};stepTo(0);setGo();return}
+  if(S.mode==='step'){hits=new Set();run0={mic:mic.on,mode:'step'};run={mode:'step',i:0};stepTo(0);setGo();return}
   const spb=60/(song.bpm*S.tempo/100),lead=S.mode==='play'?song.meter*spb:0;
   const t0=ac.currentTime+.2+lead;
   if(S.mode==='play')for(let k=0;k<song.meter;k++)click(t0-(song.meter-k)*spb,k===0);
-  if(S.mode==='listen'||S.sound){
+  hits=new Set();run0={mic:mic.on,mode:S.mode};
+  if(S.mode==='listen'||(S.sound&&!mic.on)){
     seq.mel.forEach(x=>tone(x.midi,t0+x.t*spb,x.d*spb,.42));
     if(prof().lvl===2)seq.bas.forEach(x=>tone(x.midi,t0+x.t*spb,x.d*spb,.26));
   }
@@ -633,7 +651,7 @@ function stepTo(i){
   if(!run)return;
   if(i>=seq.mel.length){run=null;setGo();show(seq.mel.length);askDone('step');return}
   run.i=Math.max(0,i);show(run.i);
-  if(S.sound){
+  if(S.sound&&!mic.on){
     audio();const x=seq.mel[run.i],now=ac.currentTime+.02;
     tone(x.midi,now,.7,.42);
     if(prof().lvl===2)seq.bas.forEach(y=>{if(Math.abs(y.t-x.t)<.001)tone(y.midi,now,.9,.26)});
@@ -649,14 +667,99 @@ $('kb').addEventListener('pointerdown',e=>{
   const midi=+k.dataset.k;tone(midi,ac.currentTime+.01,.6,.42);
   k.classList.add('hit');setTimeout(()=>k.classList.remove('hit'),160);
   if(run&&run.mode==='step'){
-    if(midi===seq.mel[run.i].midi)setTimeout(()=>stepTo(run.i+1),180);
+    if(midi===seq.mel[run.i].midi){hits.add(run.i);setTimeout(()=>stepTo(run.i+1),180)}
     else{k.classList.remove('oops');void k.offsetWidth;k.classList.add('oops')}
   }
 });
 
+/* ---------- microfoon ---------- */
+const NAMES=['C','C#','D','D#','E','F','F#','G','G#','A','A#','B'];
+let hits=new Set(),run0=null;
+const mic={on:false,an:null,buf:null,src:null,stream:null,last:null,cand:null,cnt:0,held:null,hist:[0,0,0],floor:.006,raf:0};
+function say(html,ms){const h=$('heard');h.innerHTML=html;h.hidden=false;clearTimeout(say.t);if(ms)say.t=setTimeout(()=>{h.hidden=true},ms)}
+async function micOn(){
+  if(!navigator.mediaDevices||!navigator.mediaDevices.getUserMedia){say('Microfoon werkt alleen op de website, niet in Claude',6000);return}
+  audio();
+  try{
+    mic.stream=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:false,noiseSuppression:false,autoGainControl:false}});
+  }catch(e){say(location.protocol==='https:'&&!/claude/.test(location.hostname+document.referrer)?'Geen toegang tot de microfoon. Sta hem toe in de instellingen van Safari.':'Microfoon werkt alleen op de website, niet in Claude',7000);return}
+  mic.src=ac.createMediaStreamSource(mic.stream);mic.an=ac.createAnalyser();mic.an.fftSize=2048;mic.buf=new Float32Array(2048);
+  mic.src.connect(mic.an);mic.on=true;mic.floor=.006;mic.hist=[0,0,0];mic.held=null;
+  $('mic').setAttribute('aria-pressed','true');$('micT').textContent='Ik luister';
+  say('Speel maar! Het iPad-geluid staat uit zolang ik luister.',4000);
+  listen();
+}
+function micOff(){
+  mic.on=false;cancelAnimationFrame(mic.raf);
+  try{mic.src&&mic.src.disconnect()}catch(e){}
+  if(mic.stream)mic.stream.getTracks().forEach(t=>t.stop());
+  mic.stream=null;$('mic').setAttribute('aria-pressed','false');$('micT').textContent='Microfoon';$('lvl').style.width='0';$('heard').hidden=true;
+}
+$('mic').addEventListener('click',()=>{if(mic.on)micOff();else micOn()});
+/* toonhoogte met een eenvoudige YIN */
+const yd=new Float32Array(600);
+function pitch(b,sr){
+  const maxT=Math.min(599,Math.floor(sr/100)),minT=Math.floor(sr/1200),N=b.length-maxT;
+  yd[0]=1;let run=0,tau=-1;
+  for(let t=1;t<=maxT;t++){let s=0;for(let i=0;i<N;i++){const d=b[i]-b[i+t];s+=d*d}run+=s;yd[t]=run?s*t/run:1}
+  for(let t=minT;t<=maxT;t++)if(yd[t]<.12){while(t+1<=maxT&&yd[t+1]<yd[t])t++;tau=t;break}
+  if(tau<0)return 0;
+  const a=yd[tau-1],c=yd[tau],d=yd[tau+1]||c,den=a+d-2*c,sh=den?(a-d)/(2*den):0;
+  return sr/(tau+sh);
+}
+let micTick=0;
+function listen(){
+  if(!mic.on)return;mic.raf=requestAnimationFrame(listen);
+  if(++micTick%2)return;
+  mic.an.getFloatTimeDomainData(mic.buf);
+  let r=0;for(const v of mic.buf)r+=v*v;r=Math.sqrt(r/mic.buf.length);
+  $('lvl').style.width=Math.min(100,r*900)+'%';
+  const rising=r>mic.hist[0]*1.5&&r>mic.floor*2.5;
+  mic.hist.shift();mic.hist.push(r);
+  if(rising)mic.onset=performance.now();
+  if(r<mic.floor){mic.floor=mic.floor*.98+r*.02*3;mic.held=null;mic.cnt=0;return}
+  if(ac.currentTime<appUntil||(run&&run.mode==='listen'))return;
+  const f=pitch(mic.buf,ac.sampleRate);if(!f)return;
+  const m=Math.round(69+12*Math.log2(f/440));
+  if(m<45||m>90)return;
+  if(m===mic.cand)mic.cnt++;else{mic.cand=m;mic.cnt=1}
+  if(mic.cnt<2)return;
+  const fresh=m!==mic.held||(mic.onset&&performance.now()-mic.onset<160);
+  if(!fresh)return;
+  mic.held=m;mic.onset=0;heard(m);
+}
+function heard(m){
+  mic.last={midi:m,at:performance.now()};
+  const l=NAMES[m%12],c=COL[l]||'#888';
+  say('Ik hoor <b style="background:'+c+';color:'+(DK[l]?'#3a2c00':'#fff')+'">'+l+'</b>',1500);
+  const k=$('kb').querySelector('[data-k="'+m+'"]');
+  if(k){k.classList.add('heard');setTimeout(()=>k.classList.remove('heard'),450)}
+  const same=(a,b)=>a===b||Math.abs(a-b)===12;
+  if(run&&run.mode==='step'){
+    const x=seq.mel[run.i];
+    if(same(m,x.midi)){hits.add(run.i);const kk=$('kb').querySelector('[data-k="'+x.midi+'"]');if(kk){kk.classList.add('good');setTimeout(()=>kk.classList.remove('good'),300)}stepTo(run.i+1)}
+    else if(k){k.classList.remove('oops');void k.offsetWidth;k.classList.add('oops')}
+  }else if(run&&run.mode==='play'){
+    const b=(ac.currentTime-.06-run.t0)/run.spb,win=Math.max(.35,.3/run.spb);
+    let best=-1,bd=1e9;
+    seq.mel.forEach((x,j)=>{const d=Math.abs(x.t-b);if(!hits.has(j)&&d<=win&&d<bd&&same(m,x.midi)){best=j;bd=d}});
+    if(best>=0)hits.add(best);
+  }
+}
+
 /* ---------- klaar ---------- */
 let pending=0;
 function askDone(m){
+  if(run0&&run0.mic){
+    const n=seq.mel.length,h=hits.size,pct=h/n,base=m==='step'?1:S.tempo<90?2:3;
+    const st=m==='step'?1:pct>=.85?base:pct>=.6?Math.max(1,base-1):0;
+    if(st)setStars(song.id,sel<0?'all':sel,st);
+    $('doneH').textContent=st?'Goed gedaan!':'Bijna!';
+    $('doneSt').innerHTML=[0,1,2].map(i=>STAR.replace('<svg','<svg class="'+(i<st?'on':'')+'"')).join('');
+    $('doneMsg').textContent=m==='step'?'Je speelde alle noten goed. Probeer het nu met Meespelen.':'Ik hoorde '+h+' van de '+n+' noten goed op tijd.'+(st===0?' Probeer het eens wat langzamer.':st<base?' Nog iets preciezer voor meer sterren.':'');
+    $('doneQ').hidden=true;$('doneAsk').hidden=true;$('doneSt').hidden=false;$('doneMsg').hidden=false;$('doneOk').hidden=false;$('done').hidden=false;
+    renderParts();return;
+  }
   pending=m==='step'?1:S.tempo<90?2:3;
   $('doneH').textContent='Klaar!';$('doneQ').hidden=false;$('doneAsk').hidden=false;
   $('doneSt').hidden=true;$('doneMsg').hidden=true;$('doneOk').hidden=true;$('done').hidden=false;

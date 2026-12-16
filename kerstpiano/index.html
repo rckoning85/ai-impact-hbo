@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Kerstpiano</title>
-<meta name="claude:search" content="Een oefenapp om bekende kerstliedjes op piano of keyboard te leren spelen, gemaakt voor de iPad. Je kiest een liedje, oefent het in korte stukjes en ziet gekleurde noten van boven naar beneden op de toetsen van een groot klavier vallen, waarbij de lengte van een balk de duur van de noot toont. Er zijn drie standen (luisteren, stap voor stap en meespelen in een instelbaar tempo), een linkerhand voor gevorderden en sterren per speler. Het ontwerp is een kerstnacht met twinkelende sterren en besneeuwde dennen. Lijkt op een rhythm game of een piano-tutor met vallende noten.">
+<meta name="claude:search" content="Een oefenapp om bekende kerstliedjes op piano of keyboard te leren spelen, gemaakt voor de iPad. Je kiest een liedje, oefent het in korte stukjes en ziet gekleurde noten van boven naar beneden op de toetsen van een groot klavier vallen, waarbij de lengte van een balk de duur van de noot toont. Er zijn drie standen (luisteren, stap voor stap en meespelen in een instelbaar tempo), een linkerhand voor gevorderden en sterren per speler. Je kunt ook kiezen voor een notenbalk met vioolsleutel en bassleutel om noten te leren lezen. Het ontwerp is een kerstnacht met twinkelende sterren en besneeuwde dennen. Lijkt op een rhythm game of een piano-tutor met vallende noten.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@500;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@500;700;800&family=Noto+Music&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:dark;--bg:#081634;--deep:rgba(3,10,28,.62);--pan:#11423a;--pan2:#1b5a4a;--ink:#fff;--mut:#cfe3da;--red:#e5383b;--gold:#f6c445;--paper:#fbfaf5}
 *{box-sizing:border-box;min-width:0}
@@ -182,6 +182,11 @@ body.focus .ctrl{padding-top:max(10px,env(safe-area-inset-top))}
     </div>
     <button class="tg fold" id="sound" aria-pressed="true">Geluid iPad</button>
     <button class="tg fold" id="loop" aria-pressed="false">Herhalen</button>
+    <div class="seg fold" id="views" role="group" aria-label="Weergave">
+      <button data-v="fall" aria-pressed="true">Vallende noten</button>
+      <button data-v="staff" aria-pressed="false">Notenbalk</button>
+    </div>
+    <button class="tg fold" id="help" aria-pressed="true">Kleur en letters</button>
     <div class="go">
       <button class="big sm" id="prev" hidden aria-label="Vorige noot">Terug</button>
       <button class="big next" id="next" hidden>Volgende</button>
@@ -268,7 +273,7 @@ const SONGS=[
 
 /* ---------- opslag ---------- */
 const KEY='kerstpiano.v1';
-let S={profiles:[{name:'Mama',lvl:1},{name:'Dochter',lvl:1}],cur:0,stars:{},tempo:50,sound:true,mode:'step'};
+let S={profiles:[{name:'Mama',lvl:1},{name:'Dochter',lvl:1}],cur:0,stars:{},tempo:50,sound:true,mode:'step',view:'fall',help:true};
 try{const s=JSON.parse(localStorage.getItem(KEY)||'null');if(s&&s.profiles)S=Object.assign(S,s)}catch(e){}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
 const prof=()=>S.profiles[S.cur];
@@ -432,6 +437,7 @@ function frame(ts){
   if(!song||!seq||!geo.w||$('play').hidden)return;
   const now=beatNow(dt),W=geo.w,H=geo.h,ppb=Math.max(56,H/(song.meter*1.6+.6)),top=now+H/ppb;
   cx.clearRect(0,0,W,H);
+  if(S.view==='staff'){drawStaff(now,W,H);return}
   cx.fillStyle='rgba(255,255,255,.05)';
   for(const k in geo.k){const g=geo.k[k];if(!g.b)cx.fillRect(Math.round(g.x)-1,0,1,H)}
   const base=seq.base,pick=song.pick||0,mtr=song.meter;
@@ -451,6 +457,66 @@ function frame(ts){
   };
   if(prof().lvl===2)seq.bas.forEach(x=>note(x,true));
   seq.mel.forEach(x=>note(x,false));
+}
+/* ---------- notenbalk ---------- */
+function drawStaff(now,W,H){
+  const two=prof().lvl===2,need=two?16:10,sp=Math.max(10,Math.min(24,H/need)),hs=sp/2;
+  const top=(H-need*sp)/2+(two?7:6.5)*sp,trebBot=top,bassBot=trebBot+7*sp;
+  const yOf=(st,bass)=>bass?bassBot-(st-18)*hs:trebBot-(st-30)*hs;
+  const nowX=Math.max(110,W*.26),ppx=Math.max(sp*4.4,W/(song.meter*3.2)),xOf=t=>nowX+(t-now)*ppx;
+  const ink='rgba(255,255,255,.85)';
+  /* balken */
+  cx.fillStyle=ink;
+  const staves=two?[trebBot,bassBot]:[trebBot];
+  staves.forEach(b=>{for(let i=0;i<5;i++)cx.fillRect(0,Math.round(b-i*sp),W,1.5)});
+  const sTop=trebBot-4*sp,sBot=two?bassBot:trebBot;
+  /* maatstrepen */
+  const base=seq.base,pick=song.pick||0,mtr=song.meter;
+  const first=Math.ceil((now-nowX/ppx+base-pick)/mtr)*mtr-base+pick;
+  for(let b=first;xOf(b)<W+10;b+=mtr){const x=Math.round(xOf(b));if(b>0.001&&b<seq.total-.001)cx.fillRect(x,sTop,1.5,sBot-sTop)}
+  /* nu-lijn */
+  cx.fillStyle='rgba(246,196,69,.18)';cx.fillRect(nowX-sp*1.1,sTop-sp*2.5,sp*2.2,sBot-sTop+sp*5);
+  cx.fillStyle='#f6c445';cx.fillRect(nowX-1.5,sTop-sp*2.5,3,sBot-sTop+sp*5);
+  /* noten */
+  const head=(x,bass)=>{
+    const xc=xOf(x.t);if(xc<-40||xc>W+40)return;
+    const st=stepOf(x.n),y=yOf(st,bass),l=x.n[0],d=x.d,rx=hs*1.32,ry=hs*.95;
+    const act=x.t<=now+.001&&now<x.t+x.d,past=x.t+x.d<=now+.001&&!act;
+    cx.globalAlpha=past?.3:1;
+    /* hulplijnen */
+    cx.fillStyle=ink;
+    const lo=bass?18:30,hi=bass?26:38;
+    for(let k=lo-2;k>=st;k-=2)cx.fillRect(xc-rx*1.6,Math.round(yOf(k,bass)),rx*3.2,1.5);
+    for(let k=hi+2;k<=st;k+=2)cx.fillRect(xc-rx*1.6,Math.round(yOf(k,bass)),rx*3.2,1.5);
+    const col=S.help?COL[l]:'#fff',hollow=d>=2;
+    if(act){cx.fillStyle='rgba(246,196,69,.45)';cx.beginPath();cx.arc(xc,y,rx*1.9,0,7);cx.fill()}
+    /* stok en vlaggen */
+    if(d<4){
+      const up=st<(bass?22:34),sx0=up?xc+rx*.9:xc-rx*.9,sy1=up?y-sp*3.4:y+sp*3.4;
+      cx.strokeStyle=col;cx.lineWidth=1.8;cx.beginPath();cx.moveTo(sx0,y);cx.lineTo(sx0,sy1);cx.stroke();
+      const flags=d<=.25?2:d<1?1:0;
+      for(let f=0;f<flags;f++){const fy=sy1+(up?1:-1)*f*sp*.8;cx.lineWidth=2.4;cx.beginPath();cx.moveTo(sx0,fy);
+        cx.quadraticCurveTo(sx0+sp*1.1,fy+(up?1:-1)*sp*.9,sx0+sp*.7,fy+(up?1:-1)*sp*2);cx.stroke()}
+    }
+    /* kop */
+    cx.save();cx.translate(xc,y);cx.rotate(-.33);cx.beginPath();cx.ellipse(0,0,rx,ry,0,0,7);
+    if(hollow){cx.lineWidth=2.6;cx.strokeStyle=col;cx.stroke();cx.fillStyle='rgba(5,13,38,.85)';cx.fill();cx.stroke()}
+    else{cx.fillStyle=col;cx.fill()}
+    cx.restore();
+    if(S.help&&sp>=12){cx.fillStyle=hollow?'#fff':(DK[l]?'#3a2c00':'#fff');cx.font='700 '+Math.round(hs*1.25)+'px Fredoka,sans-serif';cx.textAlign='center';cx.textBaseline='middle';cx.fillText(l,xc,y+1)}
+    /* punt */
+    if([.75,1.5,3,6].includes(d)){cx.fillStyle=col;cx.beginPath();cx.arc(xc+rx+hs*.9,st%2===0?y-hs*.5:y,hs*.32,0,7);cx.fill()}
+    cx.globalAlpha=1;
+  };
+  if(two)seq.bas.forEach(x=>head(x,true));
+  seq.mel.forEach(x=>head(x,false));
+  /* sleutels op een eigen strook */
+  const g=cx.createLinearGradient(0,0,sp*5,0);g.addColorStop(0,'rgba(6,16,44,.92)');g.addColorStop(.7,'rgba(6,16,44,.8)');g.addColorStop(1,'rgba(6,16,44,0)');
+  cx.fillStyle=g;cx.fillRect(0,0,sp*5,H);
+  cx.fillStyle=ink;staves.forEach(b=>{for(let i=0;i<5;i++)cx.fillRect(0,Math.round(b-i*sp),sp*3.4,1.5)});
+  cx.textAlign='left';cx.textBaseline='alphabetic';cx.font=Math.round(sp*4)+'px "Noto Music",serif';cx.fillStyle='#fff';
+  cx.fillText('\u{1D11E}',sp*.4,yOf(32,false)+sp*.9);
+  if(two){cx.font=Math.round(sp*3.3)+'px "Noto Music",serif';cx.fillText('\u{1D122}',sp*.5,yOf(24,true)+sp*2.1)}
 }
 requestAnimationFrame(frame);
 
@@ -512,6 +578,13 @@ function setModes(){
 }
 $('modes').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;stop();S.mode=b.dataset.m;save();setModes();show(0)});
 $('sound').addEventListener('click',()=>{S.sound=!S.sound;save();$('sound').setAttribute('aria-pressed',S.sound)});
+function setViews(){
+  $('views').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===S.view));
+  $('help').hidden=S.view!=='staff';$('help').setAttribute('aria-pressed',S.help);
+}
+$('views').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;S.view=b.dataset.v;save();setViews()});
+$('help').addEventListener('click',()=>{S.help=!S.help;save();setViews()});
+try{document.fonts&&document.fonts.load('40px "Noto Music"','\u{1D11E}\u{1D122}')}catch(e){}
 let loop=false;
 $('loop').addEventListener('click',()=>{loop=!loop;$('loop').setAttribute('aria-pressed',loop)});
 
@@ -600,7 +673,7 @@ $('again').addEventListener('click',()=>{$('done').hidden=true;start()});
 $('ok').addEventListener('click',()=>{$('done').hidden=true;show(0)});
 
 /* ---------- start ---------- */
-renderProfs();renderHome();setTempo();setModes();
+renderProfs();renderHome();setTempo();setModes();setViews();
 $('sound').setAttribute('aria-pressed',S.sound);
 }
 </script>

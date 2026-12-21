@@ -1,5 +1,5 @@
 {
-  "bijgewerkt": "2026-12-14",
+  "bijgewerkt": "2026-12-21",
   "methode": {
     "halfwaardetijd_maanden": 18,
     "drempel": 0.05,
@@ -221,6 +221,59 @@
         {
           "id": "jmir-genai-psychotherapie-2026",
           "specificiteit": "generiek"
+        },
+        {
+          "id": "oecd-employment-impact-ai-2026",
+          "specificiteit": "generiek",
+          "citaat": {
+            "geen": true
+          }
+        },
+        {
+          "id": "eflm-ai-labmed-survey-2024",
+          "specificiteit": "generiek"
+        },
+        {
+          "id": "rivm-tno-technologieradar-2025",
+          "specificiteit": "generiek",
+          "citaat": {
+            "tekst": "GenAI kan in de zorg ingezet worden voor informatiemanagement en administratie- en schrijftaken.",
+            "pagina": 29,
+            "geverifieerd": true
+          }
+        },
+        {
+          "id": "deloitte-genai-workforce-uk-2026",
+          "specificiteit": "sector"
+        },
+        {
+          "id": "imf-ai-sweden-2026",
+          "specificiteit": "generiek",
+          "citaat": {
+            "geen": true
+          }
+        },
+        {
+          "id": "imf-ai-finland-2026",
+          "specificiteit": "generiek",
+          "citaat": {
+            "tekst": "On the other hand, more than half of public sector employees are anticipated to benefit from AI advancements, particularly those in education and healthcare.",
+            "pagina": 7,
+            "geverifieerd": true
+          }
+        },
+        {
+          "id": "saxion-ai-competenties-verpleegkundigen-2025",
+          "specificiteit": "sector",
+          "citaat": {
+            "tekst": "The final list of 61 sub-competencies found in our study might appear overwhelming for nurses, who already manage a wide range of responsibilities and tasks.",
+            "pagina": 6,
+            "geverifieerd": true
+          }
+        },
+        {
+          "id": "ecp-ai-geletterdheid-zorg-2026",
+          "specificiteit": "sector"
         }
       ]
     },
@@ -325,6 +378,24 @@
         {
           "id": "jmir-genai-psychotherapie-2026",
           "specificiteit": "sector"
+        },
+        {
+          "id": "oecd-employment-impact-ai-2026",
+          "specificiteit": "generiek",
+          "citaat": {
+            "geen": true
+          }
+        },
+        {
+          "id": "rivm-tno-technologieradar-2025",
+          "specificiteit": "generiek",
+          "citaat": {
+            "geen": true
+          }
+        },
+        {
+          "id": "ecp-ai-geletterdheid-zorg-2026",
+          "specificiteit": "generiek"
         }
       ]
     },
@@ -439,11 +510,48 @@
         },
         {
           "id": "cito-nakijken-ai-2026",
-          "specificiteit": "sector"
+          "specificiteit": "sector",
+          "citaat": {
+            "tekst": "In Nederland gebruikt een derde van de docenten AI voor nakijkwerk.",
+            "pagina": 11,
+            "geverifieerd": true
+          }
         },
         {
           "id": "vlaanderen-maivo-2026",
           "specificiteit": "sector"
+        },
+        {
+          "id": "oecd-employment-impact-ai-2026",
+          "specificiteit": "generiek",
+          "citaat": {
+            "geen": true
+          }
+        },
+        {
+          "id": "talis-2024-nl-2025",
+          "specificiteit": "sector",
+          "citaat": {
+            "tekst": "Een groot deel van de leraren (88%) geeft aan onvoldoende kennis en vaardigheden te hebben om AI effectief in te zetten in het lesgeven.",
+            "pagina": 71,
+            "geverifieerd": true
+          }
+        },
+        {
+          "id": "imf-ai-sweden-2026",
+          "specificiteit": "generiek",
+          "citaat": {
+            "tekst": "Professionals in these sectors generally see strong complementarity between their jobs and AI, a pattern observed across almost all teaching, health care, and business professionals.",
+            "pagina": 7,
+            "geverifieerd": true
+          }
+        },
+        {
+          "id": "imf-ai-finland-2026",
+          "specificiteit": "generiek",
+          "citaat": {
+            "geen": true
+          }
         }
       ]
     },
@@ -596,6 +704,13 @@
             "tekst": "Tot slot worden bedrijfseconomische factoren genoemd, zoals de krapte op de arbeidsmarkt en marktontwikkelingen zoals AI, die als grote ondernemersrisico's gezien worden.",
             "pagina": 9,
             "geverifieerd": true
+          }
+        },
+        {
+          "id": "oecd-employment-impact-ai-2026",
+          "specificiteit": "generiek",
+          "citaat": {
+            "geen": true
           }
         }
       ]
@@ -818,7 +933,12 @@
         },
         {
           "id": "deloitte-cfo-survey-2026",
-          "specificiteit": "sector"
+          "specificiteit": "sector",
+          "citaat": {
+            "tekst": "Nederlandse CFO’s zien dat het gebruik van AI binnen de afdeling Finance tot grote veranderingen leidt.",
+            "pagina": 7,
+            "geverifieerd": true
+          }
         },
         {
           "id": "abnamro-loonkosten-ai-2026",
@@ -839,6 +959,46 @@
           "citaat": {
             "geen": true
           }
+        },
+        {
+          "id": "oecd-employment-impact-ai-2026",
+          "specificiteit": "generiek",
+          "citaat": {
+            "geen": true
+          }
+        },
+        {
+          "id": "rivm-tno-technologieradar-2025",
+          "specificiteit": "generiek",
+          "citaat": {
+            "tekst": "Uit een studie van de International Labour Organisation (ILO) komt naar voren dat de hoogste mate van automatisering terecht zal komen bij kantoorbanen en kenniswerkers (Chui et al., 2023).",
+            "pagina": 32,
+            "geverifieerd": true
+          }
+        },
+        {
+          "id": "deloitte-genai-workforce-uk-2026",
+          "specificiteit": "sector"
+        },
+        {
+          "id": "imf-ai-sweden-2026",
+          "specificiteit": "generiek",
+          "citaat": {
+            "tekst": "Among vulnerable female workers, the main groups are financial professionals, administrative secretaries, government regulatory professionals, and general clerks, whereas vulnerable male workers are predominantly ICT professionals.",
+            "pagina": 8,
+            "geverifieerd": true
+          }
+        },
+        {
+          "id": "imf-ai-finland-2026",
+          "specificiteit": "generiek",
+          "citaat": {
+            "geen": true
+          }
+        },
+        {
+          "id": "deloitte-genz-millennial-nl-2026",
+          "specificiteit": "generiek"
         }
       ]
     },
@@ -1079,6 +1239,39 @@
           "citaat": {
             "geen": true
           }
+        },
+        {
+          "id": "oecd-employment-impact-ai-2026",
+          "specificiteit": "generiek",
+          "citaat": {
+            "geen": true
+          }
+        },
+        {
+          "id": "deloitte-genai-workforce-uk-2026",
+          "specificiteit": "sector"
+        },
+        {
+          "id": "imf-ai-sweden-2026",
+          "specificiteit": "sector",
+          "citaat": {
+            "tekst": "Nevertheless, ICT professionals in Sweden appear particularly vulnerable to labor market disruption from AI adoption.",
+            "pagina": 6,
+            "geverifieerd": true
+          }
+        },
+        {
+          "id": "imf-ai-finland-2026",
+          "specificiteit": "sector",
+          "citaat": {
+            "tekst": "The most at-risk private sector jobs include software developers, finance professionals or secretaries.",
+            "pagina": 7,
+            "geverifieerd": true
+          }
+        },
+        {
+          "id": "deloitte-genz-millennial-nl-2026",
+          "specificiteit": "generiek"
         }
       ]
     },
@@ -1096,7 +1289,8 @@
         "meer": [
           "data-analyse en programmeren",
           "resultaten interpreteren en valideren",
-          "AI toepassen in onderzoek"
+          "AI toepassen in onderzoek",
+          "werken met labautomatisering en digitale systemen"
         ],
         "minder": [
           "handmatige dataverwerking"
@@ -1165,13 +1359,38 @@
         },
         {
           "id": "jrc-ai-scientific-research-2025",
-          "specificiteit": "generiek"
+          "specificiteit": "generiek",
+          "citaat": {
+            "tekst": "In materials science and chemistry, this approach has given rise to ‘self-driving labs’ (Tom et al., 2024).",
+            "pagina": 29,
+            "geverifieerd": true
+          }
         },
         {
           "id": "erc-ai-in-science-2023",
           "specificiteit": "generiek",
           "citaat": {
             "geen": true
+          }
+        },
+        {
+          "id": "oecd-employment-impact-ai-2026",
+          "specificiteit": "generiek",
+          "citaat": {
+            "geen": true
+          }
+        },
+        {
+          "id": "eflm-ai-labmed-survey-2024",
+          "specificiteit": "sector"
+        },
+        {
+          "id": "ejps-pharma-workforce-digital-2026",
+          "specificiteit": "sector",
+          "citaat": {
+            "tekst": "At the same time, traditional roles such as formulation scientists, analytical chemists, and manufacturing operators are expanding to incorporate digital tools and cross-disciplinary collaboration.",
+            "pagina": 2,
+            "geverifieerd": true
           }
         }
       ]
@@ -1263,11 +1482,37 @@
         },
         {
           "id": "jrc-ai-scientific-research-2025",
-          "specificiteit": "sector"
+          "specificiteit": "sector",
+          "citaat": {
+            "tekst": "Third, the integration of AI demands a new skill set for researchers.",
+            "pagina": 5,
+            "geverifieerd": true
+          }
         },
         {
           "id": "erc-ai-in-science-2023",
-          "specificiteit": "sector"
+          "specificiteit": "sector",
+          "citaat": {
+            "tekst": "When asked about their concrete use of AI in scientific practices, the responses from ERC grantees illustrate the extensive and diverse applications of AI in their scientific work.",
+            "pagina": 5,
+            "geverifieerd": true
+          }
+        },
+        {
+          "id": "oecd-employment-impact-ai-2026",
+          "specificiteit": "generiek",
+          "citaat": {
+            "geen": true
+          }
+        },
+        {
+          "id": "rand-ai-in-research-uk-2026",
+          "specificiteit": "sector",
+          "citaat": {
+            "tekst": "Almost two thirds of respondents (63.4%; n=2,247) clearly expected AI to enhance researchers’ ability to work productively, including 30.8% (n=1,091) who anticipated a significant improvement.",
+            "pagina": 136,
+            "geverifieerd": true
+          }
         }
       ]
     }
@@ -1300,8 +1545,7 @@
     "cbs-ai-samenleving-2026": {
       "titel": "AI in de samenleving: ervaringen en opinies",
       "organisatie": "CBS",
-      "datum": "2026-09-01",
-      "datum_benaderd": true,
+      "datum": "2026-02-25",
       "url": "https://www.cbs.nl/nl-nl/longread/diversen/2026/ai-in-de-samenleving-ervaringen-en-opinies/4-opvattingen-over-ai-op-de-arbeidsmarkt",
       "bereik": "nl",
       "brontype": "overheid",
@@ -1310,8 +1554,7 @@
     "uwv-ai-voor-iedereen": {
       "titel": "Op weg naar AI die werkt voor iedereen",
       "organisatie": "UWV",
-      "datum": "2025-06-01",
-      "datum_benaderd": true,
+      "datum": "2025-07-03",
       "url": "https://www.uwv.nl/assets-kai/files/2189148b-b975-475a-987f-e307bfeeae54/Op_weg_naar_AI_die_werkt_voor_iedereen_DEF.pdf",
       "bereik": "nl",
       "brontype": "overheid",
@@ -1365,8 +1608,7 @@
     "mi-ai-monitor-ggz-2026": {
       "titel": "AI Monitor GGZ 2026",
       "organisatie": "M&I/Partners",
-      "datum": "2026-10-02",
-      "datum_benaderd": true,
+      "datum": "2026-10-01",
       "url": "https://mxi.nl/uploads/files/publication/ai-monitor-ggz-2026.pdf",
       "bereik": "nl",
       "brontype": "onderzoeksbureau",
@@ -1519,8 +1761,7 @@
     "nivel-ai-zorg-2026": {
       "titel": "Kunstmatige intelligentie (AI) in de zorg: de meningen van verpleegkundigen, verzorgenden, verpleegkundig specialisten, begeleiders en praktijkondersteuners",
       "organisatie": "Nivel",
-      "datum": "2026-04-07",
-      "datum_benaderd": true,
+      "datum": "2026-04-09",
       "url": "https://www.nivel.nl/sites/default/files/bestanden/13349.pdf",
       "bereik": "nl",
       "brontype": "wetenschap",
@@ -1535,8 +1776,7 @@
     "lf-tech-talent-europe-2026": {
       "titel": "2026 State of Tech Talent Europe Report: AI, Technical Hiring, and the Skills Gap in Europe",
       "organisatie": "Linux Foundation",
-      "datum": "2026-06-03",
-      "datum_benaderd": true,
+      "datum": "2026-06-08",
       "url": "https://www.linuxfoundation.org/hubfs/Research%20Reports/State-of-Tech-Talent-Europe-2026-REV-1.pdf",
       "bereik": "eu",
       "brontype": "onderzoeksbureau",
@@ -1646,8 +1886,7 @@
     "nivel-ai-huisartsen-2026": {
       "titel": "Inzet en behoefte aan AI-ondersteunde digitale toepassingen onder huisartsenpraktijken neemt toe: resultaten meting 2025",
       "organisatie": "Nivel",
-      "datum": "2026-08-01",
-      "datum_benaderd": true,
+      "datum": "2026-08-07",
       "url": "https://www.nivel.nl/sites/default/files/bestanden/13491.pdf",
       "bereik": "nl",
       "brontype": "wetenschap",
@@ -1662,8 +1901,7 @@
     "voion-ai-vo-2025": {
       "titel": "Implicaties van AI voor werkenden in het vo: verkenning van wat de inzet van AI in de school als arbeidsorganisatie betekent voor de aantrekkelijkheid van het werk",
       "organisatie": "Voion",
-      "datum": "2025-05-01",
-      "datum_benaderd": true,
+      "datum": "2025-06-10",
       "url": "https://www.voion.nl/media/vndmskkw/implicaties-van-ai-voor-werkenden-in-het-vo-voion-_def.pdf",
       "bereik": "nl",
       "brontype": "onderzoeksbureau",
@@ -1678,8 +1916,7 @@
     "uwv-regio-in-beeld-2026": {
       "titel": "Regio in Beeld 2026-2027 Nederland",
       "organisatie": "UWV",
-      "datum": "2026-10-22",
-      "datum_benaderd": true,
+      "datum": "2026-11-02",
       "url": "https://www.uwv.nl/assets-kai/files/34005f37-afaa-4c2a-a1ff-9cd0234f8c2e/regio-in-beeld-nederland-2026-2027.pdf",
       "bereik": "nl",
       "brontype": "overheid",
@@ -1800,8 +2037,7 @@
     "eurofound-it-sector-2026": {
       "titel": "IT sector in focus: Evolution of the EU's digital workforce",
       "organisatie": "Eurofound",
-      "datum": "2026-07-16",
-      "datum_benaderd": true,
+      "datum": "2026-07-28",
       "url": "https://eurofound.link/ef26006",
       "bereik": "eu",
       "brontype": "internationaal",
@@ -1840,8 +2076,7 @@
     "mi-ai-monitor-ziekenhuizen-2026": {
       "titel": "AI Monitor Ziekenhuizen 2026",
       "organisatie": "M&I/Partners",
-      "datum": "2026-03-13",
-      "datum_benaderd": true,
+      "datum": "2026-03-16",
       "url": "https://mxi.nl/uploads/files/publication/ai-monitor-ziekenhuizen-2026.pdf",
       "bereik": "nl",
       "brontype": "consultancy",
@@ -1872,7 +2107,6 @@
       "titel": "Zorgprofessionals willen meer acties tegen regeldruk en zijn verdeeld over inzet van AI",
       "organisatie": "Nivel",
       "datum": "2025-04-08",
-      "datum_benaderd": true,
       "url": "https://www.nivel.nl/nl/publicatie/zorgprofessionals-willen-meer-acties-tegen-regeldruk-en-zijn-verdeeld-over-inzet-van-ai",
       "bereik": "nl",
       "brontype": "wetenschap",
@@ -1888,7 +2122,6 @@
       "titel": "Digitale beslisondersteuning voor specialisten ouderengeneeskunde: ervaringen, wensen en behoeften",
       "organisatie": "Nivel",
       "datum": "2026-06-02",
-      "datum_benaderd": true,
       "url": "https://www.nivel.nl/sites/default/files/bestanden/13361_0.pdf",
       "bereik": "nl",
       "brontype": "wetenschap",
@@ -1935,7 +2168,6 @@
       "titel": "AI in het Vlaamse onderwijs: MAIVO-onderzoek 2025",
       "organisatie": "Vlaamse overheid, Departement Onderwijs en Vorming",
       "datum": "2026-11-17",
-      "datum_benaderd": true,
       "url": "https://www.vlaanderen.be/Publication/30839",
       "bereik": "eu",
       "brontype": "overheid",
@@ -2011,7 +2243,13 @@
       "url": "https://publications.jrc.ec.europa.eu/repository/handle/JRC143482",
       "bereik": "eu",
       "brontype": "internationaal",
-      "kern": "AI verandert elke fase van wetenschappelijk onderzoek en versnelt het werk, maar brengt risico's als hallucinaties en minder kritisch denken; onderzoeksteams hebben hybride vaardigheden nodig: AI én domeinkennis."
+      "kern": "AI verandert elke fase van wetenschappelijk onderzoek en versnelt het werk, maar brengt risico's als hallucinaties en minder kritisch denken; onderzoeksteams hebben hybride vaardigheden nodig: AI én domeinkennis.",
+      "omslag": "omslagen/jrc-ai-scientific-research-2025.jpg",
+      "citaat": {
+        "tekst": "The most impactful research emerges from ‘hybrid’ roles and teams that combine deep scientific domain knowledge with proficiency in AI and data science methods.",
+        "pagina": 5,
+        "geverifieerd": true
+      }
     },
     "erc-ai-in-science-2023": {
       "titel": "Foresight: use and impact of artificial intelligence in the scientific process",
@@ -2088,7 +2326,6 @@
       "titel": "Youth employment amidst cooling labour demand (ECB Economic Bulletin 5/2026)",
       "organisatie": "Europese Centrale Bank",
       "datum": "2026-08-06",
-      "datum_benaderd": true,
       "url": "https://www.ecb.europa.eu/press/economic-bulletin/focus/2026/html/ecb.ebbox202605_04~faa9ef5955.en.html",
       "bereik": "eu",
       "brontype": "overheid",
@@ -2107,7 +2344,6 @@
       "titel": "Hoe AI de sectoren IT en zakelijke dienstverlening verandert",
       "organisatie": "RaboResearch",
       "datum": "2026-06-25",
-      "datum_benaderd": true,
       "url": "https://www.rabobank.nl/kennis/d011532294-hoe-ai-de-sectoren-it-en-zakelijke-dienstverlening-verandert",
       "bereik": "nl",
       "brontype": "onderzoeksbureau",
@@ -2117,7 +2353,6 @@
       "titel": "Een kwart van de werkenden gebruikt vaak nieuwe technologie zoals GenAI",
       "organisatie": "RaboResearch",
       "datum": "2026-02-19",
-      "datum_benaderd": true,
       "url": "https://www.rabobank.nl/kennis/d011514607-een-kwart-van-de-werkenden-gebruikt-vaak-nieuwe-technologie-zoals-genai",
       "bereik": "nl",
       "brontype": "onderzoeksbureau",
@@ -2159,8 +2394,7 @@
     "deloitte-cfo-survey-2026": {
       "titel": "CFO Survey najaar 2026: Dutch Perspective",
       "organisatie": "Deloitte",
-      "datum": "2026-12-07",
-      "datum_benaderd": true,
+      "datum": "2026-12-04",
       "url": "https://www.deloitte.com/content/dam/assets-zone2/nl/en/docs/services/boardroom-programs/deloitte-nl-cfo-survey-autumn-2026-nl.pdf",
       "bereik": "nl",
       "brontype": "consultancy",
@@ -2225,6 +2459,166 @@
         "geverifieerd": true
       },
       "omslag": "omslagen/dn-ai-arbejdsmarked-2026.jpg"
+    },
+    "oecd-employment-impact-ai-2026": {
+      "titel": "The employment impact of AI: Evidence from the 2026 OECD AI Surveys of Employers and Workers",
+      "organisatie": "OESO",
+      "datum": "2026-12-01",
+      "url": "https://www.oecd.org/en/publications/the-employment-impact-of-ai_2d7de510-en.html",
+      "bereik": "mondiaal",
+      "brontype": "internationaal",
+      "kern": "AI leidt volgens nieuwe OESO-enquêtes onder werkgevers en werkenden nog niet tot grootschalig banenverlies; waar AI wel tot minder personeel leidt, raakt dat vooral starters en laagopgeleiden.",
+      "omslag": "omslagen/oecd-employment-impact-ai-2026.jpg",
+      "citaat": {
+        "tekst": "Very few employers say that AI is a major factor in decisions to reduce headcount.",
+        "pagina": 2,
+        "geverifieerd": true
+      }
+    },
+    "rand-ai-in-research-uk-2026": {
+      "titel": "Mapping the terrain of AI in research: Findings from the 2026 National AI in Research Survey in the UK",
+      "organisatie": "RAND Europe (in opdracht van de UK Metascience Unit)",
+      "datum": "2026-12-16",
+      "url": "https://www.rand.org/pubs/research_reports/RRA5216-2.html",
+      "bereik": "eu",
+      "brontype": "onderzoeksbureau",
+      "kern": "Driekwart van de Britse onderzoekers gebruikt AI, vooral voor data-analyse en administratie; bijna twee derde verwacht meer productiviteit, maar een meerderheid vreest minder kritisch denken, creativiteit en samenwerking.",
+      "omslag": "omslagen/rand-ai-in-research-uk-2026.jpg",
+      "citaat": {
+        "tekst": "Respondents expected AI to substantially improve productivity in research over the next three to five years, but majorities anticipated worsening critical thinking, creativity and collaborative working.",
+        "pagina": 135,
+        "geverifieerd": true
+      }
+    },
+    "eflm-ai-labmed-survey-2024": {
+      "titel": "A comprehensive survey of artificial intelligence adoption in European laboratory medicine: current utilization and prospects",
+      "organisatie": "EFLM (Clinical Chemistry and Laboratory Medicine)",
+      "datum": "2024-10-24",
+      "url": "https://doi.org/10.1515/cclm-2024-1016",
+      "bereik": "eu",
+      "brontype": "wetenschap",
+      "kern": "In Europese medische laboratoria heeft nog maar een kwart lopende AI-projecten; gebrek aan AI-vaardigheden bij personeel is een belangrijke belemmering en de behoefte aan AI-scholing is groot."
+    },
+    "ejps-pharma-workforce-digital-2026": {
+      "titel": "Empowering the pharmaceutical workforce for the digital future",
+      "organisatie": "University of Strathclyde e.a. (European Journal of Pharmaceutical Sciences)",
+      "datum": "2026-01-21",
+      "url": "https://doi.org/10.1016/j.ejps.2026.107449",
+      "bereik": "eu",
+      "brontype": "wetenschap",
+      "kern": "In de Europese farmaceutische industrie verbreden functies als analytisch chemicus en formuleringswetenschapper zich door AI, data-analyse en automatisering, ontstaan hybride datarollen en blijven digitale vaardigheidstekorten groot.",
+      "omslag": "omslagen/ejps-pharma-workforce-digital-2026.jpg",
+      "citaat": {
+        "tekst": "However, significant skills gaps persist, limiting the sector’s ability to fully leverage digital technologies and sustain innovation.",
+        "pagina": 1,
+        "geverifieerd": true
+      }
+    },
+    "rivm-tno-technologieradar-2025": {
+      "titel": "Technologieradar Gezond en Veilig Werken",
+      "organisatie": "RIVM en TNO",
+      "datum": "2025-01-28",
+      "url": "https://www.rivm.nl/bibliotheek/rapporten/2024-0170.pdf",
+      "bereik": "nl",
+      "brontype": "overheid",
+      "kern": "AI neemt vooral routinematig en administratief werk over en vraagt veel aanpassings- en leervermogen; zonder bewuste inrichting dreigen meer werkdruk, onzekerheid en minder autonomie voor werkenden.",
+      "omslag": "omslagen/rivm-tno-technologieradar-2025.jpg",
+      "citaat": {
+        "tekst": "De snelle ontwikkelingen in AI vereisen een groot aanpassings- en leervermogen van werkenden en kan zo zorgen voor (baan)onzekerheid.",
+        "pagina": 9,
+        "geverifieerd": true
+      }
+    },
+    "talis-2024-nl-2025": {
+      "titel": "TALIS 2024: De werk- en leeromgeving op school in beeld",
+      "organisatie": "Kohnstamm Instituut e.a. (in opdracht van OCW/NRO)",
+      "datum": "2025-10-07",
+      "url": "https://zoek.officielebekendmakingen.nl/dossier/blg-1219665.pdf",
+      "bereik": "nl",
+      "brontype": "wetenschap",
+      "kern": "Ongeveer een kwart van de leraren in het primair en ruim een derde in het voortgezet onderwijs gebruikt AI, vooral voor lesplannen; de meesten vinden hun kennis en vaardigheden daarvoor onvoldoende.",
+      "omslag": "omslagen/talis-2024-nl-2025.jpg",
+      "citaat": {
+        "tekst": "De meeste leraren geven bovendien aan nog niet over de benodigde kennis en vaardigheden te beschikken om AI effectief in te zetten bij het lesgeven.",
+        "pagina": 4,
+        "geverifieerd": true
+      }
+    },
+    "deloitte-genai-workforce-uk-2026": {
+      "titel": "GenAI Workforce Survey 2026 (VK)",
+      "organisatie": "Deloitte",
+      "datum": "2026-09-16",
+      "url": "https://www.deloitte.com/uk/en/issues/generative-ai/genai-workforce-survey.html",
+      "bereik": "eu",
+      "brontype": "consultancy",
+      "kern": "Bijna twee derde van de Britse werkenden gebruikt generatieve AI voor het werk, maar vaak oppervlakkig: de helft kreeg geen training en de tijdwinst verschilt sterk per sector, met ICT ver voor op de zorg."
+    },
+    "imf-ai-sweden-2026": {
+      "titel": "Labor market implications of artificial intelligence: Sweden (Selected Issues Paper)",
+      "organisatie": "IMF",
+      "datum": "2026-08-04",
+      "url": "https://www.imf.org/en/publications/selected-issues-papers/issues/2026/08/04/labor-market-implications-of-artificial-intelligence-sweden-578506",
+      "bereik": "eu",
+      "brontype": "internationaal",
+      "kern": "In Zweden werkt ruim twee derde in beroepen met hoge AI-blootstelling, meestal aanvullend; ICT-professionals en administratieve beroepen lopen het meeste risico, leraren en zorgprofessionals profiteren vooral.",
+      "omslag": "omslagen/imf-ai-sweden-2026.jpg",
+      "citaat": {
+        "tekst": "Workers in occupations with high exposure and high complementarity (HEHC) are likely to benefit from AI adoption, whereas those in high-exposure but low-complementarity (HELC) roles would face challenges.",
+        "pagina": 5,
+        "geverifieerd": true
+      }
+    },
+    "imf-ai-finland-2026": {
+      "titel": "The impact of artificial intelligence on Finland's labor market (Selected Issues Paper)",
+      "organisatie": "IMF",
+      "datum": "2026-01-30",
+      "datum_benaderd": true,
+      "url": "https://www.imf.org/-/media/files/publications/selected-issues-papers/2026/english/sipea2026003.pdf",
+      "bereik": "eu",
+      "brontype": "internationaal",
+      "kern": "Ongeveer 40 procent van de Finse werkenden zit in beroepen die AI vooral aanvult, maar een vijfde loopt risico op verdringing, onder wie softwareontwikkelaars, financiële professionals en secretaresses.",
+      "omslag": "omslagen/imf-ai-finland-2026.jpg",
+      "citaat": {
+        "tekst": "Around 40 percent of Finnish workers hold jobs with high exposure and high complementarity to AI, primarily in business, teaching and science and engineering professions (see Figure 3).",
+        "pagina": 7,
+        "geverifieerd": true
+      }
+    },
+    "deloitte-genz-millennial-nl-2026": {
+      "titel": "Gen Z and Millennial Survey 2026 (Nederlandse resultaten)",
+      "organisatie": "Deloitte",
+      "datum": "2026-05-13",
+      "url": "https://www.deloitte.com/nl/nl/about/press-room/deloitte-gen-z-and-millennial-survey-2026.html",
+      "bereik": "nl",
+      "brontype": "consultancy",
+      "kern": "Twee derde van de Nederlandse Gen Z'ers en millennials gebruikt dagelijks AI in het werk, maar maar ruim een derde vindt de AI-middelen van de werkgever toereikend en bijna een derde vindt de organisatie onvoorbereid."
+    },
+    "saxion-ai-competenties-verpleegkundigen-2025": {
+      "titel": "Essential competencies of nurses working with AI-driven lifestyle monitoring in long-term care: A modified Delphi study",
+      "organisatie": "Saxion, Universiteit Twente, Inholland en Hogeschool Utrecht (Nurse Education Today)",
+      "datum": "2025-03-01",
+      "datum_benaderd": true,
+      "url": "https://doi.org/10.1016/j.nedt.2025.106659",
+      "bereik": "nl",
+      "brontype": "wetenschap",
+      "kern": "Een Delphi-studie met 48 experts benoemt tien competentiedomeinen voor verpleegkundigen die met AI-leefstijlmonitoring werken, van AI-basiskennis tot het interpreteren van AI-uitkomsten en communiceren over AI-gebruik.",
+      "omslag": "omslagen/saxion-ai-competenties-verpleegkundigen-2025.jpg",
+      "citaat": {
+        "tekst": "Our study introduces a novel framework highlighting the (sub)competencies, required for nurses to work with AI-driven lifestyle monitoring in long-term care.",
+        "pagina": 1,
+        "geverifieerd": true
+      }
+    },
+    "ecp-ai-geletterdheid-zorg-2026": {
+      "titel": "Onderzoek AI-geletterdheid in de zorg (infographic)",
+      "organisatie": "ECP, Digivaardig in de Zorg en ZorgfocuZ",
+      "datum": "2026-06-01",
+      "datum_benaderd": true,
+      "url": "https://utrechtzorg.nl/wp-content/uploads/2026/06/Infographic-AI-geletterdheid-in-de-zorg.pdf",
+      "bereik": "nl",
+      "brontype": "onderzoeksbureau",
+      "kern": "Van 4.809 zorgmedewerkers gebruikt 58 procent soms of structureel AI in het werk, maar 76 procent volgde nog geen scholing en 37 procent vindt de eigen AI-geletterdheid onvoldoende.",
+      "omslag": "omslagen/ecp-ai-geletterdheid-zorg-2026.jpg"
     }
   }
 }

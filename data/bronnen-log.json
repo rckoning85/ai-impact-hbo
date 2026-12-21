@@ -14,8 +14,8 @@
       "organisatie": "Rabobank",
       "url": "https://www.rabobank.nl/kennis/d011530988-volop-mogelijkheden-voor-ai-in-de-industrie",
       "status": "te-beoordelen",
-      "reden": "Pagina gaf ook nu HTTP 403; generiek over de maakindustrie, geen aparte uitsplitsing naar chemie bekend.",
-      "bekeken": "2026-12-14"
+      "reden": "Pagina gaf op 2026-12-21 opnieuw HTTP 403; geen andere officiële vindplaats gevonden. Volgens zoekresultaten een RaboResearch-artikel over GenAI in de maakindustrie op basis van ILO-blootstellingscijfers (39% van taken), zonder aparte uitsplitsing naar chemie.",
+      "bekeken": "2026-12-21"
     },
     {
       "titel": "Future Ready Lawyer 2026",
@@ -286,16 +286,16 @@
       "organisatie": "McKinsey Global Institute",
       "url": "https://www.mckinsey.com/mgi/our-research/agents-robots-and-us-how-ai-reshapes-work-and-skills-in-Europe",
       "status": "te-beoordelen",
-      "reden": "Consultancyrapport, toegestaan; de site gaf HTTP 503 en de pdf kon niet worden gecontroleerd.",
-      "bekeken": "2026-12-14"
+      "reden": "McKinsey-site (pagina en pdf) gaf op 2026-12-21 opnieuw HTTP 503; pdf-url wel gevonden. Rapport (mei 2026) dekt tien Europese economieën met landendashboards; nog niet zelf gelezen.",
+      "bekeken": "2026-12-21"
     },
     {
       "titel": "Veranderende vaardigheidseisen voor hbo'ers in het tijdperk van GenAI",
       "organisatie": "ROA / Maastricht University",
       "url": "https://www.maastrichtuniversity.nl/nl/nieuws/sinds-de-komst-van-genai-veranderen-de-vaardigheden-die-van-hoogopgeleide-starters-op-het",
       "status": "te-beoordelen",
-      "reden": "Tijdschriftartikel (Tijdschrift voor Arbeidsvraagstukken) op basis van de HBO-Monitor, mogelijk verwant aan het opgenomen ROA-rapport; tekst nog niet gevonden.",
-      "bekeken": "2026-12-14"
+      "reden": "Nieuwsbericht van Maastricht University gelezen; het onderliggende artikel (Tijdschrift voor Arbeidsvraagstukken, HBO-Monitor 2004-2024) zelf nog niet gevonden of gelezen.",
+      "bekeken": "2026-12-21"
     },
     {
       "titel": "Digital education at school in Europe 2026 (Eurydice)",
@@ -318,8 +318,8 @@
       "organisatie": "OESO",
       "url": "https://www.oecd.org/en/publications/ai-and-skills_f843b352-en/full-report.html",
       "status": "te-beoordelen",
-      "reden": "OESO-site gaf HTTP 403; tekst nog niet zelf gelezen.",
-      "bekeken": "2026-12-14"
+      "reden": "OESO-site, oecd-ilibrary en de kopie op apo.org.au gaven op 2026-12-21 HTTP 403; tekst nog niet zelf gelezen. Policy brief (DOI 10.1787/f843b352-en) van 5 juni 2026.",
+      "bekeken": "2026-12-21"
     },
     {
       "titel": "Zakelijke dienstverlening in de ban van AI en vergrijzing",
@@ -334,8 +334,8 @@
       "organisatie": "Eurofound",
       "url": "https://www.eurofound.europa.eu",
       "status": "te-beoordelen",
-      "reden": "Eurofound gaf HTTP 429; titel en url van de studie nog niet gevonden.",
-      "bekeken": "2026-12-14"
+      "reden": "Eurofound gaf op 2026-12-21 opnieuw HTTP 429; ook via zoeken geen titel of url van een Eurofound-studie over GenAI en jeugdwerkgelegenheid gevonden (alleen de working paper 'Who uses Generative AI?').",
+      "bekeken": "2026-12-21"
     },
     {
       "titel": "Behoeften burgers omtrent AI in de zorg",
@@ -462,16 +462,16 @@
       "organisatie": "Cedefop",
       "url": "https://www.cedefop.europa.eu/en/news/reverse-gear-how-ai-bringing-vocational-occupations-back",
       "status": "te-beoordelen",
-      "reden": "Pagina geblokkeerd (HTTP 403); mogelijk een korte data-insight over vacatures voor softwareontwikkelaars.",
-      "bekeken": "2026-12-14"
+      "reden": "Cedefop-pagina gaf op 2026-12-21 opnieuw HTTP 403; geen pdf of alternatieve officiële vindplaats gevonden. Volgens zoekresultaten een korte analyse van online vacatures (geen volledig rapport).",
+      "bekeken": "2026-12-21"
     },
     {
       "titel": "Kunstmatige intelligentie bij de politie (verkenning)",
       "organisatie": "Politie & Wetenschap",
       "url": "https://www.politieenwetenschap.nl/publicatie/pw_verkenningen/2023/kunstmatige-intelligentie-bij-de-politie-392",
-      "status": "te-beoordelen",
-      "reden": "Nog niet gelezen; literatuurstudie over politiewerk, waarschijnlijk weinig over digitale forensiek.",
-      "bekeken": "2026-12-14"
+      "status": "afgewezen",
+      "reden": "Gelezen: internationale literatuurstudie over kansen, risico's en succesfactoren van AI-toepassingen (predictive policing, surveillance) voor de politieorganisatie. Stelt zelf dat er nauwelijks onderzoek is naar de impact op taken en competenties van politiemensen; vrijwel niets over digitale forensiek.",
+      "bekeken": "2026-12-21"
     },
     {
       "titel": "Monitor Digitale Zorg: stand van zaken digitale zorg in 2024",
@@ -506,28 +506,12 @@
       "bekeken": "2026-12-14"
     },
     {
-      "titel": "Onderzoek AI-geletterdheid in de zorg (infographic)",
-      "organisatie": "ECP / Digivaardig in de Zorg",
-      "url": "https://utrechtzorg.nl/wp-content/uploads/2026/06/Infographic-AI-geletterdheid-in-de-zorg.pdf",
-      "status": "te-beoordelen",
-      "reden": "Alleen de infographic gevonden; het volledige rapport nog niet.",
-      "bekeken": "2026-12-14"
-    },
-    {
       "titel": "Artificial intelligence and the health workforce: perspectives from medical associations",
       "organisatie": "OESO",
       "url": "https://www.oecd.org/en/publications/artificial-intelligence-and-the-health-workforce_9a31d8af-en.html",
       "status": "te-beoordelen",
-      "reden": "OESO-site gaf HTTP 403; nog niet gelezen.",
-      "bekeken": "2026-12-14"
-    },
-    {
-      "titel": "AI als kans en risico voor arbeidsomstandigheden (technologieradar)",
-      "organisatie": "RIVM en TNO",
-      "url": "https://www.rivm.nl/nieuws/-ai-als-kans-en-risico-voor-arbeidsomstandigheden",
-      "status": "te-beoordelen",
-      "reden": "Nog niet gelezen; datum onbekend.",
-      "bekeken": "2026-12-14"
+      "reden": "OESO-site gaf op 2026-12-21 opnieuw HTTP 403; geen alternatieve officiële vindplaats gezocht of gevonden. Nog niet gelezen.",
+      "bekeken": "2026-12-21"
     },
     {
       "titel": "European Teacher Survey 2026",
@@ -574,16 +558,8 @@
       "organisatie": "EEF en NFER",
       "url": "https://educationendowmentfoundation.org.uk/projects-and-evaluation/projects/aila-teacher-choices-trial",
       "status": "te-beoordelen",
-      "reden": "Site geblokkeerd (HTTP 403); veelbelovend experiment over tijdwinst bij lesvoorbereiding.",
-      "bekeken": "2026-12-14"
-    },
-    {
-      "titel": "Results from TALIS 2024: country note Nederland",
-      "organisatie": "OESO",
-      "url": "https://www.oecd.org/en/publications/results-from-talis-2024-country-notes_e127f9e2-en/netherlands_db6bd540-en.html",
-      "status": "te-beoordelen",
-      "reden": "OESO-site gaf HTTP 403; nog niet gelezen.",
-      "bekeken": "2026-12-14"
+      "reden": "EEF- en NFER-pagina's gaven op 2026-12-21 HTTP 403; evaluatierapport niet zelf gelezen. Volgens zoekresultaten is de evaluatie (groep 5-8-equivalent, Years 3-6, herfst 2025) afgerond.",
+      "bekeken": "2026-12-21"
     },
     {
       "titel": "Help de wetenschap kiezen bij AI (bericht aan het parlement)",
@@ -605,33 +581,33 @@
       "titel": "AI adoption is widespread but still shallow: Global Economic Survey on AI",
       "organisatie": "OESO",
       "url": "https://www.oecd.org/en/publications/ai-adoption-is-widespread-but-still-shallow_ab2795bf-en.html",
-      "status": "te-beoordelen",
-      "reden": "OESO-site gaf HTTP 403; ontwikkeld met Google en Ipsos, dus leverancierscriterium controleren.",
-      "bekeken": "2026-12-14"
+      "status": "afgewezen",
+      "reden": "De survey is volgens de lanceringsberichten ontwikkeld met en medegefinancierd door Google (AI-leverancier) en uitgevoerd door Ipsos, dus valt onder het leverancierscriterium. De OESO-tekst zelf bleef geblokkeerd (403).",
+      "bekeken": "2026-12-21"
     },
     {
       "titel": "OECD Digital Economy and Society Outlook 2026",
       "organisatie": "OESO",
       "url": "https://www.oecd.org/en/publications/oecd-digital-economy-and-society-outlook-2026_022ed474-en.html",
       "status": "te-beoordelen",
-      "reden": "OESO-site gaf HTTP 403; vooral over AI-adoptie door bedrijven.",
-      "bekeken": "2026-12-14"
+      "reden": "OESO-site gaf op 2026-12-21 opnieuw HTTP 403; geen alternatieve vindplaats. Nog niet gelezen; vooral over AI-adoptie door bedrijven.",
+      "bekeken": "2026-12-21"
     },
     {
       "titel": "Skills in the AI Age",
       "organisatie": "OESO",
       "url": "https://www.oecd.org/en/publications/skills-in-the-ai-age_972bd15e-en/full-report/component-7.html",
       "status": "te-beoordelen",
-      "reden": "OESO-site gaf HTTP 403; nog niet gelezen.",
-      "bekeken": "2026-12-14"
+      "reden": "OESO-site, doi.org (verwijst naar oecd.org), oecd-ilibrary en de kopie op apo.org.au of digital-skills-jobs.europa.eu gaven HTTP 403. Alleen het RePEc-abstract gelezen. OECD AI Papers nr. 60, DOI 10.1787/972bd15e-en.",
+      "bekeken": "2026-12-21"
     },
     {
       "titel": "Who uses Generative AI? Patterns and inequalities across the EU",
       "organisatie": "Eurofound",
       "url": "https://www.eurofound.europa.eu/en/publications/all/who-uses-generative-ai-patterns-and-inequalities-across-the-eu",
       "status": "te-beoordelen",
-      "reden": "Eurofound gaf HTTP 429; nog niet gelezen.",
-      "bekeken": "2026-12-14"
+      "reden": "Eurofound (ook /file/-url) gaf op 2026-12-21 opnieuw HTTP 429; niet zelf gelezen. Working paper WPEF26003 op basis van Eurostat-gegevens over 2025; onduidelijk of het om gebruik op het werk gaat.",
+      "bekeken": "2026-12-21"
     },
     {
       "titel": "The use of generative artificial intelligence in research",
@@ -639,14 +615,6 @@
       "url": "https://research-and-innovation.ec.europa.eu/knowledge-publications-tools-and-data/publications/all-publications/use-generative-artificial-intelligence-research_en",
       "status": "afgewezen",
       "reden": "Bibliometrische studie naar AI-vermeldingen in publicaties; zegt weinig over het werk van onderzoekers.",
-      "bekeken": "2026-12-14"
-    },
-    {
-      "titel": "National AI in Research survey (VK)",
-      "organisatie": "RAND Europe",
-      "url": "https://www.rand.org/randeurope/research/projects/2026/ai-in-research-mapping-adoption-attitudes-and-impact-in-the-uk.html",
-      "status": "te-beoordelen",
-      "reden": "Resultaten worden in december 2026 verwacht; volgende week opnieuw kijken.",
       "bekeken": "2026-12-14"
     },
     {
@@ -694,40 +662,32 @@
       "organisatie": "Berenschot",
       "url": "https://nltimes.nl/2026/06/22/dutch-businesses-shift-focus-recruitment-retaining-developing-staff",
       "status": "te-beoordelen",
-      "reden": "Alleen nieuwsberichtgeving gezien; het rapport zelf nog niet gevonden.",
-      "bekeken": "2026-12-14"
+      "reden": "Rapport zelf nog steeds niet gevonden: op berenschot.nl staat voor 2026 alleen een brochure over verdiepingssessies (17e editie, ruim 900 hr-professionals). Dekking verder alleen via nieuwsberichten.",
+      "bekeken": "2026-12-21"
     },
     {
       "titel": "Minder banen voor jongeren: AI speelt mee, maar is niet het hele verhaal",
       "organisatie": "PwC",
       "url": "https://www.pwc.nl/nl/actueel-publicaties/assets/pdfs/minder-banen-voor-jongeren.pdf",
       "status": "te-beoordelen",
-      "reden": "Pdf gaf HTTP 403; lijkt vooral een synthese van bestaande bronnen.",
-      "bekeken": "2026-12-14"
-    },
-    {
-      "titel": "GenAI Workforce Survey 2026 (VK)",
-      "organisatie": "Deloitte",
-      "url": "https://www.deloitte.com/uk/en/issues/generative-ai/genai-workforce-survey.html",
-      "status": "te-beoordelen",
-      "reden": "Geen publicatiedatum of pdf gevonden; weinig over impact per functie.",
-      "bekeken": "2026-12-14"
+      "reden": "PwC-pdf gaf op 2026-12-21 opnieuw HTTP 403; geen alternatieve vindplaats. Volgens zoekresultaten een beschouwing en synthese van bestaande bronnen; bij lezing waarschijnlijk afwijzen als geen eigen analyse.",
+      "bekeken": "2026-12-21"
     },
     {
       "titel": "EY 2026 Work Reimagined Survey",
       "organisatie": "EY",
       "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
-      "status": "te-beoordelen",
-      "reden": "Mondiale werknemersenquête (21.500 werknemers, 70+ landen); alleen het persbericht gelezen, nog geen Nederlandse of Europese uitsplitsing gevonden.",
-      "bekeken": "2026-12-14"
+      "status": "afgewezen",
+      "reden": "Persbericht en rapportpagina gelezen: mondiale enquête (21.500 werknemers, 70+ landen) zonder uitsplitsing naar Nederland of (West-)Europa en zonder pdf. Voldoet daarmee niet aan het criterium voor internationale bronnen.",
+      "bekeken": "2026-12-21"
     },
     {
       "titel": "AI at Work 2026",
       "organisatie": "Boston Consulting Group",
       "url": "https://www.bcg.com/publications/2026/ai-at-work-why-strategy-matters-more-than-tools",
       "status": "te-beoordelen",
-      "reden": "Mondiale enquête in 14 markten met een Benelux-uitsplitsing; de slides gaven een blokkade en zijn nog niet gelezen.",
-      "bekeken": "2026-12-14"
+      "reden": "Artikel gelezen (ongeveer 12.000 respondenten, meer dan 12 markten), maar het noemt geen Benelux- of Nederlandse cijfers. De slideshow is niet als bestand te downloaden (alleen afbeeldingen), dus de Benelux-uitsplitsing is niet gecontroleerd.",
+      "bekeken": "2026-12-21"
     },
     {
       "titel": "Future of Work Trends 2026",
@@ -749,9 +709,9 @@
       "titel": "Steeds meer Nederlandse organisaties verzilveren de waarde van AI (Global AI Pulse)",
       "organisatie": "KPMG",
       "url": "https://kpmg.com/nl/nl/over-ons/pers-en-media/persberichten/2026/07/steeds-meer-nederlandse-organisaties-verzilveren-de-waarde-van-a.html",
-      "status": "te-beoordelen",
-      "reden": "Alleen het persbericht gezien; bevat Nederlandse cijfers over veranderende functies en AI-vaardigheden, onderliggend rapport nog niet gelezen.",
-      "bekeken": "2026-12-14"
+      "status": "afgewezen",
+      "reden": "Persbericht en rapportpagina gelezen; de pdf gaf 404. Het is een kwartaalpeiling onder ruim 2.100 bestuurders in 20 landen (Nederlands aantal onbekend) over AI-waarde, investeringen en governance. Over werk staat er alleen één algemene verwachting over vaardigheden en rollen in.",
+      "bekeken": "2026-12-21"
     },
     {
       "titel": "AI-gebruik bedrijven ruim verdubbeld, sterkste toename in mkb",
@@ -759,22 +719,6 @@
       "url": "https://www.cbs.nl/nl-nl/nieuws/2026/48/ai-gebruik-bedrijven-ruim-verdubbeld-sterkste-toename-in-mkb",
       "status": "afgewezen",
       "reden": "Gaat over AI-adoptie door bedrijven, niet over de impact op werk, taken of vaardigheden.",
-      "bekeken": "2026-12-14"
-    },
-    {
-      "titel": "Labor market implications of artificial intelligence: Sweden (Selected Issues Paper)",
-      "organisatie": "IMF",
-      "url": "https://www.imf.org/en/publications/selected-issues-papers/issues/2026/08/04/labor-market-implications-of-artificial-intelligence-sweden-578506",
-      "status": "te-beoordelen",
-      "reden": "IMF-site gaf een blokkade; relevant voor een vergelijkbare West-Europese arbeidsmarkt, nog niet gelezen.",
-      "bekeken": "2026-12-14"
-    },
-    {
-      "titel": "The impact of artificial intelligence on Finland's labor market (Selected Issues Paper)",
-      "organisatie": "IMF",
-      "url": "https://www.imf.org/-/media/files/publications/selected-issues-papers/2026/english/sipea2026003.pdf",
-      "status": "te-beoordelen",
-      "reden": "IMF-site gaf een blokkade; relevant voor een vergelijkbare West-Europese arbeidsmarkt, nog niet gelezen.",
       "bekeken": "2026-12-14"
     },
     {
@@ -786,20 +730,372 @@
       "bekeken": "2026-12-14"
     },
     {
-      "titel": "Gen Z and Millennial Survey 2026 (Nederland)",
-      "organisatie": "Deloitte",
-      "url": "https://www.deloitte.com/nl/nl/about/press-room/deloitte-gen-z-and-millennial-survey-2026.html",
-      "status": "te-beoordelen",
-      "reden": "Alleen het persbericht gezien (501 Nederlandse respondenten, AI-gebruik op het werk); onderliggend rapport nog niet gelezen.",
-      "bekeken": "2026-12-14"
-    },
-    {
       "titel": "The State of AI in the Enterprise 2026",
       "organisatie": "Deloitte",
       "url": "https://www.deloitte.com/nl/en/about/press-room/the-state-of-ai-in-the-enterprise-2026.html",
       "status": "afgewezen",
       "reden": "Gaat over rendement van AI voor bedrijven, niet over werk of vaardigheden.",
       "bekeken": "2026-12-14"
+    },
+    {
+      "titel": "OECD Economic Outlook, Volume 2026 Issue 2, hoofdstuk 2: Adopting Artificial Intelligence: From technological promise to economic gains",
+      "organisatie": "OESO",
+      "url": "https://www.oecd.org/en/publications/2026/12/oecd-economic-outlook-volume-2026-issue-2_a0662bef/full-report/adopting-artificial-intelligence-from-technological-promise-to-economic-gains_0eaa0e7c.html",
+      "status": "afgewezen",
+      "reden": "Macro-economisch hoofdstuk over AI-investeringen, adoptie en productiviteit; het arbeidsmarktdeel herhaalt vooral de OESO-notitie 'The employment impact of AI' (die wordt opgenomen). Dubbel meetellen voorkomen.",
+      "bekeken": "2026-12-21"
+    },
+    {
+      "titel": "From Exposure to Resilience: How Skills Mediate the Employment Effects of Emerging Digital Technologies (ILO Working Paper 186)",
+      "organisatie": "Internationale Arbeidsorganisatie (ILO)",
+      "url": "https://www.ilo.org/publications/exposure-resilience-how-skills-mediate-employment-effects-emerging-digital",
+      "status": "afgewezen",
+      "reden": "Mondiale studie (69 landen) over digitale technologie in het algemeen, met data van vóór generatieve AI; geen uitspraken over Nederland of West-Europa apart.",
+      "bekeken": "2026-12-21"
+    },
+    {
+      "titel": "Nationale AI Vertrouwensmonitor 2026",
+      "organisatie": "KPMG (met Ipsos I&O)",
+      "url": "https://kpmg.com/nl/nl/inzichten/technologie-en-ai/nationale-ai-vertrouwensmonitor.html",
+      "status": "afgewezen",
+      "reden": "Gaat vooral over gebruik van en vertrouwen in AI bij burgers; slechts enkele cijfers over AI op het werk (beleid, training), niets over impact op banen, taken of vaardigheden.",
+      "bekeken": "2026-12-21"
+    },
+    {
+      "titel": "Najaarsraming 2026",
+      "organisatie": "De Nederlandsche Bank (DNB)",
+      "url": "https://www.dnb.nl/publicaties/publicaties-dnb/eov/najaarsraming-2026/",
+      "status": "afgewezen",
+      "reden": "Macro-economische raming; AI komt vooral voor als exportmotor (AI-goederenhandel) en productiviteitsoproep, zonder nieuwe analyse van effecten op werk; verwijst naar de al opgenomen DNB Analyse over AI.",
+      "bekeken": "2026-12-21"
+    },
+    {
+      "titel": "Kernbevindingen Future of Jobs Report 2027 (WEF) / persbericht 'Bijna acht op de tien functies verandert'",
+      "organisatie": "Universiteit van Amsterdam (ACBI)",
+      "url": "https://www.uva.nl/nieuws/2026/bijna-acht-op-de-tien-functies-verandert-een-op-de-zeven-werknemers-dreigt-achter-te-blijven",
+      "status": "afgewezen",
+      "reden": "Samenvatting van het al opgenomen WEF Future of Jobs Report 2027 (wef-fojr-2027); geen aparte Nederlandse cijfers, alleen de opmerking dat Nederlandse werkgevers AI en vaardigheden nog belangrijker vinden dan gemiddeld.",
+      "bekeken": "2026-12-21"
+    },
+    {
+      "titel": "AI, jobs and prices: what euro area consumers expect (ECB Blog)",
+      "organisatie": "Europese Centrale Bank",
+      "url": "https://www.ecb.europa.eu/press/blog/date/2026/html/ecb.blog20261127~81118f8ec0.en.html",
+      "status": "te-beoordelen",
+      "reden": "Nieuwe cijfers uit de ECB Consumer Expectations Survey (11 eurolanden, waaronder Nederland) over AI-gebruik op het werk en verwachte effecten op banen; maar het is een blogbericht van ECB-economen en gaat deels over prijzen. Beoordelen of een ECB-blog als onderzoek telt.",
+      "bekeken": "2026-12-21"
+    },
+    {
+      "titel": "AI and Skills",
+      "organisatie": "Europese Commissie, Joint Research Centre",
+      "url": "https://publications.jrc.ec.europa.eu/repository/handle/JRC148616",
+      "status": "te-beoordelen",
+      "reden": "Relevant JRC-rapport over AI-blootstelling, adoptie en vaardigheden in de EU-beroepsbevolking, maar alleen de samenvatting was leesbaar (pdf niet bereikbaar; repository meldt deels 'alleen zichtbaar binnen Commissie'). Verscheen vóór de scanperiode maar staat nog niet in de data.",
+      "bekeken": "2026-12-21"
+    },
+    {
+      "titel": "Women and AI in European workplaces",
+      "organisatie": "OESO",
+      "url": "https://www.oecd.org/en/publications/women-and-ai-in-european-workplaces_bebbf316-en.html",
+      "status": "te-beoordelen",
+      "reden": "Aangekondigd OESO-beleidsdocument (zoekresultaten noemen 17 december 2026); pagina stond nog als 'forthcoming' en gaf 403 bij ophalen. Opnieuw bekijken.",
+      "bekeken": "2026-12-21"
+    },
+    {
+      "titel": "Kabinetsreactie op het SER-advies over werk en AI",
+      "organisatie": "Ministerie van SZW (met OCW en EZK)",
+      "url": "https://www.tweedekamer.nl/kamerstukken/brieven_regering/detail?id=2026Z24325&did=2026D56181",
+      "status": "afgewezen",
+      "reden": "Beleidsreactie op het al opgenomen SER-advies; geen nieuw onderzoek.",
+      "bekeken": "2026-12-21"
+    },
+    {
+      "titel": "Expeditie Werkkracht: routes naar slimmer werken",
+      "organisatie": "TNO en AWVN",
+      "url": "https://publications.tno.nl/publication/34646159/padiGXFw/TNO-2026-Werkkracht.pdf",
+      "status": "afgewezen",
+      "reden": "Handreiking voor werkgevers over productiviteit (AWVN-congres), geen eigen onderzoek naar impact van AI op werk; AI alleen kort in bijlage.",
+      "bekeken": "2026-12-21"
+    },
+    {
+      "titel": "New technologies and jobs in Europe (ECB Working Paper 2831)",
+      "organisatie": "Europese Centrale Bank",
+      "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2831~fabeeb6849.en.pdf",
+      "status": "afgewezen",
+      "reden": "Data 2011-2019, vóór generatieve AI; verouderd voor deze site.",
+      "bekeken": "2026-12-21"
+    },
+    {
+      "titel": "AI skills as a competitive advantage for Europe (conferentie) / AI skills at work: building a competitive advantage for Europe",
+      "organisatie": "Cedefop",
+      "url": "https://www.cedefop.europa.eu/en/news/ai-skills-work-building-competitive-advantage-europe",
+      "status": "afgewezen",
+      "reden": "Nieuwsbericht/verslag van Cedefop-conferentie (3-4 dec 2026) met prioriteiten voor beleid; geen nieuwe onderzoekspublicatie (cijfers uit de al opgenomen AI-skills-survey). Pagina gaf 403/Cloudflare.",
+      "bekeken": "2026-12-21"
+    },
+    {
+      "titel": "Algorithmic management in European workplaces: implications for work organisation and working conditions",
+      "organisatie": "Eurofound",
+      "url": "https://www.eurofound.europa.eu/en/publications/all/algorithmic-management-in-european-workplaces-implications-for-work-organisation-and-working-conditions",
+      "status": "te-beoordelen",
+      "reden": "Eurofound-onderzoeksrapport (EF26019) over algoritmisch management en werkdruk; niet gelezen (alleen zoekfragment). Valt vóór de scanperiode en gaat meer over arbeidsomstandigheden dan over AI-impact op taken.",
+      "bekeken": "2026-12-21"
+    },
+    {
+      "titel": "How is Labor Demand Changing as AI Improves? New Global Evidence (IMF WP/26/220)",
+      "organisatie": "IMF",
+      "url": "https://www.elibrary.imf.org/view/journals/001/2026/220/001.2026.issue-220-en.xml",
+      "status": "te-beoordelen",
+      "reden": "IMF-werkdocument op basis van ~700 mln vacatures wereldwijd; niet gelezen. Nagaan of het iets zegt over Europa/Nederland. Valt vóór de scanperiode.",
+      "bekeken": "2026-12-21"
+    },
+    {
+      "titel": "How Does AI Change Labor Demand? Evidence from 41 Countries",
+      "organisatie": "Stanford Digital Economy Lab",
+      "url": "https://digitaleconomy.stanford.edu/app/uploads/2026/09/HowDoesAIChangeLaborDemand.pdf",
+      "status": "te-beoordelen",
+      "reden": "Werkdocument over AI-adoptie en junior- versus senior-werkgelegenheid in 41 landen; niet gelezen. Nagaan of Nederland/Europa apart worden besproken. Valt vóór de scanperiode.",
+      "bekeken": "2026-12-21"
+    },
+    {
+      "titel": "Kunstmatige oplossingen? De ethiek van AI voor gezondheid en zorg",
+      "organisatie": "Centrum voor Ethiek en Gezondheid (Gezondheidsraad en RVS)",
+      "url": "https://www.tweedekamer.nl/downloads/document?id=2026D66207",
+      "status": "afgewezen",
+      "reden": "Ethische signalering (normatieve beschouwing) zonder eigen empirisch onderzoek naar de impact van AI op werk; bevat wel een paragraaf over betekenisvol werk van zorgverleners, maar vooral aandachtspunten.",
+      "bekeken": "2026-12-21"
+    },
+    {
+      "titel": "Ambient scribe in general practice: a multi-perspective before-after longitudinal mixed-methods study",
+      "organisatie": "Erasmus MC (npj Digital Medicine)",
+      "url": "https://pure.eur.nl/en/publications/ambient-scribe-in-general-practice-a-multi-perspective-before-aft/",
+      "status": "te-beoordelen",
+      "reden": "Nederlands wetenschappelijk onderzoek naar AI-transcriptie bij huisartsen (documentatietijd); pagina (403) en trialregister (captcha) niet leesbaar. Klein (12 huisartsen); leverancier/financiering nog onbekend.",
+      "bekeken": "2026-12-21"
+    },
+    {
+      "titel": "AI-spraakassistent en documentatielast van verpleegkundigen in de Duitse langdurige zorg (pre-post time-motion studie, JMIR 2026;e86078)",
+      "organisatie": "JMIR (Duitse onderzoekers; instelling niet vastgesteld)",
+      "url": "https://www.jmir.org/2026/1/e86078",
+      "status": "te-beoordelen",
+      "reden": "Mogelijk relevant (verpleegkundigen, vergelijkbare arbeidsmarkt), maar JMIR-pagina en pdf gaven lege inhoud; auteurs, financiering en betrokkenheid leverancier onbekend.",
+      "bekeken": "2026-12-21"
+    },
+    {
+      "titel": "EURES Report on Labour Shortages and Surpluses 2025: Analysis of nursing professionals",
+      "organisatie": "European Labour Authority (EURES)",
+      "url": "https://www.ela.europa.eu/sites/default/files/2026-07/Occupational_fiche-Analysis_of_nursing_professionals.pdf",
+      "status": "afgewezen",
+      "reden": "Gaat over tekorten, mobiliteit en arbeidsvoorwaarden van verpleegkundigen; AI wordt niet specifiek behandeld, alleen kort digitalisering.",
+      "bekeken": "2026-12-21"
+    },
+    {
+      "titel": "Sector Skills Needs Assessment – Health and adult social care",
+      "organisatie": "Skills England (Britse overheid)",
+      "url": "https://www.gov.uk/government/publications/skills-england-annual-skills-report-and-sectoral-skills-needs-assessments-2026/sector-skills-needs-assessment-health-and-adult-social-care",
+      "status": "afgewezen",
+      "reden": "Noemt AI alleen terloops (digitale geletterdheid 'including AI'); geen analyse van AI-impact op zorgberoepen.",
+      "bekeken": "2026-12-21"
+    },
+    {
+      "titel": "Kunstmatige intelligentie in de geestelijke gezondheidszorg",
+      "organisatie": "Mental Health Europe",
+      "url": "https://mentalhealtheurope.org/wp-content/uploads/2025/02/Study-on-AI-in-mental-health-care-final-for-publication-NL.pdf",
+      "status": "afgewezen",
+      "reden": "Literatuurverkenning van een belangenorganisatie over kansen en risico's voor cliënten (privacy, depersonalisatie); niet over impact op werk of vaardigheden van ggz-professionals.",
+      "bekeken": "2026-12-21"
+    },
+    {
+      "titel": "Zorg door de fysiotherapeut. Nivel Zorgregistraties Eerste Lijn: jaarcijfers 2025 en trendcijfers 2021-2025",
+      "organisatie": "Nivel",
+      "url": "https://www.nivel.nl/sites/default/files/bestanden/13536.pdf",
+      "status": "afgewezen",
+      "reden": "Zorgregistratiecijfers fysiotherapie; AI komt er niet in voor.",
+      "bekeken": "2026-12-21"
+    },
+    {
+      "titel": "AI in de zorg: productiviteitswinst vraagt om organisatorische verandering",
+      "organisatie": "Universiteit van Amsterdam (Volberda, De Mast e.a.)",
+      "url": "https://www.uva.nl/nieuws/2026/ai-in-de-zorg-productiviteitswinst-vraagt-om-organisatorische-verandering",
+      "status": "afgewezen",
+      "reden": "Opiniestuk (bewerking van Zorgvisie-column) zonder onderliggend onderzoek.",
+      "bekeken": "2026-12-21"
+    },
+    {
+      "titel": "Kennisnet lanceert gratis toolkit voor afspraken over gebruik AI (PO Management)",
+      "organisatie": "Kennisnet",
+      "url": "https://www.kennisnet.nl/app/uploads/Kennisnet-lanceert-toolkit-over-gebruik-AI.pdf",
+      "status": "afgewezen",
+      "reden": "Vakbladartikel over een toolkit (handreiking); verwijst alleen vaag naar een Kennisnet-onderzoek onder schoolleiders zonder cijfers.",
+      "bekeken": "2026-12-21"
+    },
+    {
+      "titel": "Clinician of the Future 2026: Nurses",
+      "organisatie": "Elsevier",
+      "url": "https://www.elsevier.com/insights/clinician-of-the-future/2026/nurses",
+      "status": "afgewezen",
+      "reden": "Mondiale enquête van een uitgever die zelf klinische AI-producten verkoopt (ClinicalKey AI); in lijn met eerdere afwijzingen van Elsevier-enquêtes.",
+      "bekeken": "2026-12-21"
+    },
+    {
+      "titel": "Emerging AI Issues and Trends in Adult Social Care: Insights Report",
+      "organisatie": "SCIE (Social Care Institute for Excellence) en Partners in Care",
+      "url": "https://www.scie.org.uk/app/uploads/2026/08/Emerging-AI-Issues-and-Trends-in-Adult-Social-Care-Insights-Report.pdf",
+      "status": "te-beoordelen",
+      "reden": "Pdf gaf 404; volgens zoekfragment gebaseerd op gesprekken (juli-augustus 2026), dus mogelijk eerder verslag dan onderzoek.",
+      "bekeken": "2026-12-21"
+    },
+    {
+      "titel": "Onderzoek naar impact AI op arbeidsverhoudingen en werk binnen de gemeentelijke sector (eindrapportage, BDO in opdracht van LOGA)",
+      "organisatie": "LOGA (VNG en vakbonden), uitgevoerd door BDO",
+      "url": "https://www.fnv.nl/getmedia/01830110-0a93-417f-aa37-e46f5ebd760e/LOGA-Eindrapportage-onderzoek-AI-binnen-de-gemeentelijke-sector-003.pdf",
+      "status": "te-beoordelen",
+      "reden": "Niet gelezen (buiten mijn sectoren; vooral overheid). Kan iets zeggen over sociaal-domeinmedewerkers bij gemeenten; door de agent voor overheid laten beoordelen.",
+      "bekeken": "2026-12-21"
+    },
+    {
+      "titel": "Rapportage AI & Algoritmes Nederland (RAN), zevende editie, december 2026",
+      "organisatie": "Autoriteit Persoonsgegevens",
+      "url": "https://www.autoriteitpersoonsgegevens.nl/documenten/rapportage-ai-algoritmes-nederland-ran-7-december-2026",
+      "status": "te-beoordelen",
+      "reden": "Nieuwe RAN-editie noemt expliciet arbeidsmarktongelijkheid door AI, maar AP-site blokkeert (403/captcha); alleen secundaire berichtgeving (accountant.nl, NJB) gelezen. Vorige editie (maart 2026) afgewezen als toezichtsmonitor.",
+      "bekeken": "2026-12-21"
+    },
+    {
+      "titel": "2026 European Employer Survey Report",
+      "organisatie": "Littler (arbeidsrechtadvocatenkantoor)",
+      "url": "https://www.littler.com/sites/default/files/2026-11/2026_littler_european_employer_survey_report.pdf",
+      "status": "te-beoordelen",
+      "reden": "Europese werkgeversenquête (n=498, aug-sep 2026, online, niet-representatief; NL 5%) van een advocatenkantoor, geen AI-leverancier. Bevat harde cijfers over AI en personeelsbeslissingen, maar vergelijkbaar met eerder afgewezen Houthoff-monitor (onderzoek door advocatenkantoor).",
+      "bekeken": "2026-12-21"
+    },
+    {
+      "titel": "AI Jobs Barometer 2026: professional services report",
+      "organisatie": "PwC",
+      "url": "https://www.pwc.com/gx/en/issues/artificial-intelligence/job-barometer/2026/pwc-aijb-2026-professional-services-report.pdf",
+      "status": "te-beoordelen",
+      "reden": "Sectoruitsplitsing (zakelijke dienstverlening: juridisch, accountancy, consultancy) van de wereldwijde AI Jobs Barometer; pdf blokkeert (403). NL-versie van de barometer staat al in sectoren.json; alleen opnemen als deze uitsplitsing Europese cijfers bevat.",
+      "bekeken": "2026-12-21"
+    },
+    {
+      "titel": "Global Talent Trends 2026",
+      "organisatie": "ACCA (Association of Chartered Certified Accountants)",
+      "url": "https://www.accaglobal.com/gb/en/professional-insights/pro-accountants-the-future/GTT-2026.html",
+      "status": "afgewezen",
+      "reden": "Wereldwijde ledenenquête (11.389 respondenten, 160 landen, veel opkomende markten) zonder Europese of Nederlandse uitsplitsing; accountancy is bovendien geen opleiding binnen de sector bij Hogeschool Leiden.",
+      "bekeken": "2026-12-21"
+    },
+    {
+      "titel": "Arbeidskrapte ICT'ers neemt af, maar is nog altijd groot",
+      "organisatie": "UWV",
+      "url": "https://www.uwv.nl/nl/arbeidsmarktinformatie/sector/ict/arbeidskrapte-icters-neemt-af-maar-altijd-groot",
+      "status": "afgewezen",
+      "reden": "Korte webanalyse met cijfers t/m april 2025; AI alleen zijdelings genoemd als aanleiding voor reorganisaties; geen onderzoek naar AI-impact.",
+      "bekeken": "2026-12-21"
+    },
+    {
+      "titel": "Onderzoek naar innovatie en digitalisering in de advocatuur",
+      "organisatie": "Nederlandse Orde van Advocaten (NOvA)",
+      "url": "https://www.advocatenorde.nl/nieuws/onderzoek-naar-innovatie-en-digitalisering-de-advocatuur",
+      "status": "afgewezen",
+      "reden": "Bericht uit 2018 over een enquête naar digitalisering; gaat niet over AI en is te oud.",
+      "bekeken": "2026-12-21"
+    },
+    {
+      "titel": "AI-weegschaal (afwegingskader AI in het notariaat, deel 1 en 2)",
+      "organisatie": "KNB (Koninklijke Notariële Beroepsorganisatie)",
+      "url": "https://www.knb.nl/publish/pages/12688/ai_afwegingskader_ai_weegschaal.pdf",
+      "status": "afgewezen",
+      "reden": "Handreiking/afwegingskader over juridische mogelijkheden van AI voor notarissen, geen onderzoek naar impact op werk of vaardigheden (volgens KNB-jaarplan 2026 en zoekresultaten).",
+      "bekeken": "2026-12-21"
+    },
+    {
+      "titel": "AI-leidraad 2: AI Toegepast",
+      "organisatie": "NBA (Koninklijke Nederlandse Beroepsorganisatie van Accountants)",
+      "url": "https://www.nba.nl/siteassets/tools-en-ondersteuning/publicaties/2026/20260604-ai-leidraad-2-ai-toegepast.pdf",
+      "status": "afgewezen",
+      "reden": "Praktische leidraad voor accountants (handreiking), geen onderzoek naar impact op werk.",
+      "bekeken": "2026-12-21"
+    },
+    {
+      "titel": "State of Enterprise DFIR 2026 / Cellebrite Industry Trends Survey 2026",
+      "organisatie": "Magnet Forensics / Cellebrite",
+      "url": "https://www.magnetforensics.com/state-of-enterprise-dfir-report-2026/",
+      "status": "afgewezen",
+      "reden": "Enquêtes van leveranciers van (AI-)forensische software over gebruik van hun eigen soort tools; niet onafhankelijk.",
+      "bekeken": "2026-12-21"
+    },
+    {
+      "titel": "The Mentorship Gap (VK)",
+      "organisatie": "LexisNexis",
+      "url": "https://www.lexisnexis.co.uk/insights/the-mentorship-gap/index.html",
+      "status": "afgewezen",
+      "reden": "Onderzoek van een leverancier van juridische AI-producten; een eerder Legal Cheek-bericht hierover staat al afgewezen in bronnen-log.",
+      "bekeken": "2026-12-21"
+    },
+    {
+      "titel": "Arbeidsbesparende technologie in de praktijk",
+      "organisatie": "SEO Economisch Onderzoek (voor ChemistryNL en Topsector Energie/RVO)",
+      "url": "https://www.seo.nl/publicaties/arbeidsbesparende-technologie-in-de-praktijk/",
+      "status": "afgewezen",
+      "reden": "Gaat over arbeidsbesparende technologie in de industrie in het algemeen (vooral robots en automatisering); AI komt slechts zijdelings voor en de enquête (ca. 100 werkgevers, 17 uit de chemie) zegt niets specifieks over AI en laboratorium- of chemisch werk.",
+      "bekeken": "2026-12-21"
+    },
+    {
+      "titel": "Awareness, attitudes, and perceived barriers to artificial intelligence adoption in Turkish clinical biochemistry laboratories",
+      "organisatie": "Annals of Clinical Biochemistry",
+      "url": "https://doi.org/10.1177/00045632261454308",
+      "status": "afgewezen",
+      "reden": "Turkse enquête (170 labmedewerkers); Turkije is geen vergelijkbare rijke West-Europese arbeidsmarkt.",
+      "bekeken": "2026-12-21"
+    },
+    {
+      "titel": "IFCC Committee on AI in Laboratory Medicine: expert survey on AI/ML use (CCLM 2026)",
+      "organisatie": "IFCC",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42120333/",
+      "status": "afgewezen",
+      "reden": "Mondiale enquête onder slechts 50 experts over technische implementatie van AI in labs; niets over werk of vaardigheden van laboratoriummedewerkers.",
+      "bekeken": "2026-12-21"
+    },
+    {
+      "titel": "Biotech AI Report 2026",
+      "organisatie": "Benchling",
+      "url": "https://www.benchling.com/biotech-ai-report-2026",
+      "status": "afgewezen",
+      "reden": "Enquête van een leverancier van (AI-)labsoftware onder ca. 100 organisaties, niet Europees; leveranciersonderzoek.",
+      "bekeken": "2026-12-21"
+    },
+    {
+      "titel": "Digital Technologies for Sustainability in the European Chemical Industry",
+      "organisatie": "Cefic en Arthur D. Little",
+      "url": "https://cefic.org/app/uploads/2023/04/ADL_CEFIC_Digital_technologies_for_sustainability_2023.pdf",
+      "status": "afgewezen",
+      "reden": "Gaat over digitale technologie voor verduurzaming; digitale vaardigheden alleen genoemd als een van de belemmeringen, niets over de impact op werk of taken.",
+      "bekeken": "2026-12-21"
+    },
+    {
+      "titel": "AI voor werkdrukverlaging (workshop Sofokles)",
+      "organisatie": "Sofokles / AI-Advies & Training",
+      "url": "https://sofokles.nl/wp-content/uploads/2025/05/Werkdrukverlaging-met-AI.pdf",
+      "status": "afgewezen",
+      "reden": "Workshopslides van een trainingsbureau met promptvoorbeelden, geen onderzoek.",
+      "bekeken": "2026-12-21"
+    },
+    {
+      "titel": "Successful and timely uptake of artificial intelligence in science in the EU",
+      "organisatie": "SAPEA / Europese academies (via KNAW)",
+      "url": "https://knaw.nl/en/publications/successful-and-timely-uptake-artificial-intelligence-science-eu",
+      "status": "te-beoordelen",
+      "reden": "KNAW-pagina gaf HTTP 403; waarschijnlijk het SAPEA-evidence review (2024) bij het advies van de Chief Scientific Advisors; vooral beleid, mogelijk iets over vaardigheden van onderzoekers.",
+      "bekeken": "2026-12-21"
+    },
+    {
+      "titel": "Type AI-gebruik verschilt tussen sectoren",
+      "organisatie": "ROA (ESB)",
+      "url": "https://esb.nu/type-ai-gebruik-verschilt-tussen-sectoren/",
+      "status": "te-beoordelen",
+      "reden": "Korte ESB-bijdrage van ROA op basis van de HBO-Monitor (zelfde data als het opgenomen roa-hbo-ai-2026); voor life sciences en onderzoek niets nieuws, mogelijk wel bruikbaar voor sectoruitsplitsing bij andere sectoren.",
+      "bekeken": "2026-12-21"
     }
   ]
 }

@@ -5,181 +5,211 @@
       "naam": "Centraal Planbureau (CPB)",
       "website": "https://www.cpb.nl",
       "soort": "planbureau",
-      "land": "nl"
+      "land": "nl",
+      "doorzocht": "2026-12-21"
     },
     {
       "naam": "Sociaal en Cultureel Planbureau (SCP)",
       "website": "https://www.scp.nl",
       "soort": "planbureau",
-      "land": "nl"
+      "land": "nl",
+      "doorzocht": "2026-12-21"
     },
     {
       "naam": "Wetenschappelijke Raad voor het Regeringsbeleid (WRR)",
       "website": "https://www.wrr.nl",
       "soort": "overheid",
-      "land": "nl"
+      "land": "nl",
+      "doorzocht": "2026-12-21"
     },
     {
       "naam": "Sociaal-Economische Raad (SER)",
       "website": "https://www.ser.nl",
       "soort": "overheid",
-      "land": "nl"
+      "land": "nl",
+      "doorzocht": "2026-12-21"
     },
     {
       "naam": "Rathenau Instituut",
       "website": "https://www.rathenau.nl",
       "soort": "wetenschap",
-      "land": "nl"
+      "land": "nl",
+      "doorzocht": "2026-12-21"
     },
     {
       "naam": "Onderwijsraad",
       "website": "https://www.onderwijsraad.nl",
       "soort": "overheid",
-      "land": "nl"
+      "land": "nl",
+      "doorzocht": "2026-12-21"
     },
     {
       "naam": "ROA, Maastricht University",
       "website": "https://roa.maastrichtuniversity.nl",
       "soort": "wetenschap",
-      "land": "nl"
+      "land": "nl",
+      "doorzocht": "2026-12-21"
     },
     {
       "naam": "UWV",
       "website": "https://www.uwv.nl/nl/arbeidsmarktinformatie",
       "soort": "overheid",
-      "land": "nl"
+      "land": "nl",
+      "doorzocht": "2026-12-21"
     },
     {
       "naam": "CBS",
       "website": "https://www.cbs.nl",
       "soort": "overheid",
-      "land": "nl"
+      "land": "nl",
+      "doorzocht": "2026-12-21"
     },
     {
       "naam": "De Nederlandsche Bank (DNB)",
       "website": "https://www.dnb.nl",
       "soort": "overheid",
-      "land": "nl"
+      "land": "nl",
+      "doorzocht": "2026-12-21"
     },
     {
       "naam": "TNO",
       "website": "https://www.tno.nl",
       "soort": "wetenschap",
-      "land": "nl"
+      "land": "nl",
+      "doorzocht": "2026-12-21"
     },
     {
       "naam": "Rijksoverheid en ministeries (Kamerbrieven, rapporten)",
       "website": "https://www.rijksoverheid.nl",
       "soort": "overheid",
-      "land": "nl"
+      "land": "nl",
+      "doorzocht": "2026-12-21"
     },
     {
       "naam": "ESB (Economisch Statistische Berichten)",
       "website": "https://esb.nu",
       "soort": "wetenschap",
-      "land": "nl"
+      "land": "nl",
+      "doorzocht": "2026-12-21"
     },
     {
       "naam": "Nederlandse universiteiten en hogescholen (lectoraten)",
       "website": "",
       "soort": "wetenschap",
-      "land": "nl"
+      "land": "nl",
+      "doorzocht": "2026-12-21"
     },
     {
       "naam": "Brancheorganisaties met eigen onderzoek (zoals Sociaal Werk Nederland, ActiZ, PO-Raad)",
       "website": "",
       "soort": "onderzoeksbureau",
-      "land": "nl"
+      "land": "nl",
+      "doorzocht": "2026-12-21"
     },
     {
       "naam": "OESO (OECD)",
       "website": "https://www.oecd.org",
       "soort": "internationaal",
-      "land": "mondiaal"
+      "land": "mondiaal",
+      "doorzocht": "2026-12-21"
     },
     {
       "naam": "Internationale Arbeidsorganisatie (ILO)",
       "website": "https://www.ilo.org",
       "soort": "internationaal",
-      "land": "mondiaal"
+      "land": "mondiaal",
+      "doorzocht": "2026-12-21"
     },
     {
       "naam": "Europese Commissie / Joint Research Centre",
       "website": "https://joint-research-centre.ec.europa.eu",
       "soort": "internationaal",
-      "land": "eu"
+      "land": "eu",
+      "doorzocht": "2026-12-21"
     },
     {
       "naam": "Cedefop",
       "website": "https://www.cedefop.europa.eu",
       "soort": "internationaal",
-      "land": "eu"
+      "land": "eu",
+      "doorzocht": "2026-12-21"
     },
     {
       "naam": "IMF",
       "website": "https://www.imf.org",
       "soort": "internationaal",
-      "land": "mondiaal"
+      "land": "mondiaal",
+      "doorzocht": "2026-12-21"
     },
     {
       "naam": "World Economic Forum",
       "website": "https://www.weforum.org",
       "soort": "internationaal",
-      "land": "mondiaal"
+      "land": "mondiaal",
+      "doorzocht": "2026-12-21"
     },
     {
       "naam": "Stanford Digital Economy Lab",
       "website": "https://digitaleconomy.stanford.edu",
       "soort": "wetenschap",
-      "land": "mondiaal"
+      "land": "mondiaal",
+      "doorzocht": "2026-12-21"
     },
     {
       "naam": "McKinsey Global Institute",
       "website": "https://www.mckinsey.com/mgi",
       "soort": "consultancy",
-      "land": "mondiaal"
+      "land": "mondiaal",
+      "doorzocht": "2026-12-21"
     },
     {
       "naam": "PwC",
       "website": "https://www.pwc.nl",
       "soort": "consultancy",
-      "land": "nl"
+      "land": "nl",
+      "doorzocht": "2026-12-21"
     },
     {
       "naam": "Deloitte",
       "website": "https://www.deloitte.com/nl",
       "soort": "consultancy",
-      "land": "nl"
+      "land": "nl",
+      "doorzocht": "2026-12-21"
     },
     {
       "naam": "Boston Consulting Group (BCG)",
       "website": "https://www.bcg.com",
       "soort": "consultancy",
-      "land": "mondiaal"
+      "land": "mondiaal",
+      "doorzocht": "2026-12-21"
     },
     {
       "naam": "Accenture",
       "website": "https://www.accenture.com/nl-nl",
       "soort": "consultancy",
-      "land": "mondiaal"
+      "land": "mondiaal",
+      "doorzocht": "2026-12-21"
     },
     {
       "naam": "Berenschot",
       "website": "https://www.berenschot.nl",
       "soort": "consultancy",
-      "land": "nl"
+      "land": "nl",
+      "doorzocht": "2026-12-21"
     },
     {
       "naam": "KPMG",
       "website": "https://kpmg.com/nl",
       "soort": "consultancy",
-      "land": "nl"
+      "land": "nl",
+      "doorzocht": "2026-12-21"
     },
     {
       "naam": "EY",
       "website": "https://www.ey.com/nl_nl",
       "soort": "consultancy",
-      "land": "nl"
+      "land": "nl",
+      "doorzocht": "2026-12-21"
     },
     {
       "naam": "Nederlandse Orde van Advocaten (NOvA)",
@@ -189,7 +219,7 @@
       "sectoren": [
         "recht"
       ],
-      "doorzocht": "2026-12-14"
+      "doorzocht": "2026-12-21"
     },
     {
       "naam": "Nivel",
@@ -199,7 +229,7 @@
       "sectoren": [
         "gezondheidszorg"
       ],
-      "doorzocht": "2026-12-14"
+      "doorzocht": "2026-12-21"
     },
     {
       "naam": "Nictiz",
@@ -209,7 +239,7 @@
       "sectoren": [
         "gezondheidszorg"
       ],
-      "doorzocht": "2026-12-14"
+      "doorzocht": "2026-12-21"
     },
     {
       "naam": "NFU (Nederlandse Federatie van Universitair Medische Centra)",
@@ -219,7 +249,7 @@
       "sectoren": [
         "gezondheidszorg"
       ],
-      "doorzocht": "2026-12-14"
+      "doorzocht": "2026-12-21"
     },
     {
       "naam": "NVZ (Nederlandse Vereniging van Ziekenhuizen)",
@@ -229,7 +259,7 @@
       "sectoren": [
         "gezondheidszorg"
       ],
-      "doorzocht": "2026-12-14"
+      "doorzocht": "2026-12-21"
     },
     {
       "naam": "Vilans",
@@ -240,7 +270,7 @@
         "gezondheidszorg",
         "sociaal-werk"
       ],
-      "doorzocht": "2026-12-14"
+      "doorzocht": "2026-12-21"
     },
     {
       "naam": "VGN (Vereniging Gehandicaptenzorg Nederland)",
@@ -251,7 +281,7 @@
         "gezondheidszorg",
         "sociaal-werk"
       ],
-      "doorzocht": "2026-12-14"
+      "doorzocht": "2026-12-21"
     },
     {
       "naam": "RIVM",
@@ -261,7 +291,7 @@
       "sectoren": [
         "gezondheidszorg"
       ],
-      "doorzocht": "2026-12-14"
+      "doorzocht": "2026-12-21"
     },
     {
       "naam": "Raad voor Volksgezondheid en Samenleving (RVS)",
@@ -272,7 +302,7 @@
         "gezondheidszorg",
         "sociaal-werk"
       ],
-      "doorzocht": "2026-12-14"
+      "doorzocht": "2026-12-21"
     },
     {
       "naam": "V&VN (Verpleegkundigen & Verzorgenden Nederland)",
@@ -282,7 +312,7 @@
       "sectoren": [
         "gezondheidszorg"
       ],
-      "doorzocht": "2026-12-14"
+      "doorzocht": "2026-12-21"
     },
     {
       "naam": "KNGF (Koninklijk Nederlands Genootschap voor Fysiotherapie)",
@@ -292,7 +322,7 @@
       "sectoren": [
         "gezondheidszorg"
       ],
-      "doorzocht": "2026-12-14"
+      "doorzocht": "2026-12-21"
     },
     {
       "naam": "Zorginstituut Nederland",
@@ -302,7 +332,7 @@
       "sectoren": [
         "gezondheidszorg"
       ],
-      "doorzocht": "2026-12-14"
+      "doorzocht": "2026-12-21"
     },
     {
       "naam": "ZonMw",
@@ -313,7 +343,7 @@
         "gezondheidszorg",
         "onderzoek"
       ],
-      "doorzocht": "2026-12-14"
+      "doorzocht": "2026-12-21"
     },
     {
       "naam": "NIP (Nederlands Instituut van Psychologen)",
@@ -323,7 +353,7 @@
       "sectoren": [
         "sociaal-werk"
       ],
-      "doorzocht": "2026-12-14"
+      "doorzocht": "2026-12-21"
     },
     {
       "naam": "Divosa",
@@ -333,7 +363,7 @@
       "sectoren": [
         "sociaal-werk"
       ],
-      "doorzocht": "2026-12-14"
+      "doorzocht": "2026-12-21"
     },
     {
       "naam": "Movisie",
@@ -343,7 +373,7 @@
       "sectoren": [
         "sociaal-werk"
       ],
-      "doorzocht": "2026-12-14"
+      "doorzocht": "2026-12-21"
     },
     {
       "naam": "Nederlands Jeugdinstituut (NJi)",
@@ -354,7 +384,7 @@
         "sociaal-werk",
         "onderwijs"
       ],
-      "doorzocht": "2026-12-14"
+      "doorzocht": "2026-12-21"
     },
     {
       "naam": "Beroepsvereniging Professionals Sociaal Werk (BPSW)",
@@ -364,7 +394,7 @@
       "sectoren": [
         "sociaal-werk"
       ],
-      "doorzocht": "2026-12-14"
+      "doorzocht": "2026-12-21"
     },
     {
       "naam": "Federatie Vaktherapeutische Beroepen (FVB)",
@@ -374,7 +404,7 @@
       "sectoren": [
         "sociaal-werk"
       ],
-      "doorzocht": "2026-12-14"
+      "doorzocht": "2026-12-21"
     },
     {
       "naam": "Trimbos-instituut",
@@ -385,7 +415,7 @@
         "sociaal-werk",
         "gezondheidszorg"
       ],
-      "doorzocht": "2026-12-14"
+      "doorzocht": "2026-12-21"
     },
     {
       "naam": "Sociaal Werk werkt!",
@@ -395,7 +425,7 @@
       "sectoren": [
         "sociaal-werk"
       ],
-      "doorzocht": "2026-12-14"
+      "doorzocht": "2026-12-21"
     },
     {
       "naam": "Kennisnet",
@@ -405,7 +435,7 @@
       "sectoren": [
         "onderwijs"
       ],
-      "doorzocht": "2026-12-14"
+      "doorzocht": "2026-12-21"
     },
     {
       "naam": "NOLAI (Nationaal Onderwijslab AI)",
@@ -415,7 +445,7 @@
       "sectoren": [
         "onderwijs"
       ],
-      "doorzocht": "2026-12-14"
+      "doorzocht": "2026-12-21"
     },
     {
       "naam": "Inspectie van het Onderwijs",
@@ -425,7 +455,7 @@
       "sectoren": [
         "onderwijs"
       ],
-      "doorzocht": "2026-12-14"
+      "doorzocht": "2026-12-21"
     },
     {
       "naam": "VO-raad",
@@ -435,7 +465,7 @@
       "sectoren": [
         "onderwijs"
       ],
-      "doorzocht": "2026-12-14"
+      "doorzocht": "2026-12-21"
     },
     {
       "naam": "NRO (Nationaal Regieorgaan Onderwijsonderzoek)",
@@ -445,7 +475,7 @@
       "sectoren": [
         "onderwijs"
       ],
-      "doorzocht": "2026-12-14"
+      "doorzocht": "2026-12-21"
     },
     {
       "naam": "SURF",
@@ -456,7 +486,7 @@
         "onderwijs",
         "onderzoek"
       ],
-      "doorzocht": "2026-12-14"
+      "doorzocht": "2026-12-21"
     },
     {
       "naam": "Raad voor de rechtspraak",
@@ -466,7 +496,7 @@
       "sectoren": [
         "recht"
       ],
-      "doorzocht": "2026-12-14"
+      "doorzocht": "2026-12-21"
     },
     {
       "naam": "WODC (Wetenschappelijk Onderzoek- en Datacentrum)",
@@ -476,7 +506,7 @@
       "sectoren": [
         "recht"
       ],
-      "doorzocht": "2026-12-14"
+      "doorzocht": "2026-12-21"
     },
     {
       "naam": "KNB (Koninklijke Notariële Beroepsorganisatie)",
@@ -486,7 +516,7 @@
       "sectoren": [
         "recht"
       ],
-      "doorzocht": "2026-12-14"
+      "doorzocht": "2026-12-21"
     },
     {
       "naam": "Het Juridisch Loket",
@@ -496,7 +526,7 @@
       "sectoren": [
         "recht"
       ],
-      "doorzocht": "2026-12-14"
+      "doorzocht": "2026-12-21"
     },
     {
       "naam": "HiiL (The Hague Institute for Innovation of Law)",
@@ -506,7 +536,7 @@
       "sectoren": [
         "recht"
       ],
-      "doorzocht": "2026-12-14"
+      "doorzocht": "2026-12-21"
     },
     {
       "naam": "NBA (Koninklijke Nederlandse Beroepsorganisatie van Accountants)",
@@ -516,7 +546,7 @@
       "sectoren": [
         "economie-management"
       ],
-      "doorzocht": "2026-12-14"
+      "doorzocht": "2026-12-21"
     },
     {
       "naam": "NVP (Nederlandse Vereniging voor Personeelsmanagement)",
@@ -526,7 +556,7 @@
       "sectoren": [
         "economie-management"
       ],
-      "doorzocht": "2026-12-14"
+      "doorzocht": "2026-12-21"
     },
     {
       "naam": "RaboResearch",
@@ -537,7 +567,7 @@
         "economie-management",
         "ict"
       ],
-      "doorzocht": "2026-12-14"
+      "doorzocht": "2026-12-21"
     },
     {
       "naam": "Logeion (beroepsvereniging communicatie)",
@@ -547,7 +577,7 @@
       "sectoren": [
         "economie-management"
       ],
-      "doorzocht": "2026-12-14"
+      "doorzocht": "2026-12-21"
     },
     {
       "naam": "NIMA (marketing)",
@@ -557,7 +587,7 @@
       "sectoren": [
         "economie-management"
       ],
-      "doorzocht": "2026-12-14"
+      "doorzocht": "2026-12-21"
     },
     {
       "naam": "Thuiswinkel.org",
@@ -567,7 +597,7 @@
       "sectoren": [
         "economie-management"
       ],
-      "doorzocht": "2026-12-14"
+      "doorzocht": "2026-12-21"
     },
     {
       "naam": "Nederlandse AI Coalitie (NL AIC)",
@@ -577,7 +607,7 @@
       "sectoren": [
         "ict"
       ],
-      "doorzocht": "2026-12-14"
+      "doorzocht": "2026-12-21"
     },
     {
       "naam": "ECP | Platform voor de InformatieSamenleving",
@@ -587,7 +617,7 @@
       "sectoren": [
         "ict"
       ],
-      "doorzocht": "2026-12-14"
+      "doorzocht": "2026-12-21"
     },
     {
       "naam": "Autoriteit Persoonsgegevens (Rapportage AI- en Algoritmerisico's)",
@@ -598,7 +628,7 @@
         "ict",
         "recht"
       ],
-      "doorzocht": "2026-12-14"
+      "doorzocht": "2026-12-21"
     },
     {
       "naam": "Nederland ICT",
@@ -608,7 +638,7 @@
       "sectoren": [
         "ict"
       ],
-      "doorzocht": "2026-12-14"
+      "doorzocht": "2026-12-21"
     },
     {
       "naam": "CIO Platform Nederland",
@@ -618,7 +648,7 @@
       "sectoren": [
         "ict"
       ],
-      "doorzocht": "2026-12-14"
+      "doorzocht": "2026-12-21"
     },
     {
       "naam": "Politieacademie",
@@ -628,7 +658,7 @@
       "sectoren": [
         "ict"
       ],
-      "doorzocht": "2026-12-14"
+      "doorzocht": "2026-12-21"
     },
     {
       "naam": "Nederlands Forensisch Instituut (NFI)",
@@ -639,7 +669,7 @@
         "ict",
         "life-sciences"
       ],
-      "doorzocht": "2026-12-14"
+      "doorzocht": "2026-12-21"
     },
     {
       "naam": "ChemistryNL (Topsector Chemie)",
@@ -649,7 +679,7 @@
       "sectoren": [
         "life-sciences"
       ],
-      "doorzocht": "2026-12-14"
+      "doorzocht": "2026-12-21"
     },
     {
       "naam": "Health~Holland (Topsector Life Sciences & Health)",
@@ -660,7 +690,7 @@
         "life-sciences",
         "gezondheidszorg"
       ],
-      "doorzocht": "2026-12-14"
+      "doorzocht": "2026-12-21"
     },
     {
       "naam": "KNCV (Koninklijke Nederlandse Chemische Vereniging)",
@@ -670,7 +700,7 @@
       "sectoren": [
         "life-sciences"
       ],
-      "doorzocht": "2026-12-14"
+      "doorzocht": "2026-12-21"
     },
     {
       "naam": "NVMBL (Nederlandse Vereniging van Medisch Biologisch Laboratoriumonderzoekers)",
@@ -680,7 +710,7 @@
       "sectoren": [
         "life-sciences"
       ],
-      "doorzocht": "2026-12-14"
+      "doorzocht": "2026-12-21"
     },
     {
       "naam": "HollandBIO",
@@ -690,7 +720,7 @@
       "sectoren": [
         "life-sciences"
       ],
-      "doorzocht": "2026-12-14"
+      "doorzocht": "2026-12-21"
     },
     {
       "naam": "KNAW (Koninklijke Nederlandse Akademie van Wetenschappen)",
@@ -700,7 +730,7 @@
       "sectoren": [
         "onderzoek"
       ],
-      "doorzocht": "2026-12-14"
+      "doorzocht": "2026-12-21"
     },
     {
       "naam": "Regieorgaan SIA",
@@ -710,7 +740,7 @@
       "sectoren": [
         "onderzoek"
       ],
-      "doorzocht": "2026-12-14"
+      "doorzocht": "2026-12-21"
     },
     {
       "naam": "NWO (Nederlandse Organisatie voor Wetenschappelijk Onderzoek)",
@@ -720,7 +750,7 @@
       "sectoren": [
         "onderzoek"
       ],
-      "doorzocht": "2026-12-14"
+      "doorzocht": "2026-12-21"
     },
     {
       "naam": "Universiteiten van Nederland",
@@ -730,7 +760,7 @@
       "sectoren": [
         "onderzoek"
       ],
-      "doorzocht": "2026-12-14"
+      "doorzocht": "2026-12-21"
     },
     {
       "naam": "Vereniging Hogescholen",
@@ -741,7 +771,7 @@
         "onderzoek",
         "onderwijs"
       ],
-      "doorzocht": "2026-12-14"
+      "doorzocht": "2026-12-21"
     },
     {
       "naam": "CWTS (Centrum voor Wetenschaps- en Technologiestudies, Universiteit Leiden)",
@@ -751,7 +781,7 @@
       "sectoren": [
         "onderzoek"
       ],
-      "doorzocht": "2026-12-14"
+      "doorzocht": "2026-12-21"
     },
     {
       "naam": "Max Planck Society en Fraunhofer Society",
@@ -761,7 +791,7 @@
       "sectoren": [
         "onderzoek"
       ],
-      "doorzocht": "2026-12-14"
+      "doorzocht": "2026-12-21"
     },
     {
       "naam": "Elsevier (Researcher of the Future)",
@@ -771,7 +801,7 @@
       "sectoren": [
         "onderzoek"
       ],
-      "doorzocht": "2026-12-14"
+      "doorzocht": "2026-12-21"
     },
     {
       "naam": "Wiley (ExplanAItions)",
@@ -781,13 +811,14 @@
       "sectoren": [
         "onderzoek"
       ],
-      "doorzocht": "2026-12-14"
+      "doorzocht": "2026-12-21"
     },
     {
       "naam": "Eurofound",
       "website": "https://www.eurofound.europa.eu",
       "soort": "internationaal",
-      "land": "eu"
+      "land": "eu",
+      "doorzocht": "2026-12-21"
     },
     {
       "naam": "M&I/Partners (AI Monitor Ziekenhuizen en GGZ)",
@@ -797,7 +828,7 @@
       "sectoren": [
         "gezondheidszorg"
       ],
-      "doorzocht": "2026-12-14"
+      "doorzocht": "2026-12-21"
     },
     {
       "naam": "DDMA (Data-Driven Marketing Association)",
@@ -807,7 +838,7 @@
       "sectoren": [
         "economie-management"
       ],
-      "doorzocht": "2026-12-14"
+      "doorzocht": "2026-12-21"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "datum": "2026-12-21",
-  "ronde": 1,
-  "zoekopdrachten": 179,
+  "ronde": 2,
+  "zoekopdrachten": 10,
   "klaar": {
     "voorstellen": true,
     "algemene_zoekopdrachten": true,
@@ -20,8 +20,8 @@
     "achterstand": false
   },
   "open": [
-    "Sectorcitaten: 28 van de minimaal 40 koppelingen gedaan; de overige koppelingen horen bij webpagina's zonder pdf of bij geblokkeerde pdf's (TNO publications gaf 503, ROA/Maastricht en ScienceDirect 403, Eurofound 429, JMIR leeg).",
-    "Algemene citaten en voorpagina's ontbreken nog bij o.a. roa-hbo-ai-2026, mpg-ai-research-2026, andersen-genai-onderzoeksproces-2025, jmir-genai-psychotherapie-2026 (pdf niet bereikbaar).",
-    "Datums: 9 rapporten met datum_benaderd zonder zekere publicatiedag (o.a. OECD Employment Outlook, Sociaal Werk werkt!, MPG, TNO, ETF, ifo, Cito, ERC, Cedefop)."
+    "Sectorcitaten: 34 van de minimaal 40 (28 in ronde 1, 6 in ronde 2); de overige koppelingen horen bij webpagina's zonder pdf of bij pdf's die geblokkeerd zijn (TNO publications offline/503, ROA/Maastricht, OESO, ScienceDirect en Rabobank 403, Eurofound 429, JMIR/PMC bot-controle).",
+    "Algemene citaten en voorpagina's ontbreken nog bij o.a. roa-hbo-ai-2026, oecd-eo-2026, oecd-deo-2026, eurofound-it-sector-2026, mpg-ai-research-2026, andersen-genai-onderzoeksproces-2025, jmir-genai-psychotherapie-2026 (pdf niet bereikbaar) en jrc-rising-tide-2026 (alleen het JRC-werkdocument is open beschikbaar, met een andere titel en paginering dan het tijdschriftartikel).",
+    "Datums: 11 rapporten met datum_benaderd zonder zekere publicatiedag (o.a. OECD Employment Outlook, Sociaal Werk werkt!, MPG, TNO, ETF, ifo, Cito, ERC, IMF Finland, Saxion, ECP)."
   ]
 }

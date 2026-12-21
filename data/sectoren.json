@@ -231,7 +231,12 @@
         },
         {
           "id": "eflm-ai-labmed-survey-2024",
-          "specificiteit": "generiek"
+          "specificiteit": "generiek",
+          "citaat": {
+            "tekst": "Notably, a substantial interest in AI training was expressed, indicating a demand for educational initiatives.",
+            "pagina": 692,
+            "geverifieerd": true
+          }
         },
         {
           "id": "rivm-tno-technologieradar-2025",
@@ -308,7 +313,12 @@
         },
         {
           "id": "sww-toekomst-sociaal-werk-2026",
-          "specificiteit": "sector"
+          "specificiteit": "sector",
+          "citaat": {
+            "tekst": "Digitalisering en AI kunnen kansen bieden, bijvoorbeeld om het werk anders te organiseren en professionals meer ruimte te geven voor menselijk contact.",
+            "pagina": 33,
+            "geverifieerd": true
+          }
         },
         {
           "id": "mi-ai-monitor-ggz-2026",
@@ -695,7 +705,12 @@
         },
         {
           "id": "abnamro-loonkosten-ai-2026",
-          "specificiteit": "generiek"
+          "specificiteit": "generiek",
+          "citaat": {
+            "tekst": "Wettelijke eisen en beroepsregels beperken bij accountants en advocaten hoeveel werk AI kan overnemen.",
+            "pagina": 6,
+            "geverifieerd": true
+          }
         },
         {
           "id": "wodc-staat-notariaat-2026",
@@ -942,7 +957,12 @@
         },
         {
           "id": "abnamro-loonkosten-ai-2026",
-          "specificiteit": "generiek"
+          "specificiteit": "generiek",
+          "citaat": {
+            "tekst": "AI neemt een deel van het onderzoeks- en analysewerk over, waardoor kleine teams grotere opdrachten aankunnen.",
+            "pagina": 38,
+            "geverifieerd": true
+          }
         },
         {
           "id": "wef-fojr-2027",
@@ -1210,7 +1230,12 @@
         },
         {
           "id": "ecb-youth-employment-2026",
-          "specificiteit": "generiek"
+          "specificiteit": "generiek",
+          "citaat": {
+            "tekst": "Between the first quarter of 2023 and the first quarter of 2026, employment among young workers declined by 18.6% in ICT, 5.3% in professional services and 3.1% in financial services.",
+            "pagina": 61,
+            "geverifieerd": true
+          }
         },
         {
           "id": "rabo-ai-banen-bedrijven-2026",
@@ -1382,7 +1407,12 @@
         },
         {
           "id": "eflm-ai-labmed-survey-2024",
-          "specificiteit": "sector"
+          "specificiteit": "sector",
+          "citaat": {
+            "tekst": "Future efforts should focus on enhancing data accessibility, upgrading technological tools, and expanding AI training and literacy among professionals.",
+            "pagina": 692,
+            "geverifieerd": true
+          }
         },
         {
           "id": "ejps-pharma-workforce-digital-2026",
@@ -1637,7 +1667,13 @@
       "url": "https://www.sociaalwerk-werkt.nl/de-sector-in-beeld/arbeidsmarktonderzoek-toekomst-sociaal-werk",
       "bereik": "nl",
       "brontype": "onderzoeksbureau",
-      "kern": "Technologie verandert vooral taken binnen functies; menselijk contact blijft leidend en digitale, netwerk- en datavaardigheden worden belangrijker."
+      "kern": "Technologie verandert vooral taken binnen functies; menselijk contact blijft leidend en digitale, netwerk- en datavaardigheden worden belangrijker.",
+      "citaat": {
+        "tekst": "De conclusie: menselijk contact moet leidend blijven, en technologie kan daarbij ondersteunen.",
+        "pagina": 12,
+        "geverifieerd": true
+      },
+      "omslag": "omslagen/sww-toekomst-sociaal-werk-2026.jpg"
     },
     "legal-benchmarks-2026": {
       "titel": "Dutch legal AI adoption survey",
@@ -2309,8 +2345,7 @@
     "cedefop-ai-skills-survey-2025": {
       "titel": "Skills empower workers in the AI revolution: first findings from Cedefop's AI skills survey",
       "organisatie": "Cedefop",
-      "datum": "2025-03-06",
-      "datum_benaderd": true,
+      "datum": "2025-01-06",
       "url": "https://www.cedefop.europa.eu/files/9201_en.pdf",
       "bereik": "eu",
       "brontype": "internationaal",
@@ -2329,7 +2364,12 @@
       "url": "https://www.ecb.europa.eu/press/economic-bulletin/focus/2026/html/ecb.ebbox202605_04~faa9ef5955.en.html",
       "bereik": "eu",
       "brontype": "overheid",
-      "kern": "De zwakkere werkgelegenheid onder jongeren in de eurozone is vooral conjunctureel; het bewijs is nog te beperkt om die aan generatieve AI toe te schrijven, al daalde jongerenwerk in ICT duidelijk."
+      "kern": "De zwakkere werkgelegenheid onder jongeren in de eurozone is vooral conjunctureel; het bewijs is nog te beperkt om die aan generatieve AI toe te schrijven, al daalde jongerenwerk in ICT duidelijk.",
+      "citaat": {
+        "tekst": "Existing evidence does not yet allow this pattern to be attributed to generative AI or remote work specifically.",
+        "pagina": 62,
+        "geverifieerd": true
+      }
     },
     "rabo-ai-banen-bedrijven-2026": {
       "titel": "Leidt AI tot minder banen? Bedrijven verwachten vaker het tegenovergestelde",
@@ -2413,7 +2453,13 @@
       "url": "https://www.abnamro.nl/nl/zakelijk/insights/sectoren-en-trends/sectorprognoses/alle-sectoren/hoge-loonkosten-dwingen-ondernemers-tot-ai-gebruik.html",
       "bereik": "nl",
       "brontype": "onderzoeksbureau",
-      "kern": "Slechts een klein deel van de Nederlandse bedrijven gebruikt AI structureel; bij adviseurs, accountants en advocaten zet AI de tarieven onder druk en nemen adviesbureaus minder starters aan."
+      "kern": "Slechts een klein deel van de Nederlandse bedrijven gebruikt AI structureel; bij adviseurs, accountants en advocaten zet AI de tarieven onder druk en nemen adviesbureaus minder starters aan.",
+      "citaat": {
+        "tekst": "Juist in de dienstverlening lijkt het potentieel van AI de afhankelijkheid van personeel te verkleinen.",
+        "pagina": 5,
+        "geverifieerd": true
+      },
+      "omslag": "omslagen/abnamro-loonkosten-ai-2026.jpg"
     },
     "wodc-staat-notariaat-2026": {
       "titel": "Staat van het notariaat deel II: toegang tot en kwaliteit van het beroep van de notaris",
@@ -2497,7 +2543,13 @@
       "url": "https://doi.org/10.1515/cclm-2024-1016",
       "bereik": "eu",
       "brontype": "wetenschap",
-      "kern": "In Europese medische laboratoria heeft nog maar een kwart lopende AI-projecten; gebrek aan AI-vaardigheden bij personeel is een belangrijke belemmering en de behoefte aan AI-scholing is groot."
+      "kern": "In Europese medische laboratoria heeft nog maar een kwart lopende AI-projecten; gebrek aan AI-vaardigheden bij personeel is een belangrijke belemmering en de behoefte aan AI-scholing is groot.",
+      "citaat": {
+        "tekst": "Major barriers included inadequate digital tools, restricted access to comprehensive data, and a lack of AI-related skills among personnel.",
+        "pagina": 692,
+        "geverifieerd": true
+      },
+      "omslag": "omslagen/eflm-ai-labmed-survey-2024.jpg"
     },
     "ejps-pharma-workforce-digital-2026": {
       "titel": "Empowering the pharmaceutical workforce for the digital future",
